@@ -38,6 +38,10 @@ Die lokale Adresse wird von Vite im Terminal ausgegeben (standardm??ig http://lo
 - Tastaturbedienung, dynamische zug?ngliche Kartennamen, Live-Spielstand, Fokusf?hrung, Reduced Motion und verbesserte Textkontraste.
 - Lokale Schriftarten, responsive Layouts und automatisierte Unit-, Browser-, Code- und Deployment-Tests.
 
+## Lernstand und Umsetzung
+
+Die Anwendung verwendet eine eigene Kartenklasse, einfache Arrays, Schleifen, Interfaces, typisierte Funktionen, direkte DOM-Zugriffe und native Timer. Die fortgeschrittenen Testwerkzeuge sind vom Anwendungscode getrennt. Die einzelnen Unterrichtsnachweise und offenen API-Details stehen in [M2.2 Curriculum Compliance](docs/m2-2-curriculum.md).
+
 ## Technologie und Struktur
 
 HTML5, TypeScript (Strict Mode), SCSS und Vite. Kein Frontend-Framework, kein Backend, kein Benutzerkonto. Der Spielstand liegt nur im Arbeitsspeicher der Seite.
@@ -86,10 +90,10 @@ Nur den Inhalt von dist/ auf einen freigegebenen statischen Webserver ?bertragen
 - [Offizielle Checkliste](docs/memory-checklist.md) (unver?nderte Quelle)
 - [Anforderungsmatrix](docs/requirements.md)
 - [Qualit?tspr?fung M2.0](docs/m2-0-final-qa.md)
-- [Finaler Abgabebericht](docs/m2-1-submission.md)
+- [Unterrichtsabgleich M2.2](docs/m2-2-curriculum.md)
 - [Lernunterlage zur Code-Erkl?rung](docs/learning-guide-de.md)
-- [Deployment-Nachweis](docs/m2-1-deployment-report.json)
-- [HTML-Validierung](docs/m2-1-html-validation.json)
+- [Deployment-Nachweis](docs/m2-2-deployment-report.json)
+- [HTML-Validierung](docs/m2-2-html-validation.json)
 
 ## Herkunft und Rechte
 

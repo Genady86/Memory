@@ -1,6 +1,6 @@
 # Memory - Anforderungsmatrix
 
-Stand: M2.0, 11.12.2026. Verbindliche Quelle: [offizielle Checkliste](memory-checklist.md). Diese Matrix ist eine eigene Arbeitsdokumentation, keine Abnahme durch die Akademie. PASS bezeichnet den konkret getesteten Umfang.
+Stand: M2.2, 11.12.2026. Verbindliche Quelle: [offizielle Checkliste](memory-checklist.md). Diese Matrix ist eine eigene Arbeitsdokumentation, keine Abnahme durch die Akademie. PASS bezeichnet den konkret getesteten Umfang.
 
 | ID | Anforderung | Status | Nachweis / Restarbeit |
 |---|---|---|---|
@@ -39,3 +39,6 @@ Siehe [Designbericht](m1-6-figma-sync.md), [Browsertests](m1-6-browser-report.js
 
 ## M2.0 Final Quality Assurance
 [Abnahmebericht](m2-0-final-qa.md), [Browsertests](m2-0-browser-report.json), [Codepruefung](m2-0-code-audit.json), [Screenshots](m2-0-screens/). 15 Unit-Tests, 72 Konfigurationen, 14 vollstaendige Runden, 24 Layoutpruefungen und 28 Kontrastmessungen bestanden. Figma-Endabnahme und umfassende Barrierefreiheitspruefung bleiben offen.
+
+## M2.2 Curriculum Compliance
+Kartenklasse und einfache Datenstrukturen umgesetzt. Siehe [Unterrichtsabgleich](m2-2-curriculum.md). Die vollstaendige Verifikation aller einzelnen Unterrichts-APIs bleibt offen.
