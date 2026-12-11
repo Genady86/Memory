@@ -6,7 +6,8 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "node --test tests/memory-round.test.mjs"
+    "test": "node --test tests/memory-round.test.mjs",
+    "test:browser": "npm run build && node tests/browser-round.mjs"
   },
   "keywords": [],
   "author": "",

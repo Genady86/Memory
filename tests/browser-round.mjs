@@ -1,0 +1,195 @@
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { preview } from 'vite';
+
+const candidates = [
+  process.env.CHROME_PATH,
+  'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+  'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
+  '/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'
+].filter(Boolean);
+const executable = candidates.find(file => fs.existsSync(file));
+assert.ok(executable, 'Install Chromium or set CHROME_PATH.');
+const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'memory-m13-'));
+let server, browser, socket;
+const report = { viewports: [], errors: [], passed: false };
+try {
+  server = await preview({ preview: { host: '127.0.0.1', port: 0, strictPort: true, open: false } });
+  const url = 'http://127.0.0.1:' + server.httpServer.address().port + '/';
+  browser = spawn(executable, ['--headless=new', '--no-first-run', '--no-default-browser-check',
+    '--remote-debugging-port=0', '--user-data-dir=' + profile, 'about:blank'], { stdio: 'ignore' });
+  const portFile = path.join(profile, 'DevToolsActivePort');
+  for (let i = 0; i < 100 && !fs.existsSync(portFile); i++) await sleep(100);
+  assert.ok(fs.existsSync(portFile), 'Browser did not start');
+  const port = fs.readFileSync(portFile, 'utf8').split(/\r?\n/)[0];
+  const targets = await (await fetch('http://127.0.0.1:' + port + '/json/list')).json();
+  socket = new WebSocket(targets.find(target => target.type === 'page').webSocketDebuggerUrl);
+  await new Promise((resolve, reject) => {
+    socket.addEventListener('open', resolve, { once: true });
+    socket.addEventListener('error', reject, { once: true });
+  });
+  let id = 0;
+  const waiting = new Map();
+  socket.addEventListener('message', event => {
+    const message = JSON.parse(event.data);
+    const task = waiting.get(message.id);
+    if (task) {
+      waiting.delete(message.id);
+      clearTimeout(task.timer);
+      message.error ? task.reject(Error(JSON.stringify(message.error))) : task.resolve(message.result);
+    }
+    if (message.method === 'Runtime.exceptionThrown') report.errors.push(message.params.exceptionDetails.text);
+    if (message.method === 'Log.entryAdded' && message.params.entry.level === 'error') report.errors.push(message.params.entry.text);
+  });
+  const call = (method, params = {}) => new Promise((resolve, reject) => {
+    const next = ++id;
+    const timer = setTimeout(() => { waiting.delete(next); reject(Error('CDP timeout: ' + method)); }, 15000);
+    waiting.set(next, { resolve, reject, timer });
+    socket.send(JSON.stringify({ id: next, method, params }));
+  });
+  const evaluate = async (fn, ...args) => {
+    const expression = '(' + fn.toString() + ')(' + args.map(x => JSON.stringify(x)).join(',') + ')';
+    const result = await call('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true });
+    if (result.exceptionDetails) throw Error(JSON.stringify(result.exceptionDetails));
+    return result.result.value;
+  };
+  await call('Runtime.enable');
+  await call('Log.enable');
+  await call('Page.enable');
+  await call('Network.enable');
+  await call('Network.setCacheDisabled', { cacheDisabled: true });
+  for (const [width, height] of [[1440, 1024], [1920, 1080], [390, 844]]) {
+    await call('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false });
+    await call('Page.navigate', { url });
+    let ready = false;
+    for (let i = 0; i < 80; i++) {
+      await sleep(100);
+      ready = await evaluate(() => document.readyState === 'complete' && !!document.getElementById('round-status'));
+      if (ready) break;
+    }
+    assert.ok(ready);
+    const cases = await evaluate(async () => {
+      const byId = id => document.getElementById(id);
+      const check = (condition, message) => { if (!condition) throw Error(message); };
+      const board = byId('memory-board'), form = byId('settings-form');
+      const cards = () => [...board.querySelectorAll('.memory-card')];
+      const open = () => cards().filter(card => card.classList.contains('is-flipped') && !card.classList.contains('is-matched'));
+      const phase = () => board.dataset.phase;
+      const start = () => byId('start-game-button').click();
+      const exit = () => byId('return-settings-button').click();
+      const choose = (name, value) => form.querySelector('input[name="' + name + '"][value="' + value + '"]').click();
+      byId('start-button').click();
+      check(byId('start-game-button').disabled, 'Initial settings validation');
+      const results = [];
+      for (const theme of ['code-vibes', 'games', 'da-projects', 'food']) {
+        for (const player of ['blue', 'orange']) for (const size of ['4x4', '4x6', '6x6']) {
+          choose('theme', theme); choose('player', player); choose('board', size); start();
+          const deck = cards(), [rows, cols] = size.split('x').map(Number);
+          check(deck.length === rows * cols && phase() === 'ready', 'Deck initialization');
+          check(byId('game-screen').dataset.theme === theme && byId('game-screen').dataset.player === player, 'Settings handoff');
+          check(new Set(deck.map(c => c.dataset.cardId)).size === deck.length, 'Unique IDs');
+          const counts = {};
+          for (const c of deck) counts[c.dataset.motif] = (counts[c.dataset.motif] ?? 0) + 1;
+          check(Object.values(counts).every(count => count === 2), 'Pair integrity');
+          await Promise.all(deck.map(c => c.querySelector('.memory-card__motif').decode()));
+          check(deck.every(c => c.querySelector('.memory-card__motif').src.includes('/themes/' + theme + '/')), 'Original theme assets');
+          check(document.documentElement.scrollWidth <= innerWidth, 'Horizontal overflow');
+          const a = deck[0], b = deck.find(c => c.dataset.motif !== a.dataset.motif);
+          a.click(); a.click();
+          check(open().length === 1 && phase() === 'one-open', 'Duplicate click');
+          b.click();
+          for (const c of deck) c.click();
+          check(open().length === 2 && phase() === 'checking', 'Input lock');
+          check(deck.every(c => c.getAttribute('aria-disabled') === 'true'), 'ARIA input lock');
+          exit();
+          check(cards().length === 0 && !byId('settings-screen').hidden, 'Exit cleanup');
+          start();
+          const fresh = cards()[0];
+          a.click(); b.click();
+          check(open().length === 0, 'Detached old buttons');
+          fresh.click();
+          check(open().length === 1, 'Fresh round');
+          exit();
+          results.push({ theme, player, size });
+        }
+      }
+      return results;
+    });
+    assert.equal(cases.length, 24);
+    const timed = await evaluate(async () => {
+      const byId = id => document.getElementById(id), board = byId('memory-board');
+      const check = (condition, message) => { if (!condition) throw Error(message); };
+      const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+      const cards = () => [...board.querySelectorAll('.memory-card')];
+      const phase = () => board.dataset.phase;
+      const open = () => cards().filter(c => c.classList.contains('is-flipped') && !c.classList.contains('is-matched'));
+      const matched = () => cards().filter(c => c.classList.contains('is-matched'));
+      const start = () => byId('start-game-button').click();
+      const exit = () => byId('return-settings-button').click();
+      async function waitPhase(expected) {
+        for (let i = 0; i < 160; i++) {
+          if (phase() === expected) return;
+          await wait(20);
+        }
+        throw Error('Expected phase ' + expected + ', got ' + phase());
+      }
+      byId('settings-form').querySelector('[name="board"][value="4x4"]').click();
+      start();
+      let deck = cards(), a = deck[0], b = deck.find(c => c.dataset.motif !== a.dataset.motif);
+      a.click(); b.click();
+      check(open().length === 2, 'Mismatch reveal');
+      await waitPhase('closing');
+      check(open().length === 0, 'Mismatch hide');
+      deck.forEach(c => c.click());
+      check(open().length === 0 && phase() === 'closing', 'Closing lock');
+      await waitPhase('ready');
+      check(matched().length === 0, 'Mismatch score');
+      a.click(); b.click(); exit(); start();
+      deck = cards(); deck[0].click();
+      await wait(1600);
+      check(phase() === 'one-open' && open().length === 1 && matched().length === 0, 'Stale timer affected new round');
+      exit(); start();
+      deck = cards();
+      const groups = new Map();
+      for (const c of deck) groups.set(c.dataset.motif, [...(groups.get(c.dataset.motif) ?? []), c]);
+      let count = 0;
+      for (const pair of groups.values()) {
+        pair[0].click(); pair[1].click(); count++;
+        check(matched().length === count * 2, 'Match state');
+        await waitPhase(count === groups.size ? 'complete' : 'ready');
+        pair[0].click(); pair[1].click();
+        check(matched().length === count * 2 && open().length === 0, 'Matched cards must remain');
+      }
+      check(byId('round-status').textContent.includes('All pairs found!'), 'Completion status');
+      check(cards().every(c => c.getAttribute('aria-disabled') === 'true'), 'Completed round lock');
+      return { mismatches: 1, staleTimer: true, completedPairs: count, complete: phase() === 'complete' };
+    });
+    await call('Page.bringToFront');
+    await call('Emulation.setFocusEmulationEnabled', { enabled: true });
+    await evaluate(() => {
+      document.getElementById('return-settings-button').click();
+      document.getElementById('start-game-button').click();
+      document.querySelector('.memory-card').focus();
+    });
+    await call('Input.dispatchKeyEvent', { type: 'rawKeyDown', key: ' ', code: 'Space', windowsVirtualKeyCode: 32, nativeVirtualKeyCode: 32 });
+    await call('Input.dispatchKeyEvent', { type: 'keyUp', key: ' ', code: 'Space', windowsVirtualKeyCode: 32, nativeVirtualKeyCode: 32 });
+    const keyboard = await evaluate(() => document.querySelector('.memory-card').classList.contains('is-flipped'));
+    assert.equal(keyboard, true);
+    report.viewports.push({ width, height, cases, timed, keyboard });
+    console.log(width + 'x' + height + ': 24 configurations, mismatch, restart, full round and keyboard PASS');
+  }
+  assert.deepEqual(report.errors, []);
+  report.passed = true;
+  fs.writeFileSync('docs/m1-3-browser-report.json', JSON.stringify(report, null, 2) + '\n');
+  console.log('Browser PASS: 72 configurations, 3 complete rounds, 0 browser errors');
+} finally {
+  if (socket) socket.close();
+  if (browser) browser.kill();
+  if (server) await new Promise(resolve => server.httpServer.close(resolve));
+  await sleep(300);
+  try { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 3, retryDelay: 200 }); } catch {}
+}
