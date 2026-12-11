@@ -4,6 +4,8 @@
 @use 'screens/home-screen';
 @use 'screens/settings-screen';
 @use 'themes/theme-preview';
+@use 'screens/game-board';
+@use 'components/memory-card';
 
 * {
   box-sizing: border-box;
@@ -18,18 +20,4 @@ body {
 
 [hidden] {
   display: none !important;
-}
-
-.game-setup {
-  display: grid;
-  place-content: center;
-  justify-items: center;
-  gap: 1rem;
-  min-height: 100svh;
-  padding: 2rem;
-  text-align: center;
-
-  h1, p {
-    margin: 0;
-  }
 }

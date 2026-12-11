@@ -84,12 +84,37 @@
         </div>
       </section>
 
-      <section id="game-screen" class="game-setup" aria-labelledby="game-title" hidden>
-        <h1 id="game-title" tabindex="-1">Game setup</h1>
-        <p id="game-summary"></p>
-        <p>Game board and rules are planned for the next milestone.</p>
-        <button id="return-settings-button" class="play-button" type="button">Back to settings</button>
+      <section id="game-screen" class="game-screen" aria-labelledby="game-title" hidden>
+        <div class="game-screen__layout">
+          <h1 id="game-title" class="visually-hidden" tabindex="-1">Memory game</h1>
+          <p id="game-summary" class="visually-hidden"></p>
+          <header class="game-screen__header">
+            <div class="game-screen__scores" aria-label="Score">
+              <span class="game-screen__blue">Blue <span id="blue-score">0</span></span>
+              <span class="game-screen__orange">Orange <span id="orange-score">0</span></span>
+            </div>
+            <div class="game-screen__current">
+              <span>Current player:</span>
+              <strong id="current-player"></strong>
+            </div>
+            <button id="return-settings-button" class="game-screen__exit" type="button">Exit game</button>
+          </header>
+          <div id="memory-board" class="memory-board" role="group" aria-label="Memory cards"></div>
+          <p class="game-screen__hint">Card preview &middot; matching and scoring follow in the next milestone.</p>
+        </div>
       </section>
+      <template id="card-template">
+        <button class="memory-card" type="button" aria-pressed="false">
+          <span class="memory-card__inner" aria-hidden="true">
+            <span class="memory-card__face memory-card__back">
+              <img class="memory-card__mark" alt="" />
+            </span>
+            <span class="memory-card__face memory-card__front">
+              <img class="memory-card__motif" alt="" />
+            </span>
+          </span>
+        </button>
+      </template>
     </main>
     <script type="module" src="/src/main.ts"></script>
   </body>

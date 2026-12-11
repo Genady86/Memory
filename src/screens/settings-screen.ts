@@ -1,4 +1,4 @@
-import { BOARD_LABELS, PLAYER_LABELS, THEME_LABELS } from '../config/themes';
+import { clearBoard, prepareBoard } from './game-board';
 import { requireElement } from '../dom';
 import { completeSettings, readSelection } from '../game/settings-selection';
 import type { GameSettings, SettingsSelection } from '../types/settings';
@@ -10,7 +10,6 @@ const SETTINGS_SCREEN: HTMLElement = requireElement('#settings-screen', HTMLElem
 const SETTINGS_TITLE: HTMLElement = requireElement('#settings-title', HTMLElement);
 const GAME_SCREEN: HTMLElement = requireElement('#game-screen', HTMLElement);
 const GAME_TITLE: HTMLElement = requireElement('#game-title', HTMLElement);
-const GAME_SUMMARY: HTMLElement = requireElement('#game-summary', HTMLElement);
 const RETURN_BUTTON: HTMLButtonElement = requireElement('#return-settings-button', HTMLButtonElement);
 
 /**
@@ -38,10 +37,7 @@ function refreshSettings(): void {
  * @param settings - Complete game configuration.
  */
 function openGameSetup(settings: GameSettings): void {
-  GAME_SUMMARY.textContent = [
-    THEME_LABELS[settings.theme], PLAYER_LABELS[settings.playerColor],
-    BOARD_LABELS[settings.boardSize]
-  ].join(' / ');
+  prepareBoard(settings);
   SETTINGS_SCREEN.hidden = true;
   GAME_SCREEN.hidden = false;
   GAME_TITLE.focus();
@@ -65,6 +61,7 @@ function startGame(event: SubmitEvent): void {
  * Returns to settings without losing the current choices.
  */
 function returnToSettings(): void {
+  clearBoard();
   GAME_SCREEN.hidden = true;
   SETTINGS_SCREEN.hidden = false;
   SETTINGS_TITLE.focus();
