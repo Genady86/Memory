@@ -10,6 +10,8 @@
   perspective: 900px;
   border-radius: var(--card-radius);
 
+  &[aria-disabled="true"] { cursor: default; }
+
   &:focus-visible {
     outline: 3px solid var(--game-accent);
     outline-offset: 3px;

@@ -5,18 +5,32 @@ import type { MemoryCard } from '../types/card';
 const TEMPLATE: HTMLTemplateElement = requireElement('#card-template', HTMLTemplateElement);
 
 /**
- * Synchronizes a card button with its current state.
+ * Returns a card label without exposing covered motifs.
+ *
+ * @param card - Card model.
+ * @returns Accessible label.
+ */
+function getCardLabel(card: MemoryCard): string {
+  const PREFIX: string = `Card ${card.id + 1}`;
+  if (card.isMatched) {
+    return `${PREFIX}: ${card.motif.label}, matched`;
+  }
+  return card.isFlipped ? `${PREFIX}: ${card.motif.label}` : `${PREFIX}, covered`;
+}
+
+/**
+ * Synchronizes a card button with its model and available actions.
  *
  * @param button - Card element.
  * @param card - Card model.
+ * @param selectable - Whether the round accepts this selection.
  */
-function updateCard(button: HTMLButtonElement, card: MemoryCard): void {
+export function updateCard(button: HTMLButtonElement, card: MemoryCard, selectable: boolean): void {
   button.classList.toggle('is-flipped', card.isFlipped);
   button.classList.toggle('is-matched', card.isMatched);
   button.setAttribute('aria-pressed', String(card.isFlipped));
-  button.setAttribute('aria-label', card.isFlipped
-    ? `Card ${card.id + 1}: ${card.motif.label}`
-    : `Card ${card.id + 1}, covered`);
+  button.setAttribute('aria-disabled', String(!selectable));
+  button.setAttribute('aria-label', getCardLabel(card));
 }
 
 /**
@@ -36,26 +50,13 @@ function setCardImages(button: HTMLButtonElement, card: MemoryCard): void {
 }
 
 /**
- * Toggles a card for the M1.2 interaction preview.
- *
- * @param button - Card element.
- * @param card - Card model.
- */
-function flipCard(button: HTMLButtonElement, card: MemoryCard): void {
-  if (card.isMatched) {
-    return;
-  }
-  card.isFlipped = !card.isFlipped;
-  updateCard(button, card);
-}
-
-/**
- * Creates a native button from the HTML card template.
+ * Creates a native button and delegates selections to the round.
  *
  * @param card - Card model.
+ * @param onSelect - Callback for a card selection.
  * @returns Interactive card element.
  */
-export function renderCard(card: MemoryCard): HTMLButtonElement {
+export function renderCard(card: MemoryCard, onSelect: (card: MemoryCard) => void): HTMLButtonElement {
   const BUTTON: Node | undefined = TEMPLATE.content.firstElementChild?.cloneNode(true);
   if (!(BUTTON instanceof HTMLButtonElement)) {
     throw new Error('Invalid card template');
@@ -63,7 +64,7 @@ export function renderCard(card: MemoryCard): HTMLButtonElement {
   BUTTON.dataset.cardId = String(card.id);
   BUTTON.dataset.motif = card.motif.id;
   setCardImages(BUTTON, card);
-  updateCard(BUTTON, card);
-  BUTTON.addEventListener('click', (): void => flipCard(BUTTON, card));
+  updateCard(BUTTON, card, true);
+  BUTTON.addEventListener('click', (): void => onSelect(card));
   return BUTTON;
 }

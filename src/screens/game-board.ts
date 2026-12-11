@@ -1,14 +1,24 @@
 import { BOARD_LABELS, PLAYER_LABELS, THEME_LABELS } from '../config/themes';
 import { requireElement } from '../dom';
 import { BOARD_DIMENSIONS, createDeck } from '../game/deck';
+import { MemoryRound } from '../game/memory-round';
+import type { RoundScheduler, RoundState } from '../game/memory-round';
 import type { BoardDimensions, MemoryCard } from '../types/card';
 import type { GameSettings } from '../types/settings';
-import { renderCard } from './card-view';
+import { renderCard, updateCard } from './card-view';
 
 const SCREEN: HTMLElement = requireElement('#game-screen', HTMLElement);
 const BOARD: HTMLElement = requireElement('#memory-board', HTMLElement);
 const SUMMARY: HTMLElement = requireElement('#game-summary', HTMLElement);
 const CURRENT_PLAYER: HTMLElement = requireElement('#current-player', HTMLElement);
+const STATUS: HTMLElement = requireElement('#round-status', HTMLElement);
+const CARD_VIEWS: Map<MemoryCard, HTMLButtonElement> = new Map();
+const SCHEDULER: RoundScheduler = {
+  set: (callback: () => void, delay: number): number => window.setTimeout(callback, delay),
+  clear: (id: number): void => window.clearTimeout(id)
+};
+
+let activeRound: MemoryRound | null = null;
 
 /**
  * Applies the selected visual theme and board dimensions.
@@ -29,23 +39,82 @@ function configureBoard(settings: GameSettings): void {
 }
 
 /**
- * Rebuilds the board from fresh card models and a fresh deck.
+ * Creates a short accessible status message for the current phase.
+ *
+ * @param state - Current round summary.
+ * @returns Progress and action prompt.
+ */
+function getStatus(state: RoundState): string {
+  const PROGRESS: string = `Pairs: ${state.matchedPairs} / ${state.totalPairs}`;
+  if (state.phase === 'complete') {
+    return `All pairs found! ${PROGRESS}`;
+  }
+  if (state.phase === 'one-open') {
+    return `${PROGRESS} - Choose a second card.`;
+  }
+  return PROGRESS;
+}
+
+/**
+ * Updates cards and progress from the active round.
+ */
+function refreshBoard(): void {
+  const ROUND: MemoryRound | null = activeRound;
+  if (!ROUND) {
+    return;
+  }
+  const STATE: RoundState = ROUND.getState();
+  BOARD.dataset.phase = STATE.phase;
+  CARD_VIEWS.forEach((button: HTMLButtonElement, card: MemoryCard): void => {
+    updateCard(button, card, ROUND.canSelect(card));
+  });
+  STATUS.textContent = getStatus(STATE);
+}
+
+/**
+ * Renders a card and binds it to its owning round only.
+ *
+ * @param card - Card model.
+ * @param round - Round that owns the card.
+ * @returns Card button.
+ */
+function createCardView(card: MemoryCard, round: MemoryRound): HTMLButtonElement {
+  const BUTTON: HTMLButtonElement = renderCard(card, (): void => {
+    if (activeRound === round) {
+      round.select(card);
+    }
+  });
+  CARD_VIEWS.set(card, BUTTON);
+  return BUTTON;
+}
+
+/**
+ * Starts a fresh round and renders its paired deck.
  *
  * @param settings - Validated game configuration.
  */
 export function prepareBoard(settings: GameSettings): void {
+  clearBoard();
   const CARDS: MemoryCard[] = createDeck(settings);
+  const ROUND: MemoryRound = new MemoryRound(CARDS, SCHEDULER, refreshBoard);
   const FRAGMENT: DocumentFragment = document.createDocumentFragment();
+  activeRound = ROUND;
   configureBoard(settings);
   CARDS.forEach((card: MemoryCard): void => {
-    FRAGMENT.append(renderCard(card));
+    FRAGMENT.append(createCardView(card, ROUND));
   });
   BOARD.replaceChildren(FRAGMENT);
+  refreshBoard();
 }
 
 /**
- * Removes the previous round from the DOM.
+ * Cancels the active round before removing its elements.
  */
 export function clearBoard(): void {
+  activeRound?.dispose();
+  activeRound = null;
+  CARD_VIEWS.clear();
   BOARD.replaceChildren();
+  delete BOARD.dataset.phase;
+  STATUS.textContent = '';
 }

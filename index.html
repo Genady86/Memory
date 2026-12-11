@@ -100,7 +100,7 @@
             <button id="return-settings-button" class="game-screen__exit" type="button">Exit game</button>
           </header>
           <div id="memory-board" class="memory-board" role="group" aria-label="Memory cards"></div>
-          <p class="game-screen__hint">Card preview &middot; matching and scoring follow in the next milestone.</p>
+          <p id="round-status" class="game-screen__hint" role="status" aria-live="polite" aria-atomic="true"></p>
         </div>
       </section>
       <template id="card-template">
