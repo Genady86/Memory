@@ -8,28 +8,28 @@
   --preview-text: #e4fff9;
 
   &[data-theme='games'] {
-    --preview-background: #244b5d;
-    --preview-card: #d01870;
-    --preview-shade: #771144;
-    --preview-front: #f9f4f8;
+    --preview-background: linear-gradient(226.04deg, #294F60 19.4%, #2086B4 111.63%);
+    --preview-card: #ED1B76;
+    --preview-shade: #0A2835;
+    --preview-front: #F6F1F3;
     --preview-bar: #345b6c;
     --preview-text: #fff;
   }
 
   &[data-theme='da-projects'] {
-    --preview-background: #bce3ed;
-    --preview-card: #217b96;
+    --preview-background: #BFE5F2;
+    --preview-card: #1E7594;
     --preview-shade: #17637c;
-    --preview-front: #f3fbff;
+    --preview-front: #DDEAEF;
     --preview-bar: #f4fbfe;
     --preview-text: #17637c;
   }
 
   &[data-theme='food'] {
-    --preview-background: #e9e1d8;
-    --preview-card: #fa862a;
+    --preview-background: #E8E2DC;
+    --preview-card: #F3832D;
     --preview-shade: #e8741e;
-    --preview-front: #fff8f1;
+    --preview-front: #F4ECE4;
     --preview-bar: #fff;
     --preview-text: #9c4a0b;
   }
@@ -94,6 +94,8 @@
     img {
       width: 62%;
       height: auto;
+      max-height: 72%;
+      object-fit: contain;
     }
   }
 
@@ -115,14 +117,8 @@
   }
 
   &__mark {
-    display: grid;
-    place-items: center;
-    width: 42%;
-    aspect-ratio: 1.25;
-    border: 1px solid #ffffff55;
-    border-radius: 4px;
-    color: #ffffff99;
-    font-size: clamp(0.7rem, 2vw, 1.25rem);
+    opacity: 0.2;
+    object-fit: contain;
   }
 
   &__caption {
@@ -157,3 +153,23 @@
   transform: translate(35%, 15%) rotate(11.15deg);
 }
 @media (max-width: 700px) { .theme-preview { justify-self: center; } }
+
+.theme-preview[data-theme='games'] {
+  font-family: 'Orbitron', sans-serif;
+  .theme-preview__card { border-radius: 12px; }
+  .theme-preview__card--back {
+    background: linear-gradient(147.13deg, #ED1B76 1.28%, #0A2835 142.53%);
+  }
+  .theme-preview__mark { display: none; }
+}
+.theme-preview[data-theme='da-projects'] {
+  font-family: 'Figtree', sans-serif;
+  .theme-preview__card { border-radius: 13px; }
+  .theme-preview__card--back { background: #1E7594; }
+}
+.theme-preview[data-theme='food'] {
+  font-family: 'Delius Unicase', cursive;
+  .theme-preview__card { border-radius: 0; }
+  .theme-preview__card--back { background: #F3832D; }
+}
+.theme-preview[data-theme='code-vibes'] .theme-preview__card--front img { width: 100%; max-height: 100%; }

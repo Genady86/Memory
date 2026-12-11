@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/controller.svg" />
     <title>Memory</title>
   </head>
   <body>
@@ -17,7 +17,7 @@
           <button id="start-button" class="play-button" type="button">
             <img src="/assets/icons/controller.svg" alt="" />
             <span>Play</span>
-            <span aria-hidden="true">&rarr;</span>
+            <img class="play-arrow" src="/assets/icons/play-arrow.svg" alt="" />
           </button>
         </header>
       </section>
@@ -30,7 +30,7 @@
           <form id="settings-form" class="settings-form">
             <div class="settings-form__choices">
               <fieldset>
-                <legend>Game themes</legend>
+                <legend><img class="settings-legend-icon" src="/assets/icons/palette.svg" alt="" /> Game themes</legend>
                 <label class="settings-option"><input type="radio" name="theme" value="code-vibes" required /> <span>Code vibes</span></label>
                 <label class="settings-option"><input type="radio" name="theme" value="games" /> <span>Games</span></label>
                 <label class="settings-option"><input type="radio" name="theme" value="da-projects" /> <span>DA Projects</span></label>
@@ -57,13 +57,13 @@
               </div>
               <div class="theme-preview__cards" aria-hidden="true">
                 <div class="theme-preview__card theme-preview__card--front">
-                  <img data-preview-art="code-vibes" src="/assets/icons/preview-code.svg" alt="" />
-                  <img data-preview-art="games" src="/assets/icons/preview-games.svg" alt="" hidden />
-                  <img data-preview-art="da-projects" src="/assets/icons/preview-projects.svg" alt="" hidden />
-                  <img data-preview-art="food" src="/assets/icons/preview-food.svg" alt="" hidden />
+                  <img data-preview-art="code-vibes" src="/assets/themes/code-vibes/git.svg" alt="" />
+                  <img data-preview-art="games" src="/assets/themes/games/dice.png" alt="" hidden />
+                  <img data-preview-art="da-projects" src="/assets/themes/da-projects/wave.png" alt="" hidden />
+                  <img data-preview-art="food" src="/assets/themes/food/wrap.png" alt="" hidden />
                 </div>
                 <div class="theme-preview__card theme-preview__card--back">
-                  <span class="theme-preview__mark">&lt;/&gt;</span>
+                  <img class="theme-preview__mark" src="/assets/icons/card-back-mark.png" alt="" />
                 </div>
               </div>
               <figcaption class="theme-preview__caption">

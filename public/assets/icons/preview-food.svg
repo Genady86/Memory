@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <g fill="#f7bf36" stroke="#e59c22" stroke-width="2">
-    <rect x="22" y="15" width="12" height="49" rx="3" transform="rotate(-12 28 40)"/>
-    <rect x="37" y="8" width="12" height="55" rx="3"/><rect x="53" y="13" width="12" height="50" rx="3"/>
-    <rect x="68" y="19" width="12" height="43" rx="3" transform="rotate(12 74 40)"/>
-  </g>
-  <path d="m20 43 14 46h32l14-46c-18 10-42 10-60 0Z" fill="#ec6433"/>
-  <path d="m39 60 11 15 11-15" fill="none" stroke="#ffd657" stroke-width="5" stroke-linecap="round"/>
-</svg>

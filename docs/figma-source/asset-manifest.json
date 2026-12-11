@@ -1,0 +1,458 @@
+[
+    {
+        "path":  "public/assets/themes/code-vibes/git.svg",
+        "source":  "Memory.svg component 1 lower face",
+        "sha256":  "3f1b45620982370d1339f57007d27f41db24592c6b30ae465a26b6355ffea558",
+        "bytes":  1365
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/typescript.svg",
+        "source":  "Memory.svg component 2 lower face",
+        "sha256":  "b3e4f3c718f5c83d4658d64b0523deec64098bb7c61c16d927b5a002a05fd988",
+        "bytes":  2778
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/javascript.svg",
+        "source":  "Memory.svg component 3 lower face",
+        "sha256":  "7008f941b03657b6c22e6fb214217951eea7124e3de11e5fbaea40f11731c08b",
+        "bytes":  1335
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/html.svg",
+        "source":  "Memory.svg component 4 lower face",
+        "sha256":  "1a5f0c0e25896ec5d08efae9e88c748b9d48caac25356d4db8e0a7fcc4e71300",
+        "bytes":  1102
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/vscode.svg",
+        "source":  "Memory.svg component 5 lower face",
+        "sha256":  "7ace37eaffdd3429efaa420168b4882ea08b0bd83680ac6cb8ed5b8e3414bbf0",
+        "bytes":  1381
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/css.svg",
+        "source":  "Memory.svg component 6 lower face",
+        "sha256":  "ea9dd1c22ba348e4c2ad9bb4454809608abf94dd811d4a6d32a3c8d5ade5cd31",
+        "bytes":  951
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/django.svg",
+        "source":  "Memory.svg component 7 lower face",
+        "sha256":  "dd367a399f8be8e4d9babc26bff714198ea4a36fdb833a180b793b1b39bffd71",
+        "bytes":  1156
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/angular.svg",
+        "source":  "Memory.svg component 8 lower face",
+        "sha256":  "f6906ea783c1023eaf87a9e4f808cc332202c411ca56176623d600666f014c1e",
+        "bytes":  806
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/terminal.svg",
+        "source":  "Memory.svg component 9 lower face",
+        "sha256":  "bfa39e975e9f6ae124bc7adb92659f5d12275463e7d52d61e497f1067d1ffcb5",
+        "bytes":  968
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/python.svg",
+        "source":  "Memory.svg component 10 lower face",
+        "sha256":  "149ade44e59a27259a67ad119f5376d555a16bdab0ba74ca617f2fb8471ceaa9",
+        "bytes":  3821
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/github.svg",
+        "source":  "Memory.svg component 11 lower face",
+        "sha256":  "3f1602e420b4b6dd5dfe562403ba903907a2fdb3b77f3ef0b037e22a6a8a1f54",
+        "bytes":  1412
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/nodejs.svg",
+        "source":  "Memory.svg component 12 lower face",
+        "sha256":  "91bb086a6da300dc9c0534967b06cca44a23d0bb7f09375834a86aba8e7ff9d8",
+        "bytes":  9569
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/bootstrap.svg",
+        "source":  "Memory.svg component 13 lower face",
+        "sha256":  "3251ab8c31cadbd88124a925f531deeaa26f8db5c99a02127e485d90598e621d",
+        "bytes":  2909
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/vue.svg",
+        "source":  "Memory.svg component 14 lower face",
+        "sha256":  "963378582770e56c2ae0e61cefe5e0e7cc6c420dbdef7641948ed854523b75ed",
+        "bytes":  426
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/react.svg",
+        "source":  "Memory.svg component 15 lower face",
+        "sha256":  "131dfe12ab7ca8e659d3be1b080524a39746b29c4d7c9915c693f2511e651598",
+        "bytes":  4801
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/sass.svg",
+        "source":  "Memory.svg component 16 lower face",
+        "sha256":  "f5980cb57c2b6c939637625a5f265a84e8168728a7999a8bf3c4f6ea5b95679e",
+        "bytes":  5958
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/database.svg",
+        "source":  "Memory.svg component 17 lower face",
+        "sha256":  "8fa70f26383b0c327a5e23bc0634e11483820a8f71974240c58f9a6918325f3e",
+        "bytes":  4355
+    },
+    {
+        "path":  "public/assets/themes/code-vibes/firebase.svg",
+        "source":  "Memory.svg component 18 lower face",
+        "sha256":  "a13db099df656a29e0fa7316729d21dfdf1bc544c67d3c3177fffa6d9626e4e9",
+        "bytes":  1007
+    },
+    {
+        "path":  "public/assets/themes/games/circle-guard.png",
+        "source":  "Memory.svg#image19_2290_4090",
+        "sha256":  "2d17169fa6ec7abb63573f6f7bfd7d070c6e269751bf2ce19366f0f57b00315e",
+        "bytes":  27536
+    },
+    {
+        "path":  "public/assets/themes/food/fries.png",
+        "source":  "Memory.svg#image1_2290_4090",
+        "sha256":  "6b73a19a0becd9bfe1c99916068322a20819b645247a23e9bb79f58613a17213",
+        "bytes":  28707
+    },
+    {
+        "path":  "public/assets/themes/games/square-guard.png",
+        "source":  "Memory.svg#image21_2290_4090",
+        "sha256":  "7cc9b5c9a3e4abe89614c027e791571d84a2198a0647eb79854016f2921a34c9",
+        "bytes":  20041
+    },
+    {
+        "path":  "public/assets/themes/food/pizza.png",
+        "source":  "Memory.svg#image6_2290_4090",
+        "sha256":  "897c56dd70048226012de53ebb2def8a65bf771d04f43ac96b614d24e520d3f3",
+        "bytes":  40902
+    },
+    {
+        "path":  "public/assets/themes/games/triangle-guard.png",
+        "source":  "Memory.svg#image22_2290_4090",
+        "sha256":  "e9fdfb62b4c0b495214d13f10aefecc3a6767d41c2e86c284b651bd8bcc47103",
+        "bytes":  26094
+    },
+    {
+        "path":  "public/assets/themes/food/sandwich.png",
+        "source":  "Memory.svg#image12_2290_4090",
+        "sha256":  "a92a901925a6ebdadb52f0be2aada5ec028a58378ce91993c979859ac6549ad4",
+        "bytes":  35570
+    },
+    {
+        "path":  "public/assets/themes/games/maze.png",
+        "source":  "Memory.svg#image23_2290_4090",
+        "sha256":  "80f462da38db6c6948a07a32ae4feac2e9258448dc75cad0573b6a6c51f942d3",
+        "bytes":  88031
+    },
+    {
+        "path":  "public/assets/themes/food/donut.png",
+        "source":  "Memory.svg#image3_2290_4090",
+        "sha256":  "cfe90019636e3672bd90688eb811582aebb28091144cd9c54afa033ffe9ae2bd",
+        "bytes":  15491
+    },
+    {
+        "path":  "public/assets/themes/games/creeper.png",
+        "source":  "Memory.svg#image24_2290_4090",
+        "sha256":  "e675fb1a52ba4c3c2642b18cdbc2dc553f19b28776b349af6bd7ee72c713c485",
+        "bytes":  4086
+    },
+    {
+        "path":  "public/assets/themes/food/sushi.png",
+        "source":  "Memory.svg#image8_2290_4090",
+        "sha256":  "08a90c49f5b1d0b623e7c39d114a2bfa13405c961db8955b0a2e16f8b42adb4b",
+        "bytes":  35476
+    },
+    {
+        "path":  "public/assets/themes/games/mushroom.png",
+        "source":  "Memory.svg#image25_2290_4090",
+        "sha256":  "ef7644f1b80c527411f61bd26a28527199cb7ffec9670258fb3e777f32164ac2",
+        "bytes":  47605
+    },
+    {
+        "path":  "public/assets/themes/food/corn-dog.png",
+        "source":  "Memory.svg#image15_2290_4090",
+        "sha256":  "1e72c30062e8fd3850df5e8475220fe944daa46f97569917649a59f99dd63fce",
+        "bytes":  23327
+    },
+    {
+        "path":  "public/assets/themes/games/dice.png",
+        "source":  "Memory.svg#image26_2290_4090",
+        "sha256":  "b10df3ae3667468ce42a720df2a57f4f4b6e647b4c6f11501e92c58ef0b924d9",
+        "bytes":  42864
+    },
+    {
+        "path":  "public/assets/themes/food/burger.png",
+        "source":  "Memory.svg#image2_2290_4090",
+        "sha256":  "875bfcc541bdda69b2e72a08bd502024395fd60ee54757160bbaa9ffb9df68df",
+        "bytes":  30323
+    },
+    {
+        "path":  "public/assets/themes/games/banana.png",
+        "source":  "Memory.svg#image27_2290_4090",
+        "sha256":  "2e5a174d9195aeb2a8f82b3d32c1bd1cff12665fb5c73937df63f627630e88fa",
+        "bytes":  82095
+    },
+    {
+        "path":  "public/assets/themes/food/pretzel.png",
+        "source":  "Memory.svg#image7_2290_4090",
+        "sha256":  "fc612dacd446f67b265f006cac9d241aace390b904b54e2ab24ceccc36ae75f6",
+        "bytes":  15183
+    },
+    {
+        "path":  "public/assets/themes/games/controller.png",
+        "source":  "Memory.svg#image28_2290_4090",
+        "sha256":  "922a4345b0ec6ffc1b703c8d7b7fd1564f66961106387b727c23d13deae86efd",
+        "bytes":  20818
+    },
+    {
+        "path":  "public/assets/themes/food/cupcake.png",
+        "source":  "Memory.svg#image14_2290_4090",
+        "sha256":  "4cf46d11c530da86f204e1934d6c41cf9b6a692f19cc13520fc0564f8ca6349a",
+        "bytes":  13163
+    },
+    {
+        "path":  "public/assets/themes/games/pac-ghost.png",
+        "source":  "Memory.svg#image29_2290_4090",
+        "sha256":  "ad06d63f72ff0745bb21ed740dda287cb2a984c0aeda85126321555526bb8c25",
+        "bytes":  14619
+    },
+    {
+        "path":  "public/assets/themes/food/chocolate-cake.png",
+        "source":  "Memory.svg#image5_2290_4090",
+        "sha256":  "4552e528e61a6fd4e19cdbc4acb92d81c74b8e4741b079ec24a31b6040dc60aa",
+        "bytes":  18280
+    },
+    {
+        "path":  "public/assets/themes/games/coin.png",
+        "source":  "Memory.svg#image32_2290_4090",
+        "sha256":  "cb0d9339fabc6c344272af4da6acc622db800f178ad1e6937cd824d41f5c2feb",
+        "bytes":  42614
+    },
+    {
+        "path":  "public/assets/themes/food/pudding.png",
+        "source":  "Memory.svg#image11_2290_4090",
+        "sha256":  "7b3723fd3c09a10b1a447957101dcb4383e5e778d5c40d1b8e93d40429422ac9",
+        "bytes":  12686
+    },
+    {
+        "path":  "public/assets/themes/games/snake.png",
+        "source":  "Memory.svg#image35_2290_4090",
+        "sha256":  "ea6328376eef3c4133741a08f9ce3f1c171043f244cbeb0c02e4cdfaadfd4692",
+        "bytes":  10873
+    },
+    {
+        "path":  "public/assets/themes/food/chocolate.png",
+        "source":  "Memory.svg#image18_2290_4090",
+        "sha256":  "7686a51224cb098f0496f451b288d6ea5b5018992900ac3f70bd35a6b32fb3f0",
+        "bytes":  4741
+    },
+    {
+        "path":  "public/assets/themes/games/level-up.png",
+        "source":  "Memory.svg#image38_2290_4090",
+        "sha256":  "c05c3ae100df420f7589fa042e1e253d4c489d0d3c51b1dc41eecbcce6dc3500",
+        "bytes":  121579
+    },
+    {
+        "path":  "public/assets/themes/food/fried-chicken.png",
+        "source":  "Memory.svg#image13_2290_4090",
+        "sha256":  "6731936ca67c0b76c03f33dd65df8167263ad57c1683dffbcdfe7945c05d0a1e",
+        "bytes":  39590
+    },
+    {
+        "path":  "public/assets/themes/games/pacman.png",
+        "source":  "Memory.svg#image31_2290_4090",
+        "sha256":  "3ddf97fb7dd915febc19a1622a4e35cd4979afa65ef22c67587f7eaa62bb01bf",
+        "bytes":  29101
+    },
+    {
+        "path":  "public/assets/themes/food/wrap.png",
+        "source":  "Memory.svg#image4_2290_4090",
+        "sha256":  "0c588b6d2f363f1e5240320fa0c4ac479c5ed2086d3762463967cfaea8b0cfc8",
+        "bytes":  37259
+    },
+    {
+        "path":  "public/assets/themes/games/handheld.png",
+        "source":  "Memory.svg#image34_2290_4090",
+        "sha256":  "43fb9a3d220e12b72743afe4357f4c7589be2f80f776fbc4fd7cba8db2cd3583",
+        "bytes":  28059
+    },
+    {
+        "path":  "public/assets/themes/food/taco.png",
+        "source":  "Memory.svg#image9_2290_4090",
+        "sha256":  "b9b1b207454024da0a105847fdec6baa84750c97190897d865cea10fa7601bd2",
+        "bytes":  47420
+    },
+    {
+        "path":  "public/assets/themes/games/puzzle.png",
+        "source":  "Memory.svg#image37_2290_4090",
+        "sha256":  "43580ebf4e94b4b6ff39033548ea0440543b6246a3e625a87f2f685aea8dd10c",
+        "bytes":  26924
+    },
+    {
+        "path":  "public/assets/themes/food/ice-cream.png",
+        "source":  "Memory.svg#image16_2290_4090",
+        "sha256":  "b67a2353fecf0c82a4a08349f1861fb9e29354d289e79bc4b02709cb98fc2a29",
+        "bytes":  13471
+    },
+    {
+        "path":  "public/assets/themes/games/ace.png",
+        "source":  "Memory.svg#image40_2290_4090",
+        "sha256":  "e25aa255eef4abab137d8eff09ffca2058b68c4c0f566b09855c3a17d83b64f5",
+        "bytes":  17396
+    },
+    {
+        "path":  "public/assets/themes/food/salad.png",
+        "source":  "Memory.svg#image10_2290_4090",
+        "sha256":  "564fc4dbfe94242117b064aa342e7d8e134729697ff9f8b3f91b5d282d6c3293",
+        "bytes":  61168
+    },
+    {
+        "path":  "public/assets/themes/games/play.png",
+        "source":  "Memory.svg#image42_2290_4090",
+        "sha256":  "16df44b2ea5781427b184c3579af3463f096e52ba1a075e2fa742efee0cf50e1",
+        "bytes":  24532
+    },
+    {
+        "path":  "public/assets/themes/food/macarons.png",
+        "source":  "Memory.svg#image17_2290_4090",
+        "sha256":  "bb1bc53a4b54947ace74687e936bd33db086adbf8b13878e5853069ef7da8273",
+        "bytes":  15465
+    },
+    {
+        "path":  "public/assets/themes/da-projects/noodles.png",
+        "source":  "Memory.zip/00_How to order icons.png",
+        "sha256":  "255015021b3ec7d9a3db52bf5684d58672ae8993a7c13b14a6e0f3b5e273e98b",
+        "bytes":  15203
+    },
+    {
+        "path":  "public/assets/themes/da-projects/soup.png",
+        "source":  "Memory.zip/00_How to order icons-1.png",
+        "sha256":  "15a8aae0bb513f6e6191454ebcb019c457cee7b8702e095dd39008d4951ae9b0",
+        "bytes":  9342
+    },
+    {
+        "path":  "public/assets/themes/da-projects/eggs.png",
+        "source":  "Memory.zip/00_How to order icons-2.png",
+        "sha256":  "733ec42ae08c8ef55ef1d91a36741d6b7fee7698ffb8a25c331ba06574912497",
+        "bytes":  14723
+    },
+    {
+        "path":  "public/assets/themes/da-projects/flower.png",
+        "source":  "Memory.zip/Logo.png",
+        "sha256":  "3c8512c310ccadbeda6337aadb3d4ea367e1c5db5b272bc4a9cfc120c8ce5247",
+        "bytes":  16063
+    },
+    {
+        "path":  "public/assets/themes/da-projects/join.png",
+        "source":  "Memory.zip/Capa 2.png",
+        "sha256":  "1867b59e83c881d59b431a44564621f5361df800ecb689ada0c2614352796fb0",
+        "bytes":  4857
+    },
+    {
+        "path":  "public/assets/themes/da-projects/chef.png",
+        "source":  "Memory.zip/Group.png",
+        "sha256":  "3cb791cb4fb3f7f52e22e17afdaaedcf12cf874199301c0bb82668ab4c9bd5a9",
+        "bytes":  40194
+    },
+    {
+        "path":  "public/assets/themes/da-projects/project-green.png",
+        "source":  "Memory.zip/Poll app.png",
+        "sha256":  "fc5cbd3bcf791a7459c3581953ffcc7bdbe8ddaa71d7ece6fff5d7a234036d71",
+        "bytes":  5144
+    },
+    {
+        "path":  "public/assets/themes/da-projects/shopping.png",
+        "source":  "Memory.zip/icons buttons.png",
+        "sha256":  "617586a211915bd37fd5deb33c6b20ea2923a25d6948d5d2db0e50f09c3fc4e7",
+        "bytes":  10439
+    },
+    {
+        "path":  "public/assets/themes/da-projects/pokeball.png",
+        "source":  "Memory.zip/Poll app-1.png",
+        "sha256":  "3acdfcc16c685f21415127306b5599e9de32eebc3693e848fe33719c4772be2e",
+        "bytes":  24883
+    },
+    {
+        "path":  "public/assets/themes/da-projects/tic-tac-toe.png",
+        "source":  "Memory.zip/Poll app-2.png",
+        "sha256":  "855f0eec32afda197ad7b53615185125b4ed0c053f055c1fc04c0acd5641a28c",
+        "bytes":  14262
+    },
+    {
+        "path":  "public/assets/themes/da-projects/smile.png",
+        "source":  "Memory.zip/Capa_1.png",
+        "sha256":  "298723e8ff3af0f8eb2f349537bd4fc4aeaf71bb96fe8490ef8400f0e141f05a",
+        "bytes":  12283
+    },
+    {
+        "path":  "public/assets/themes/da-projects/arrow.png",
+        "source":  "Memory.zip/Poll app-3.png",
+        "sha256":  "c021bf101106fe19fc3b30a0571179cf0fd9fdbdd63d53c4553838a87b0e6ef0",
+        "bytes":  38446
+    },
+    {
+        "path":  "public/assets/themes/da-projects/chat.png",
+        "source":  "Memory.zip/Poll app-4.png",
+        "sha256":  "e97f8e02e7187e2072cd05291ff814b3b83b3a75284683634884ea5b013acb01",
+        "bytes":  9524
+    },
+    {
+        "path":  "public/assets/themes/da-projects/sombrero.png",
+        "source":  "Memory.zip/Poll app-5.png",
+        "sha256":  "17a231b8a3942ec36990abe037cd4cbc5d5748009f0b196e13e623da15c11f75",
+        "bytes":  15531
+    },
+    {
+        "path":  "public/assets/themes/da-projects/tree.png",
+        "source":  "Memory.zip/Group-1.png",
+        "sha256":  "b89dc73806a77441e803f7faa9c2d5c889aad779a1714b6f84e329a2e815c3cc",
+        "bytes":  8674
+    },
+    {
+        "path":  "public/assets/themes/da-projects/profile.png",
+        "source":  "Memory.zip/Poll app-6.png",
+        "sha256":  "8f5a2a77d893678d909072a4406b0e508738f2839a4c8180b20e68c1f72f7431",
+        "bytes":  16087
+    },
+    {
+        "path":  "public/assets/themes/da-projects/wave.png",
+        "source":  "Memory.zip/Poll app-7.png",
+        "sha256":  "95f01b08f32a5f6b029edcf5b3da69e8197f2f1669dc75b83a1e92426725d6d1",
+        "bytes":  9214
+    },
+    {
+        "path":  "public/assets/themes/da-projects/currency.png",
+        "source":  "Memory.zip/Poll app-8.png",
+        "sha256":  "5d14f7dfd8b8dd8c8fb0e5bf007dc5e6ab5a94560561acd2ed23a28ee6af0cfe",
+        "bytes":  19152
+    },
+    {
+        "path":  "public/assets/icons/card-back-mark.png",
+        "source":  "Memory.svg#image0_2290_4090",
+        "sha256":  "6ab6b565abd81b5d243d0bfa0e4cca79d12366e262ced32aeb17f5990ab8cca0",
+        "bytes":  23250
+    },
+    {
+        "path":  "public/assets/icons/controller.svg",
+        "source":  "Memory.svg Play controller path",
+        "sha256":  "653d711bba432f6631831c760402d6fac9dc0086d74a883980642d463ad2bd01",
+        "bytes":  4236
+    },
+    {
+        "path":  "public/assets/icons/play-arrow.svg",
+        "source":  "Memory.svg Play arrow path",
+        "sha256":  "021d7516397eb43b81e37c7d6e6f45c3a31a9520584bff997fa66f82a0e97492",
+        "bytes":  654
+    },
+    {
+        "path":  "public/assets/icons/palette.svg",
+        "source":  "Memory.svg palette component",
+        "sha256":  "0f327df7bfdd54ac9c44109ca9c574cf6cb177932521921ef8ea890d13cde2b3",
+        "bytes":  3547
+    }
+]
