@@ -110,8 +110,8 @@
   width: min(100%, var(--board-width));
   margin-inline: auto;
 
-  &[data-size='4x6'] { --board-width: 800px; }
-  &[data-size='6x6'] { --board-width: 750px; --board-gap: 6px; }
+  &[data-size='4x6'] { --columns: 6; --board-width: 800px; }
+  &[data-size='6x6'] { --columns: 6; --board-width: 750px; --board-gap: 6px; }
 }
 
 @media (min-width: 1440px) {

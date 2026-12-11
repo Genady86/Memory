@@ -1,9 +1,9 @@
 import { BOARD_LABELS, PLAYER_LABELS, THEME_LABELS } from '../config/themes';
 import { requireElement } from '../dom';
-import { BOARD_DIMENSIONS, createDeck } from '../game/deck';
+import { createDeck } from '../game/deck';
 import { MemoryRound } from '../game/memory-round';
 import type { RoundState } from '../game/memory-round';
-import type { BoardDimensions, MemoryCard } from '../types/card';
+import type { MemoryCard } from '../types/card';
 import type { GameSettings, Theme } from '../types/settings';
 import { renderCard, updateCard } from './card-view';
 import { updateScore } from './score-view';
@@ -30,16 +30,11 @@ let activeTheme: Theme = 'code-vibes';
  * @param settings - Validated game configuration.
  */
 function configureBoard(settings: GameSettings): void {
-  const SIZE: BoardDimensions = BOARD_DIMENSIONS[settings.boardSize];
   activeTheme = settings.theme;
   SCREEN.dataset.theme = settings.theme;
   SCREEN.dataset.player = settings.playerColor;
   BOARD.dataset.size = settings.boardSize;
-  BOARD.style.setProperty('--columns', String(SIZE.columns));
-  SUMMARY.textContent = [
-    THEME_LABELS[settings.theme], PLAYER_LABELS[settings.playerColor],
-    BOARD_LABELS[settings.boardSize]
-  ].join(' / ');
+  SUMMARY.textContent = `${THEME_LABELS[settings.theme]} / ${PLAYER_LABELS[settings.playerColor]} / ${BOARD_LABELS[settings.boardSize]}`;
 }
 
 /**
@@ -79,20 +74,54 @@ function refreshBoard(): void {
 }
 
 /**
- * Renders a card and binds it to its owning round only.
+ * Renders a card and remembers its matching button.
  *
  * @param card - Card model.
- * @param round - Round that owns the card.
  * @returns Card button.
  */
-function createCardView(card: MemoryCard, round: MemoryRound): HTMLButtonElement {
-  const BUTTON: HTMLButtonElement = renderCard(card, (): void => {
-    if (activeRound === round && !isExitDialogOpen()) {
-      round.select(card);
-    }
-  });
+function createCardView(card: MemoryCard): HTMLButtonElement {
+  const BUTTON: HTMLButtonElement = renderCard(card);
   CARD_VIEWS.push({ card: card, button: BUTTON });
   return BUTTON;
+}
+
+/**
+ * Finds the card belonging to a clicked button.
+ *
+ * @param button - Button found in the board.
+ * @returns The matching card or null.
+ */
+function findCard(button: HTMLButtonElement): MemoryCard | null {
+  for (const view of CARD_VIEWS) {
+    if (view.button === button) {
+      return view.card;
+    }
+  }
+  return null;
+}
+
+/**
+ * Handles clicks on the board, including clicks on nested card images.
+ *
+ * @param event - Click event from the board.
+ */
+function selectCard(event: MouseEvent): void {
+  const TARGET: HTMLElement | null = event.target as HTMLElement | null;
+  if (!TARGET || activeRound === null || isExitDialogOpen()) {
+    return;
+  }
+  const BUTTON: HTMLButtonElement | null = TARGET.closest('.memory-card') as HTMLButtonElement | null;
+  if (BUTTON) {
+    const CARD: MemoryCard | null = findCard(BUTTON);
+    if (CARD) {
+      activeRound.select(CARD);
+    }
+  }
+}
+
+/** Connects one click listener to the entire board. */
+export function initGameBoard(): void {
+  BOARD.addEventListener('click', selectCard);
 }
 
 /**
@@ -107,7 +136,7 @@ export function prepareBoard(settings: GameSettings): void {
   activeRound = ROUND;
   configureBoard(settings);
   for (const card of CARDS) {
-    BOARD.appendChild(createCardView(card, ROUND));
+    BOARD.appendChild(createCardView(card));
   }
   refreshBoard();
 }
@@ -123,7 +152,7 @@ export function clearBoard(): void {
   }
   activeRound = null;
   CARD_VIEWS.length = 0;
-  BOARD.replaceChildren();
+  BOARD.textContent = '';
   delete BOARD.dataset.phase;
   STATUS.textContent = '';
 }

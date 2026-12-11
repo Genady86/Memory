@@ -76,7 +76,22 @@ export class MemoryRound {
    */
   canSelect(card: MemoryCard): boolean {
     const IS_OPEN: boolean = this.phase === 'ready' || this.phase === 'one-open';
-    return IS_OPEN && this.cards.includes(card) && !card.isFlipped && !card.isMatched;
+    return IS_OPEN && this.hasCard(card) && !card.isFlipped && !card.isMatched;
+  }
+
+  /**
+   * Checks that a card belongs to this round.
+   *
+   * @param card - Candidate card.
+   * @returns Whether the exact card object belongs to this deck.
+   */
+  private hasCard(card: MemoryCard): boolean {
+    for (const item of this.cards) {
+      if (item === card) {
+        return true;
+      }
+    }
+    return false;
   }
 
   /**

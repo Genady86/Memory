@@ -1,4 +1,4 @@
-import { clearBoard, prepareBoard } from './game-board';
+import { clearBoard, prepareBoard, initGameBoard } from './game-board';
 import { requireElement, requireButton, requireForm } from '../dom';
 import { completeSettings, readSelection } from '../game/settings-selection';
 import type { GameSettings, SettingsSelection } from '../types/settings';
@@ -83,6 +83,7 @@ function returnToHome(): void {
  * Connects settings controls and initializes their state.
  */
 export function initSettingsScreen(): void {
+  initGameBoard();
   FORM.addEventListener('change', refreshSettings);
   FORM.addEventListener('submit', startGame);
   initExitDialog(returnToSettings);

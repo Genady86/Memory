@@ -32,13 +32,13 @@ const MOTIF_NAMES: MotifNames = {
 };
 
 /**
- * Creates a deployment-relative URL for a public asset.
+ * Creates a relative URL for the Vite public assets directory.
  *
  * @param path - Path relative to the assets directory.
  * @returns Asset URL.
  */
 export function assetUrl(path: string): string {
-  return `${import.meta.env.BASE_URL}assets/${path}`;
+  return `./assets/${path}`;
 }
 
 /**

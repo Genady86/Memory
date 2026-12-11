@@ -15,6 +15,8 @@ export const BOARD_DIMENSIONS: BoardSizes = {
   '6x6': { rows: 6, columns: 6 }
 };
 
+const CARDS_PER_PAIR: number = 2;
+
 /**
  * Creates two separate cards for each available motif.
  *
@@ -69,7 +71,7 @@ function chooseMotifs(motifs: CardMotif[], count: number): CardMotif[] {
  */
 export function createDeck(settings: GameSettings): MemoryCard[] {
   const SIZE: BoardDimensions = BOARD_DIMENSIONS[settings.boardSize];
-  const COUNT: number = SIZE.rows * SIZE.columns / 2;
+  const COUNT: number = SIZE.rows * SIZE.columns / CARDS_PER_PAIR;
   const MOTIFS: CardMotif[] = chooseMotifs(getMotifs(settings.theme), COUNT);
   const CARDS: MemoryCard[] = createPairs(MOTIFS);
   shuffleCards(CARDS);

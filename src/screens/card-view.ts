@@ -68,18 +68,16 @@ function cloneCardButton(): HTMLButtonElement {
 }
 
 /**
- * Creates a native button and delegates selections to the round.
+ * Creates a card button from the separate HTML template.
  *
  * @param card - Card model.
- * @param onSelect - Callback for a card selection.
  * @returns Interactive card element.
  */
-export function renderCard(card: MemoryCard, onSelect: (card: MemoryCard) => void): HTMLButtonElement {
+export function renderCard(card: MemoryCard): HTMLButtonElement {
   const BUTTON: HTMLButtonElement = cloneCardButton();
   BUTTON.dataset.cardId = String(card.id);
   BUTTON.dataset.motif = card.motif.id;
   setCardImages(BUTTON, card);
   updateCard(BUTTON, card, true);
-  BUTTON.addEventListener('click', (): void => onSelect(card));
   return BUTTON;
 }
