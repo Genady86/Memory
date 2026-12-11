@@ -94,6 +94,7 @@ try {
           check(byId('blue-score').textContent === '0' && byId('orange-score').textContent === '0', 'Initial score');
           check(byId('current-player').textContent.toLowerCase().includes(player), 'Starting player label');
           check(new Set(deck.map(c => c.dataset.cardId)).size === deck.length, 'Unique IDs');
+          check(deck.every((c,i)=>Number(c.dataset.cardId)===i && c.getAttribute('aria-label')==='Card '+(i+1)+', covered'), 'Covered card labels follow board position');
           const counts = {};
           for (const c of deck) counts[c.dataset.motif] = (counts[c.dataset.motif] ?? 0) + 1;
           check(Object.values(counts).every(count => count === 2), 'Pair integrity');
@@ -191,7 +192,10 @@ try {
         check(points(turn) === before + 1 && player() === turn, 'Match awards point and retains turn');
         check(points('blue') + points('orange') === count, 'Score conservation');
         check(matched().length === count * 2, 'Match state');
+        if (count === groups.size) byId('return-settings-button').click();
         await waitPhase(count === groups.size ? 'complete' : 'ready');
+        if (count === groups.size) check(!byId('exit-dialog').open, 'Completion closes open dialog');
+        check(pair.every(c=>c.tabIndex===-1), 'Matched cards removed from tab sequence');
         pair[0].click(); pair[1].click();
         check(matched().length === count * 2 && open().length === 0 && points('blue') + points('orange') === count, 'Matched cards must remain and not score twice');
       }
@@ -224,8 +228,8 @@ try {
     }, outcome === 'orange' ? 'orange' : 'blue', outcome, theme);
     await sleep(950);
     const screenshot = await call('Page.captureScreenshot', { format: 'png' });
-    fs.mkdirSync('docs/m1-6-screens/results', { recursive: true });
-    fs.writeFileSync('docs/m1-6-screens/results/' + theme + '-' + timed.outcome + '.png', Buffer.from(screenshot.data, 'base64'));
+    fs.mkdirSync('docs/m2-0-screens/results', { recursive: true });
+    fs.writeFileSync('docs/m2-0-screens/results/' + theme + '-' + timed.outcome + '.png', Buffer.from(screenshot.data, 'base64'));
     await evaluate(() => {
       const byId = id => document.getElementById(id);
       byId('result-home-button').click();
@@ -275,8 +279,8 @@ try {
     if (width >= 1440) { assert.equal(home.buttonWidth,250); assert.equal(home.buttonHeight,98); assert.equal(home.titleSize,'140px'); }
     const save = async name => {
       const screenshot=await call('Page.captureScreenshot',{format:'png'});
-      fs.mkdirSync('docs/m1-6-screens/layout',{recursive:true});
-      fs.writeFileSync('docs/m1-6-screens/layout/'+width+'-'+name+'.png',Buffer.from(screenshot.data,'base64'));
+      fs.mkdirSync('docs/m2-0-screens/layout',{recursive:true});
+      fs.writeFileSync('docs/m2-0-screens/layout/'+width+'-'+name+'.png',Buffer.from(screenshot.data,'base64'));
     };
     if ([320,1440,1920].includes(width)) await save('home');
     const layouts=await evaluate(async () => {
@@ -325,9 +329,68 @@ try {
     report.layoutChecks.push({width,height,home,layouts,reducedMotion:true});
     console.log('Layout '+width+'x'+height+' PASS');
   }
+  report.edgeCases = [];
+  for (const [size, theme] of [['4x6','games'],['6x6','food']]) {
+    await call('Page.navigate',{url});
+    await sleep(350);
+    const edge=await evaluate(async (size,theme)=>{
+      const byId=id=>document.getElementById(id);
+      const check=(v,m)=>{if(!v)throw Error(m);};
+      const wait=ms=>new Promise(r=>setTimeout(r,ms));
+      const choose=(n,v)=>byId('settings-form').querySelector('[name="'+n+'"][value="'+v+'"]').click();
+      const start=()=>{byId('start-button').click();choose('theme',theme);choose('player','blue');choose('board',size);byId('start-game-button').click();};
+      const board=byId('memory-board');
+      start();
+      const groups=new Map();
+      for(const c of board.querySelectorAll('.memory-card'))groups.set(c.dataset.motif,[...(groups.get(c.dataset.motif)??[]),c]);
+      for(const pair of groups.values()){
+        pair[0].click();pair[1].click();
+        for(let i=0;i<100&&board.dataset.phase==='checking';i++)await wait(20);
+        check(['ready','complete'].includes(board.dataset.phase),'Larger board phase');
+      }
+      check(Number(byId('result-blue-score').textContent)===groups.size,'Larger board score');
+      check(byId('result-screen').dataset.stage==='game-over','Early result stage');
+      byId('result-home-button').click();
+      start();
+      board.querySelector('.memory-card').click();
+      await wait(1800);
+      check(byId('result-screen').hidden && !byId('game-screen').hidden && board.dataset.phase==='one-open','Old result timer must not reopen screen');
+      return {size,theme,pairs:groups.size,earlyResultExit:true};
+    },size,theme);
+    report.edgeCases.push(edge);
+    console.log('Edge case '+size+' PASS');
+  }
+  report.contrast=[];
+  await call('Page.navigate',{url});
+  await sleep(350);
+  const contrast=await evaluate(()=>{
+    const byId=id=>document.getElementById(id);
+    const choose=(n,v)=>byId('settings-form').querySelector('[name="'+n+'"][value="'+v+'"]').click();
+    const rgb=s=>s.match(/[\d.]+/g).map(Number);
+    const blend=(a,b)=>a.slice(0,3).map((v,i)=>v*(a[3]??1)+b[i]*(1-(a[3]??1)));
+    const bg=el=>{const c=rgb(getComputedStyle(el).backgroundColor);return c[3]===1||c.length===3?c.slice(0,3):blend(c,el.parentElement?bg(el.parentElement):[255,255,255]);};
+    const lum=c=>c.slice(0,3).map(v=>{v/=255;return v<=0.04045?v/12.92:((v+0.055)/1.055)**2.4;}).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
+    const ratio=el=>{const f=lum(rgb(getComputedStyle(el).color)),b=lum(bg(el));return (Math.max(f,b)+.05)/(Math.min(f,b)+.05);};
+    const rows=[];
+    byId('start-button').click();
+    for(const theme of ['code-vibes','games','da-projects','food']){
+      choose('theme',theme);choose('player','blue');choose('board','4x4');byId('start-game-button').click();
+      const game=byId('game-screen');
+      const elements=[game.querySelector('.game-screen__blue'),game.querySelector('.game-screen__orange'),byId('current-player'),byId('return-settings-button'),byId('round-status')];
+      byId('return-settings-button').click();
+      elements.push(byId('cancel-exit-button'),byId('confirm-exit-button'));
+      const result=elements.map(e=>({label:e.id||e.className,ratio:Number(ratio(e).toFixed(2))}));
+      rows.push({theme,controls:result});
+      byId('confirm-exit-button').click();
+    }
+    return rows;
+  });
+  report.contrast=contrast;
+  console.log('Contrast:',JSON.stringify(contrast));
+  assert.ok(contrast.every(t=>t.controls.every(c=>c.ratio>=4.5)),'Contrast below 4.5:1');
   assert.deepEqual(report.errors, []);
   report.passed = true;
-  fs.writeFileSync('docs/m1-6-browser-report.json', JSON.stringify(report, null, 2) + '\n');
+  fs.writeFileSync('docs/m2-0-browser-report.json', JSON.stringify(report, null, 2) + '\n');
   console.log('Browser PASS: 72 configurations, 12 complete rounds, 0 browser errors');
 } finally {
   if (socket) socket.close();

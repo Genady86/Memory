@@ -1,0 +1,322 @@
+{
+  "files": [
+    "src/dom.ts",
+    "src/main.ts",
+    "src/config/card-catalog.ts",
+    "src/config/themes.ts",
+    "src/game/deck.ts",
+    "src/game/memory-round.ts",
+    "src/game/settings-selection.ts",
+    "src/screens/card-view.ts",
+    "src/screens/exit-dialog.ts",
+    "src/screens/game-board.ts",
+    "src/screens/home-screen.ts",
+    "src/screens/result-screen.ts",
+    "src/screens/score-view.ts",
+    "src/screens/settings-preview.ts",
+    "src/screens/settings-screen.ts",
+    "src/types/card.ts",
+    "src/types/settings.ts"
+  ],
+  "functions": [
+    {
+      "file": "src/dom.ts",
+      "name": "requireElement",
+      "lines": 9
+    },
+    {
+      "file": "src/config/card-catalog.ts",
+      "name": "assetUrl",
+      "lines": 3
+    },
+    {
+      "file": "src/config/card-catalog.ts",
+      "name": "createMotif",
+      "lines": 8
+    },
+    {
+      "file": "src/config/card-catalog.ts",
+      "name": "getMotifs",
+      "lines": 5
+    },
+    {
+      "file": "src/game/deck.ts",
+      "name": "shuffle",
+      "lines": 8
+    },
+    {
+      "file": "src/game/deck.ts",
+      "name": "createCard",
+      "lines": 3
+    },
+    {
+      "file": "src/game/deck.ts",
+      "name": "createDeck",
+      "lines": 12
+    },
+    {
+      "file": "src/game/memory-round.ts",
+      "name": "constructor",
+      "lines": 6
+    },
+    {
+      "file": "src/game/memory-round.ts",
+      "name": "getState",
+      "lines": 10
+    },
+    {
+      "file": "src/game/memory-round.ts",
+      "name": "canSelect",
+      "lines": 4
+    },
+    {
+      "file": "src/game/memory-round.ts",
+      "name": "select",
+      "lines": 13
+    },
+    {
+      "file": "src/game/memory-round.ts",
+      "name": "dispose",
+      "lines": 9
+    },
+    {
+      "file": "src/game/memory-round.ts",
+      "name": "setPhase",
+      "lines": 4
+    },
+    {
+      "file": "src/game/memory-round.ts",
+      "name": "comparePair",
+      "lines": 9
+    },
+    {
+      "file": "src/game/memory-round.ts",
+      "name": "markPair",
+      "lines": 8
+    },
+    {
+      "file": "src/game/memory-round.ts",
+      "name": "closePair",
+      "lines": 6
+    },
+    {
+      "file": "src/game/memory-round.ts",
+      "name": "finishMismatch",
+      "lines": 4
+    },
+    {
+      "file": "src/game/memory-round.ts",
+      "name": "getOutcome",
+      "lines": 9
+    },
+    {
+      "file": "src/game/memory-round.ts",
+      "name": "finishTurn",
+      "lines": 4
+    },
+    {
+      "file": "src/game/memory-round.ts",
+      "name": "schedule",
+      "lines": 13
+    },
+    {
+      "file": "src/game/settings-selection.ts",
+      "name": "parseTheme",
+      "lines": 7
+    },
+    {
+      "file": "src/game/settings-selection.ts",
+      "name": "parsePlayer",
+      "lines": 3
+    },
+    {
+      "file": "src/game/settings-selection.ts",
+      "name": "parseBoard",
+      "lines": 3
+    },
+    {
+      "file": "src/game/settings-selection.ts",
+      "name": "readSelection",
+      "lines": 8
+    },
+    {
+      "file": "src/game/settings-selection.ts",
+      "name": "completeSettings",
+      "lines": 10
+    },
+    {
+      "file": "src/screens/card-view.ts",
+      "name": "getCardLabel",
+      "lines": 7
+    },
+    {
+      "file": "src/screens/card-view.ts",
+      "name": "updateCard",
+      "lines": 8
+    },
+    {
+      "file": "src/screens/card-view.ts",
+      "name": "setCardImages",
+      "lines": 9
+    },
+    {
+      "file": "src/screens/card-view.ts",
+      "name": "renderCard",
+      "lines": 12
+    },
+    {
+      "file": "src/screens/exit-dialog.ts",
+      "name": "openExitDialog",
+      "lines": 6
+    },
+    {
+      "file": "src/screens/exit-dialog.ts",
+      "name": "closeExitDialog",
+      "lines": 5
+    },
+    {
+      "file": "src/screens/exit-dialog.ts",
+      "name": "isExitDialogOpen",
+      "lines": 3
+    },
+    {
+      "file": "src/screens/exit-dialog.ts",
+      "name": "initExitDialog",
+      "lines": 8
+    },
+    {
+      "file": "src/screens/game-board.ts",
+      "name": "configureBoard",
+      "lines": 12
+    },
+    {
+      "file": "src/screens/game-board.ts",
+      "name": "getStatus",
+      "lines": 11
+    },
+    {
+      "file": "src/screens/game-board.ts",
+      "name": "refreshBoard",
+      "lines": 14
+    },
+    {
+      "file": "src/screens/game-board.ts",
+      "name": "createCardView",
+      "lines": 9
+    },
+    {
+      "file": "src/screens/game-board.ts",
+      "name": "prepareBoard",
+      "lines": 13
+    },
+    {
+      "file": "src/screens/game-board.ts",
+      "name": "clearBoard",
+      "lines": 10
+    },
+    {
+      "file": "src/screens/home-screen.ts",
+      "name": "openSettings",
+      "lines": 5
+    },
+    {
+      "file": "src/screens/home-screen.ts",
+      "name": "openHome",
+      "lines": 5
+    },
+    {
+      "file": "src/screens/home-screen.ts",
+      "name": "initHomeScreen",
+      "lines": 4
+    },
+    {
+      "file": "src/screens/result-screen.ts",
+      "name": "cancelTimer",
+      "lines": 6
+    },
+    {
+      "file": "src/screens/result-screen.ts",
+      "name": "hideResult",
+      "lines": 7
+    },
+    {
+      "file": "src/screens/result-screen.ts",
+      "name": "revealResult",
+      "lines": 11
+    },
+    {
+      "file": "src/screens/result-screen.ts",
+      "name": "configureResult",
+      "lines": 12
+    },
+    {
+      "file": "src/screens/result-screen.ts",
+      "name": "showResult",
+      "lines": 11
+    },
+    {
+      "file": "src/screens/result-screen.ts",
+      "name": "initResultScreen",
+      "lines": 4
+    },
+    {
+      "file": "src/screens/score-view.ts",
+      "name": "updateScore",
+      "lines": 6
+    },
+    {
+      "file": "src/screens/settings-preview.ts",
+      "name": "showThemeArtwork",
+      "lines": 6
+    },
+    {
+      "file": "src/screens/settings-preview.ts",
+      "name": "updatePreview",
+      "lines": 8
+    },
+    {
+      "file": "src/screens/settings-preview.ts",
+      "name": "updateSummary",
+      "lines": 8
+    },
+    {
+      "file": "src/screens/settings-screen.ts",
+      "name": "getGameSettings",
+      "lines": 3
+    },
+    {
+      "file": "src/screens/settings-screen.ts",
+      "name": "refreshSettings",
+      "lines": 6
+    },
+    {
+      "file": "src/screens/settings-screen.ts",
+      "name": "openGameSetup",
+      "lines": 6
+    },
+    {
+      "file": "src/screens/settings-screen.ts",
+      "name": "startGame",
+      "lines": 8
+    },
+    {
+      "file": "src/screens/settings-screen.ts",
+      "name": "returnToSettings",
+      "lines": 6
+    },
+    {
+      "file": "src/screens/settings-screen.ts",
+      "name": "returnToHome",
+      "lines": 9
+    },
+    {
+      "file": "src/screens/settings-screen.ts",
+      "name": "initSettingsScreen",
+      "lines": 7
+    }
+  ],
+  "maxLines": 14,
+  "htmlIds": 39,
+  "originalAssets": 76,
+  "limitations": "Regex checks of named functions and source structure plus manual review; not a full parser, HTML validator or WCAG certification. Inline callbacks reviewed manually."
+}
