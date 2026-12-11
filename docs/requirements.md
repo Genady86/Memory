@@ -1,6 +1,6 @@
 # Memory - Anforderungsmatrix
 
-Stand: M1.4, 11.12.2026. Verbindliche Quelle: [offizielle Checkliste](memory-checklist.md). Diese Matrix ist eine eigene Arbeitsdokumentation, keine Abnahme durch die Akademie. PASS bezeichnet den konkret getesteten Umfang.
+Stand: M1.5, 11.12.2026. Verbindliche Quelle: [offizielle Checkliste](memory-checklist.md). Diese Matrix ist eine eigene Arbeitsdokumentation, keine Abnahme durch die Akademie. PASS bezeichnet den konkret getesteten Umfang.
 
 | ID | Anforderung | Status | Nachweis / Restarbeit |
 |---|---|---|---|
@@ -17,9 +17,9 @@ Stand: M1.4, 11.12.2026. Verbindliche Quelle: [offizielle Checkliste](memory-che
 | US4.2 | Theme-Farben und Motive | PASS (funktional) | m1-2-test-report.json, m1-4-browser-report.json; finale visuelle Pr?fung offen |
 | US4.3 | Punktestand, aktueller Spieler, Exit Game | PASS | m1-4-browser-report.json, tests/memory-round.test.mjs |
 | US4.4 | Fl?ssige Kartenanimation | PASS (funktional) | m1-2-test-report.json; m1-4-browser-report.json |
-| US5.1 | Game-over-Anzeige mit Punktestand | Teilweise | Abschlussstatus und Punkte vorhanden; eigener Figma-Screen M1.5 offen |
-| US5.2 | Neue Runde nach Spielende | PASS (?ber Exit Game / Settings) | tests/browser-round.mjs, Neustart nach vollst?ndiger Runde |
-| US5.3 | Gewinner mit meisten Punkten angezeigt | PASS (funktional) | m1-4-browser-report.json, 18 modellbasierte Ergebnisszenarien; eigener Winner-Screen M1.5 offen |
+| US5.1 | Game-over-Anzeige mit Punktestand | PASS (funktional) | m1-5-browser-report.json; eigene Ergebnisansicht, finaler visueller Figma-Abgleich offen |
+| US5.2 | Neue Runde nach Spielende | PASS | m1-5-browser-report.json; Back to start und Settings-Reset in 12 Runden |
+| US5.3 | Gewinner mit meisten Punkten angezeigt | PASS (funktional) | m1-5-browser-report.json; alle vier Themes mit beiden Siegerfarben und Draw; exakter Figma-Abgleich offen |
 | CC1 | HTML Coding Conventions | Teilweise | gezielte bisherige Pr?fungen; vollst?ndiger Dokumentabgleich M2.0 |
 | CC2 | TypeScript Coding Conventions | Teilweise | m1-4-code-audit.json; vollst?ndiger Dokumentabgleich M2.0 |
 
@@ -27,7 +27,7 @@ Stand: M1.4, 11.12.2026. Verbindliche Quelle: [offizielle Checkliste](memory-che
 Die Checkliste definiert keine konkrete Punktezahl pro Paar und keinen Zeitpunkt des Spielerwechsels. Wir verwenden einen Punkt je Paar, bei Treffern bleibt der Spieler am Zug, bei Fehlern wechselt er nach der Schlie?animation. Die ausgew?hlte Farbe beginnt. Beide Punkte starten bei null. Bei gleichen Punkten endet die Runde unentschieden. Die Summe der Punkte entspricht der Anzahl gefundener Paare.
 
 ## Zusatzfunktionen f?r die Abgabe
-Vier Themes, 72 Originalmotive, lokale Fonts, Theme-Vorschau, Tastaturbedienung, Reduced Motion, sichere Timer, Eingabesperre, automatisierte Tests. Widescreen-Abgleich und Ergebnis-Screens sind noch offen.
+Vier Themes, 72 Originalmotive, lokale Fonts, Theme-Vorschau, Tastaturbedienung, Reduced Motion, sichere Timer, Eingabesperre, automatisierte Tests. Ergebnisbildschirme, Gewinner-Konfetti mit 1440px-Breakpoint und Back to start sind implementiert und funktional getestet. Originale Ergebnisgrafiken und finaler Figma-Abgleich bleiben offen.
 
 ## Reproduzierbare Tests
 - npm test

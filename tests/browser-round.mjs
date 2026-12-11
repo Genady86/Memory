@@ -47,7 +47,7 @@ try {
   });
   const call = (method, params = {}) => new Promise((resolve, reject) => {
     const next = ++id;
-    const timer = setTimeout(() => { waiting.delete(next); reject(Error('CDP timeout: ' + method)); }, 15000);
+    const timer = setTimeout(() => { waiting.delete(next); reject(Error('CDP timeout: ' + method)); }, 30000);
     waiting.set(next, { resolve, reject, timer });
     socket.send(JSON.stringify({ id: next, method, params }));
   });
@@ -124,7 +124,11 @@ try {
       return results;
     });
     assert.equal(cases.length, 24);
-    const timed = await evaluate(async (starter, target) => {
+    const timedResults = [];
+    for (const theme of ['code-vibes', 'games', 'da-projects', 'food']) {
+    const outcomeIndex = ([1440, 1920, 390].indexOf(width) + ['code-vibes', 'games', 'da-projects', 'food'].indexOf(theme)) % 3;
+    const outcome = ['blue', 'orange', 'draw'][outcomeIndex];
+    const timed = await evaluate(async (starter, target, theme) => {
       const byId = id => document.getElementById(id), board = byId('memory-board');
       const check = (condition, message) => { if (!condition) throw Error(message); };
       const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -144,10 +148,12 @@ try {
       const player = () => byId('game-screen').dataset.player;
       const points = color => Number(byId(color + '-score').textContent);
       const other = starter === 'blue' ? 'orange' : 'blue';
+      byId('settings-form').querySelector('[name="theme"][value="' + theme + '"]').click();
       byId('settings-form').querySelector('[name="player"][value="' + starter + '"]').click();
       byId('settings-form').querySelector('[name="board"][value="4x4"]').click();
       start();
       let deck = cards(), a = deck[0], b = deck.find(c => c.dataset.motif !== a.dataset.motif);
+      if (theme === 'code-vibes') {
       a.click(); b.click();
       check(open().length === 2 && player() === starter, 'Mismatch reveal');
       await waitPhase('closing');
@@ -161,6 +167,7 @@ try {
       await wait(1600);
       check(phase() === 'one-open' && open().length === 1 && matched().length === 0 && player() === starter && points('blue') + points('orange') === 0, 'Stale timer affected new round');
       exit(); start();
+      }
       deck = cards();
       const groups = new Map();
       for (const c of deck) groups.set(c.dataset.motif, [...(groups.get(c.dataset.motif) ?? []), c]);
@@ -188,12 +195,48 @@ try {
       check(result.toLowerCase().includes(target === 'draw' ? 'draw' : target + ' player wins'), 'Winner status');
       const scores = { blue: points('blue'), orange: points('orange') };
       check(scores[starter] === split && scores[other] === pairs.length - split, 'Final scores');
-      return { mismatches: 2, staleTimer: true, completedPairs: count, complete: phase() === 'complete', starter, outcome: target, scores };
-    }, width === 1920 ? 'orange' : 'blue', width === 390 ? 'draw' : width === 1920 ? 'orange' : 'blue');
+      const screen = byId('result-screen');
+      check(!screen.hidden && byId('game-screen').hidden, 'Result screen replaces game');
+      check(screen.dataset.stage === 'game-over' && screen.dataset.theme === theme, 'Game over stage/theme');
+      check(byId('result-details').hidden && byId('result-confetti').hidden, 'Game over before reveal');
+      check(Number(byId('result-blue-score').textContent) === scores.blue && Number(byId('result-orange-score').textContent) === scores.orange, 'Final score visible');
+      check(Math.abs(screen.querySelector('.result-screen__points').getBoundingClientRect().width - 323) < 1, 'Score panel width');
+      if (theme === 'code-vibes') await wait(1800); else byId('show-result-button').click();
+      check(screen.dataset.stage === 'outcome' && screen.dataset.outcome === target, 'Result stage and outcome');
+      check(!byId('result-details').hidden && byId('show-result-button').hidden, 'Outcome visible');
+      check(byId('result-outcome').textContent.toLowerCase() === (target === 'draw' ? 'draw' : target + ' player'), 'Outcome label');
+      check(byId('result-confetti').hidden === (target === 'draw'), 'Confetti winner only');
+      const strip = screen.querySelector('.result-confetti__strip');
+      const confettiWidth = strip.getBoundingClientRect().width;
+      if (target !== 'draw') {
+        check(Math.abs(confettiWidth - Math.min(innerWidth, innerWidth >= 1440 ? 1440 : 990)) < 1, 'Responsive confetti strip');
+        check(getComputedStyle(strip).backgroundImage.includes(innerWidth >= 1440 ? 'confetti-wide.svg' : 'confetti.svg'), 'Correct confetti variant');
+      }
+      check(document.documentElement.scrollWidth <= innerWidth, 'Result overflow');
+      check(document.activeElement === byId('result-home-button'), 'Result focus');
+      return { mismatches: theme === 'code-vibes' ? 2 : 1, staleTimer: theme === 'code-vibes', completedPairs: count, complete: true, starter, outcome: target, scores, theme, confettiWidth, scoreWidth: screen.querySelector('.result-screen__points').getBoundingClientRect().width };
+    }, outcome === 'orange' ? 'orange' : 'blue', outcome, theme);
+    await sleep(950);
+    const screenshot = await call('Page.captureScreenshot', { format: 'png' });
+    fs.mkdirSync('docs/result-screens', { recursive: true });
+    fs.writeFileSync('docs/result-screens/' + theme + '-' + timed.outcome + '.png', Buffer.from(screenshot.data, 'base64'));
+    await evaluate(() => {
+      const byId = id => document.getElementById(id);
+      byId('result-home-button').click();
+      if (byId('home-screen').hidden || !byId('result-screen').hidden || document.activeElement !== byId('start-button')) throw Error('Back to start');
+      byId('start-button').click();
+      if (!byId('start-game-button').disabled || byId('settings-form').querySelector('input:checked')) throw Error('Settings reset');
+    });
+    timedResults.push(timed);
+    console.log(theme + ' ' + timed.outcome + ' result PASS');
+    }
     await call('Page.bringToFront');
     await call('Emulation.setFocusEmulationEnabled', { enabled: true });
     await evaluate(() => {
-      document.getElementById('return-settings-button').click();
+      const form = document.getElementById('settings-form');
+      form.querySelector('[name="theme"][value="code-vibes"]').click();
+      form.querySelector('[name="player"][value="blue"]').click();
+      form.querySelector('[name="board"][value="4x4"]').click();
       document.getElementById('start-game-button').click();
       document.querySelector('.memory-card').focus();
     });
@@ -202,13 +245,13 @@ try {
     const keyboard = await evaluate(() => document.querySelector('.memory-card').classList.contains('is-flipped'));
     assert.equal(keyboard, true);
     assert.equal(await evaluate(() => Number(document.getElementById('blue-score').textContent) + Number(document.getElementById('orange-score').textContent)), 0);
-    report.viewports.push({ width, height, cases, timed, keyboard });
+    report.viewports.push({ width, height, cases, timedResults, keyboard });
     console.log(width + 'x' + height + ': 24 configurations, mismatch, restart, full round and keyboard PASS');
   }
   assert.deepEqual(report.errors, []);
   report.passed = true;
-  fs.writeFileSync('docs/m1-4-browser-report.json', JSON.stringify(report, null, 2) + '\n');
-  console.log('Browser PASS: 72 configurations, 3 complete rounds, 0 browser errors');
+  fs.writeFileSync('docs/m1-5-browser-report.json', JSON.stringify(report, null, 2) + '\n');
+  console.log('Browser PASS: 72 configurations, 12 complete rounds, 0 browser errors');
 } finally {
   if (socket) socket.close();
   if (browser) browser.kill();
