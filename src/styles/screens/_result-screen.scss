@@ -184,3 +184,15 @@
 @media (prefers-reduced-motion: reduce) {
   .result-confetti__strip { animation: none; }
 }
+
+// Accessible foreground colors; decorative symbols retain their theme accent.
+.result-screen[data-theme="games"] { --result-blue: #a5e0ff; --result-orange: #ffc18a; }
+.result-screen[data-theme="games"][data-outcome="draw"] .result-screen__outcome { color: #ff9cc5; }
+.result-screen[data-theme="da-projects"], .result-screen[data-theme="food"] {
+  --result-blue: #075b8d;
+  --result-orange: #963b00;
+}
+.result-screen[data-theme="da-projects"] { --result-text: #164b60; }
+.result-screen[data-theme="food"][data-outcome="draw"] .result-screen__outcome { color: #873e10; }
+
+.result-screen[data-theme="code-vibes"] { --result-blue: #a5e0ff; --result-orange: #ffd0a5; }

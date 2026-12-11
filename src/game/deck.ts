@@ -52,5 +52,5 @@ export function createDeck(settings: GameSettings): MemoryCard[] {
       createCard(motif, index * CARDS_PER_PAIR + 1)
     ]
   );
-  return shuffle(CARDS);
+  return shuffle(CARDS).map((card: MemoryCard, id: number): MemoryCard => ({ ...card, id }));
 }

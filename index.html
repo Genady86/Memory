@@ -31,21 +31,50 @@
             <div class="settings-form__choices">
               <fieldset>
                 <legend><img class="settings-legend-icon" src="/assets/icons/palette.svg" alt="" /> Game themes</legend>
-                <label class="settings-option"><input type="radio" name="theme" value="code-vibes" required /> <span>Code vibes</span></label>
-                <label class="settings-option"><input type="radio" name="theme" value="games" /> <span>Games</span></label>
-                <label class="settings-option"><input type="radio" name="theme" value="da-projects" /> <span>DA Projects</span></label>
-                <label class="settings-option"><input type="radio" name="theme" value="food" /> <span>Food</span></label>
+                <label class="settings-option">
+                  <input type="radio" name="theme" value="code-vibes" required />
+                  <span>Code vibes</span>
+                </label>
+                <label class="settings-option">
+                  <input type="radio" name="theme" value="games" />
+                  <span>Games</span>
+                </label>
+                <label class="settings-option">
+                  <input type="radio" name="theme" value="da-projects" />
+                  <span>DA Projects</span>
+                </label>
+                <label class="settings-option">
+                  <input type="radio" name="theme" value="food" />
+                  <span>Food</span>
+                </label>
               </fieldset>
               <fieldset>
                 <legend>Choose player</legend>
-                <label class="settings-option"><input type="radio" name="player" value="blue" required /> <span>Blue Player</span><span class="player-dot player-dot--blue" aria-hidden="true"></span></label>
-                <label class="settings-option"><input type="radio" name="player" value="orange" /> <span>Orange Player</span><span class="player-dot player-dot--orange" aria-hidden="true"></span></label>
+                <label class="settings-option">
+                  <input type="radio" name="player" value="blue" required />
+                  <span>Blue Player</span>
+                  <span class="player-dot player-dot--blue" aria-hidden="true"></span>
+                </label>
+                <label class="settings-option">
+                  <input type="radio" name="player" value="orange" />
+                  <span>Orange Player</span>
+                  <span class="player-dot player-dot--orange" aria-hidden="true"></span>
+                </label>
               </fieldset>
               <fieldset>
                 <legend>Board size</legend>
-                <label class="settings-option"><input type="radio" name="board" value="4x4" required /> <span>4 x 4</span></label>
-                <label class="settings-option"><input type="radio" name="board" value="4x6" /> <span>4 x 6</span></label>
-                <label class="settings-option"><input type="radio" name="board" value="6x6" /> <span>6 x 6</span></label>
+                <label class="settings-option">
+                  <input type="radio" name="board" value="4x4" required />
+                  <span>4 x 4</span>
+                </label>
+                <label class="settings-option">
+                  <input type="radio" name="board" value="4x6" />
+                  <span>4 x 6</span>
+                </label>
+                <label class="settings-option">
+                  <input type="radio" name="board" value="6x6" />
+                  <span>6 x 6</span>
+                </label>
               </fieldset>
             </div>
 
@@ -73,7 +102,7 @@
 
             <div class="settings-form__footer">
               <button id="back-button" class="settings-back" type="button">&larr; Back</button>
-              <div class="settings-summary" aria-label="Selected settings">
+              <div class="settings-summary" role="group" aria-label="Selected settings">
                 <span id="summary-theme" class="settings-summary__item" data-selected="false">Theme</span>
                 <span id="summary-player" class="settings-summary__item" data-selected="false">Player</span>
                 <span id="summary-board" class="settings-summary__item" data-selected="false">Board size</span>
@@ -89,7 +118,7 @@
           <h1 id="game-title" class="visually-hidden" tabindex="-1">Memory game</h1>
           <p id="game-summary" class="visually-hidden"></p>
           <header class="game-screen__header">
-            <div class="game-screen__scores" aria-label="Score">
+            <div class="game-screen__scores" role="group" aria-label="Score">
               <span class="game-screen__blue">Blue <span id="blue-score">0</span></span>
               <span class="game-screen__orange">Orange <span id="orange-score">0</span></span>
             </div>
@@ -117,7 +146,7 @@
         </div>
         <div class="result-screen__content">
           <h1 id="result-title" class="result-screen__title" tabindex="-1">Game over</h1>
-          <div class="result-screen__score" aria-label="Final score">
+          <div class="result-screen__score" role="group" aria-label="Final score">
             <p class="result-screen__score-label">Final score</p>
             <div class="result-screen__points">
               <span class="result-screen__blue">Blue <span id="result-blue-score">0</span></span>

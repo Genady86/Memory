@@ -211,3 +211,23 @@ test('score snapshots cannot mutate the round and fresh rounds reset', () => {
   assert.equal(fresh.currentPlayer, 'blue');
   assert.equal(fresh.outcome, null);
 });
+
+test('a consumed timer callback cannot notify twice', () => {
+  const { cards, round, tick, notifications } = fixture(1);
+  round.select(cards[0]); round.select(cards[1]);
+  const stale = tick(FLIP_DELAY);
+  const before = notifications();
+  stale();
+  assert.equal(notifications(), before);
+  assert.equal(round.getState().outcome, 'blue');
+  assert.equal(round.getState().scores.blue, 1);
+});
+
+test('disposed round with one open card cannot accept further input', () => {
+  const { cards, round, pending } = fixture();
+  round.select(cards[0]);
+  round.dispose();
+  assert.equal(round.select(cards[1]), false);
+  assert.equal(round.getState().matchedPairs, 0);
+  assert.equal(pending.size, 0);
+});

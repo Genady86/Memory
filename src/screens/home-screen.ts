@@ -1,22 +1,10 @@
-/**
- * Retrieves an existing element by its unique ID.
- *
- * @param id - ID of the element.
- * @returns The required HTML element.
- */
-function getElement(id: string): HTMLElement {
-  const ELEMENT: HTMLElement | null = document.getElementById(id);
-  if (!ELEMENT) {
-    throw new Error(`Missing element: ${id}`);
-  }
-  return ELEMENT;
-}
+import { requireElement } from '../dom';
 
-const HOME_SCREEN: HTMLElement = getElement('home-screen');
-const SETTINGS_SCREEN: HTMLElement = getElement('settings-screen');
-const SETTINGS_TITLE: HTMLElement = getElement('settings-title');
-const START_BUTTON: HTMLElement = getElement('start-button');
-const BACK_BUTTON: HTMLElement = getElement('back-button');
+const HOME_SCREEN: HTMLElement = requireElement('#home-screen', HTMLElement);
+const SETTINGS_SCREEN: HTMLElement = requireElement('#settings-screen', HTMLElement);
+const SETTINGS_TITLE: HTMLElement = requireElement('#settings-title', HTMLElement);
+const START_BUTTON: HTMLButtonElement = requireElement('#start-button', HTMLButtonElement);
+const BACK_BUTTON: HTMLButtonElement = requireElement('#back-button', HTMLButtonElement);
 
 /**
  * Opens the settings screen and moves keyboard focus to its heading.

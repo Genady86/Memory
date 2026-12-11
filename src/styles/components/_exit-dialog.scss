@@ -40,3 +40,5 @@
 }
 
 .game-screen[data-theme='da-projects'] .exit-dialog { --exit-confirm-text: #fff; }
+
+.game-screen[data-theme="games"] .exit-dialog__button--confirm { background: #ad1251; color: #fff; }

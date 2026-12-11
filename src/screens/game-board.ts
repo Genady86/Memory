@@ -48,7 +48,7 @@ function configureBoard(settings: GameSettings): void {
  * @returns Progress and action prompt.
  */
 function getStatus(state: RoundState): string {
-  const PROGRESS: string = `Pairs: ${state.matchedPairs} / ${state.totalPairs}`;
+  const PROGRESS: string = `Pairs: ${state.matchedPairs} / ${state.totalPairs}. Blue: ${state.scores.blue}, Orange: ${state.scores.orange}. ${PLAYER_LABELS[state.currentPlayer]}.`;
   if (state.phase === 'complete') {
     const RESULT: string = state.outcome === 'blue' || state.outcome === 'orange' ? `${PLAYER_LABELS[state.outcome]} wins!` : 'Draw!';
     return `All pairs found! ${PROGRESS} - ${RESULT}`;

@@ -31,6 +31,7 @@ export function updateCard(button: HTMLButtonElement, card: MemoryCard, selectab
   button.setAttribute('aria-pressed', String(card.isFlipped));
   button.setAttribute('aria-disabled', String(!selectable));
   button.setAttribute('aria-label', getCardLabel(card));
+  button.tabIndex = card.isMatched ? -1 : 0;
 }
 
 /**

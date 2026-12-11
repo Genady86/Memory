@@ -158,3 +158,15 @@
 
 .game-screen[data-theme='da-projects'] .game-screen__exit { border-radius: 5px; }
 .game-screen__exit:focus-visible { outline: 3px solid var(--game-accent); outline-offset: 3px; }
+
+// Text contrast overrides retain the original card artwork and accent colors.
+.game-screen[data-theme="games"] { --player-blue: #a5e0ff; --player-orange: #ffc18a; }
+.game-screen[data-theme="da-projects"], .game-screen[data-theme="food"] {
+  --player-blue: #075b8d;
+  --player-orange: #963b00;
+  --game-text: #164b60;
+}
+.game-screen[data-theme="food"] { --game-text: #873e10; }
+.game-screen__exit { min-height: 44px; }
+
+.game-screen[data-theme="code-vibes"] { --player-blue: #a5e0ff; --player-orange: #ffd0a5; }

@@ -43,7 +43,7 @@
     opacity: 0.05;
     filter: brightness(0) invert(90%) sepia(70%) saturate(480%) hue-rotate(350deg);
     pointer-events: none;
-    animation: controller-float 5s ease-in-out infinite alternate;
+    animation: controller-float 2500ms ease-in-out 2 alternate;
 
     &--left {
       top: 53.32%;

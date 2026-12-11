@@ -214,6 +214,7 @@ export class MemoryRound {
     const GENERATION: number = ++this.generation;
     this.timer = this.scheduler.set((): void => {
       if (this.generation === GENERATION && this.phase !== 'disposed') {
+        this.generation++;
         this.timer = null;
         callback();
       }
