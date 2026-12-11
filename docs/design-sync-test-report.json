@@ -1,0 +1,47 @@
+{
+  "viewports": [
+    {
+      "w": 1440,
+      "h": 1024,
+      "home": {
+        "controllers": 1,
+        "intro": "It’s play time.",
+        "button": [
+          250,
+          98
+        ],
+        "buttonTop": 652.96875,
+        "heading": "140px",
+        "color": "rgb(240, 234, 110)",
+        "overflow": false
+      },
+      "settings": {
+        "count": 24,
+        "background": "linear-gradient(223.71deg, rgb(48, 49, 49) 43.86%, rgb(109, 109, 109) 122.2%)",
+        "overflow": false
+      }
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "home": {
+        "controllers": 1,
+        "intro": "It’s play time.",
+        "button": [
+          190,
+          74
+        ],
+        "buttonTop": 437.9375,
+        "heading": "37.9197px",
+        "color": "rgb(240, 234, 110)",
+        "overflow": false
+      },
+      "settings": {
+        "count": 24,
+        "background": "linear-gradient(223.71deg, rgb(48, 49, 49) 43.86%, rgb(109, 109, 109) 122.2%)",
+        "overflow": false
+      }
+    }
+  ],
+  "errors": []
+}

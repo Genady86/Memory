@@ -8,14 +8,19 @@
   padding: clamp(1.25rem, 5vw, 4rem);
   background: $settings-background;
   color: $home-background;
+  font-family: $font-settings;
 
   &__layout {
-    width: min(100%, 1000px);
+    width: min(100%, 1103px);
   }
 
   &__header h1 {
     margin: 0 0 2rem;
-    font-size: clamp(2rem, 4vw, 3rem);
+    font-family: $font-family;
+    font-size: clamp(32px, 3.75vw, 54px);
+    line-height: 1.24;
+    width: fit-content;
+    border-bottom: 4px solid $play-yellow;
   }
 }
 
@@ -27,12 +32,12 @@
 
   &__choices {
     display: grid;
-    gap: 1.25rem;
+    gap: 54px;
   }
 
   fieldset {
     display: grid;
-    gap: 0.25rem;
+    gap: 12px;
     min-width: 0;
     margin: 0;
     padding: 0;
@@ -43,7 +48,8 @@
     margin-bottom: 0.6rem;
     padding: 0;
     font-weight: 700;
-    font-size: 1.125rem;
+    font-size: 24px;
+    line-height: 27px;
   }
 
   &__footer {
@@ -59,15 +65,17 @@
 .settings-option {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: 10px;
+  font-size: 20px;
+  line-height: 22px;
   min-height: 36px;
   width: fit-content;
   max-width: 100%;
   cursor: pointer;
 
   input {
-    width: 18px;
-    height: 18px;
+    width: 24px;
+    height: 24px;
     margin: 0;
     accent-color: $home-background;
     cursor: pointer;
@@ -90,8 +98,8 @@
   border-radius: 50%;
   flex-shrink: 0;
 
-  &--blue { background: #168bd5; }
-  &--orange { background: #f58220; }
+  &--blue { background: #2bb1ff; }
+  &--orange { background: #f58e39; }
 }
 
 .settings-back {
@@ -114,17 +122,19 @@
   align-items: stretch;
   gap: 0.25rem;
   min-width: 0;
-  padding: 0.35rem;
-  border: 1px solid #e6e3db;
-  background: #fff;
+  padding: 14px 20px;
+  min-height: 81px;
+  gap: 16px;
+  background: #f6f6f6;
 
   &__item {
     display: inline-flex;
     align-items: center;
     padding: 0.6rem 0.85rem;
     color: #575757;
-    background: #f1f0eb;
-    font-size: 0.875rem;
+    background: transparent;
+    font-size: 20px;
+    line-height: 22px;
     overflow-wrap: anywhere;
 
     &[data-selected='true'] {
@@ -134,9 +144,9 @@
   }
 
   &__start:disabled {
-    border-color: #e4e3df;
-    background: #e4e3df;
-    color: #777;
+    border-color: #dbdbd6;
+    background: #dbdbd6;
+    color: #a3a1a1;
     cursor: not-allowed;
     transform: none;
   }
@@ -160,4 +170,20 @@
   .settings-summary__start {
     flex: 1 1 auto;
   }
+}
+
+.settings-summary__start {
+  min-width: 126px;
+  min-height: 53px;
+  padding: 14px 20px;
+  border: 0;
+  border-radius: 0;
+  font-family: $font-family;
+  font-size: 20px;
+  line-height: 25px;
+}
+
+@media (max-width: 700px) {
+  .settings-form__choices { gap: 28px; }
+  .settings-summary__item { font-size: 16px; }
 }

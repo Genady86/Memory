@@ -1,9 +1,9 @@
 // Preview colors and art are provisional approximations from the supplied Figma screenshots.
 .theme-preview {
-  --preview-background: #303332;
-  --preview-card: #36b9a6;
-  --preview-shade: #167b71;
-  --preview-front: #f3f9f7;
+  --preview-background: linear-gradient(223.71deg, #303131 43.86%, #6D6D6D 122.2%);
+  --preview-card: #4DD5BC;
+  --preview-shade: #286F62;
+  --preview-front: #E8F3F0;
   --preview-bar: #244e49;
   --preview-text: #e4fff9;
 
@@ -40,10 +40,12 @@
   gap: 0.75rem;
   min-width: 0;
   min-height: 260px;
-  aspect-ratio: 1.15;
+  width: min(100%, 460px);
+  justify-self: end;
+  aspect-ratio: 460 / 412;
   margin: 0;
   padding: clamp(0.75rem, 2vw, 1.25rem);
-  border-radius: 8px;
+  border-radius: 16px;
   background: var(--preview-background);
   color: var(--preview-text);
   overflow: hidden;
@@ -139,3 +141,19 @@
 .theme-preview[data-theme='da-projects'] .theme-preview__caption {
   color: #104c60;
 }
+
+.theme-preview[data-theme='code-vibes'] .theme-preview__card {
+  width: 42%;
+  max-width: 180px;
+  aspect-ratio: 1;
+  border-radius: 0;
+  box-shadow: 4px 4px 5.4px #0003;
+}
+.theme-preview[data-theme='code-vibes'] .theme-preview__card--back {
+  background: linear-gradient(212.26deg, #4DD5BC 29.42%, #286F62 123.94%);
+  transform: translate(-35%, -8%) rotate(-5.45deg);
+}
+.theme-preview[data-theme='code-vibes'] .theme-preview__card--front {
+  transform: translate(35%, 15%) rotate(11.15deg);
+}
+@media (max-width: 700px) { .theme-preview { justify-self: center; } }
