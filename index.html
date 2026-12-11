@@ -103,6 +103,37 @@
           <p id="round-status" class="game-screen__hint" role="status" aria-live="polite" aria-atomic="true"></p>
         </div>
       </section>
+      <section id="result-screen" class="result-screen" aria-labelledby="result-title" hidden>
+        <div id="result-confetti" class="result-confetti" aria-hidden="true" hidden>
+          <div class="result-confetti__strip"></div>
+        </div>
+        <div class="result-screen__content">
+          <h1 id="result-title" class="result-screen__title" tabindex="-1">Game over</h1>
+          <div class="result-screen__score" aria-label="Final score">
+            <p class="result-screen__score-label">Final score</p>
+            <div class="result-screen__points">
+              <span class="result-screen__blue">Blue <span id="result-blue-score">0</span></span>
+              <span class="result-screen__orange">Orange <span id="result-orange-score">0</span></span>
+            </div>
+          </div>
+          <div id="result-details" class="result-screen__details" aria-live="polite" hidden>
+            <p class="result-screen__lead">The winner is</p>
+            <h2 id="result-outcome" class="result-screen__outcome"></h2>
+            <svg class="result-screen__symbol result-screen__pawn" viewBox="0 0 100 125" aria-hidden="true">
+              <circle cx="50" cy="24" r="20" fill="currentColor"/>
+              <path d="M37 45h26l8 13H29z M39 60h22c0 26 9 37 22 46v8H17v-8c13-9 22-20 22-46z M12 115h76v8H12z" fill="currentColor"/>
+            </svg>
+            <svg class="result-screen__symbol result-screen__scale" viewBox="0 0 100 125" aria-hidden="true">
+              <path d="M50 12v96M12 30h76M25 30 9 68h32L25 30ZM75 30 59 68h32L75 30ZM22 114h56" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M9 68a16 16 0 0 0 32 0M59 68a16 16 0 0 0 32 0" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="result-screen__actions">
+            <button id="show-result-button" class="result-screen__button" type="button">Show result</button>
+            <button id="result-home-button" class="result-screen__button" type="button">Back to start</button>
+          </div>
+        </div>
+      </section>
       <template id="card-template">
         <button class="memory-card" type="button" aria-pressed="false">
           <span class="memory-card__inner" aria-hidden="true">

@@ -3,6 +3,7 @@ import { requireElement } from '../dom';
 import { completeSettings, readSelection } from '../game/settings-selection';
 import type { GameSettings, SettingsSelection } from '../types/settings';
 import { updatePreview, updateSummary } from './settings-preview';
+import { initResultScreen } from './result-screen';
 
 const FORM: HTMLFormElement = requireElement('#settings-form', HTMLFormElement);
 const START_GAME: HTMLButtonElement = requireElement('#start-game-button', HTMLButtonElement);
@@ -67,6 +68,17 @@ function returnToSettings(): void {
   SETTINGS_TITLE.focus();
 }
 
+/** Returns from the completed round to the home screen. */
+function returnToHome(): void {
+  clearBoard();
+  GAME_SCREEN.hidden = true;
+  SETTINGS_SCREEN.hidden = true;
+  requireElement('#home-screen', HTMLElement).hidden = false;
+  FORM.reset();
+  refreshSettings();
+  requireElement('#start-button', HTMLButtonElement).focus();
+}
+
 /**
  * Connects settings controls and initializes their state.
  */
@@ -74,5 +86,6 @@ export function initSettingsScreen(): void {
   FORM.addEventListener('change', refreshSettings);
   FORM.addEventListener('submit', startGame);
   RETURN_BUTTON.addEventListener('click', returnToSettings);
+  initResultScreen(returnToHome);
   refreshSettings();
 }

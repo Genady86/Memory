@@ -4,9 +4,10 @@ import { BOARD_DIMENSIONS, createDeck } from '../game/deck';
 import { MemoryRound } from '../game/memory-round';
 import type { RoundScheduler, RoundState } from '../game/memory-round';
 import type { BoardDimensions, MemoryCard } from '../types/card';
-import type { GameSettings } from '../types/settings';
+import type { GameSettings, Theme } from '../types/settings';
 import { renderCard, updateCard } from './card-view';
 import { updateScore } from './score-view';
+import { showResult, hideResult } from './result-screen';
 
 const SCREEN: HTMLElement = requireElement('#game-screen', HTMLElement);
 const BOARD: HTMLElement = requireElement('#memory-board', HTMLElement);
@@ -19,6 +20,7 @@ const SCHEDULER: RoundScheduler = {
 };
 
 let activeRound: MemoryRound | null = null;
+let activeTheme: Theme = 'code-vibes';
 
 /**
  * Applies the selected visual theme and board dimensions.
@@ -27,6 +29,7 @@ let activeRound: MemoryRound | null = null;
  */
 function configureBoard(settings: GameSettings): void {
   const SIZE: BoardDimensions = BOARD_DIMENSIONS[settings.boardSize];
+  activeTheme = settings.theme;
   SCREEN.dataset.theme = settings.theme;
   SCREEN.dataset.player = settings.playerColor;
   BOARD.dataset.size = settings.boardSize;
@@ -70,6 +73,7 @@ function refreshBoard(): void {
   });
   updateScore(STATE);
   STATUS.textContent = getStatus(STATE);
+  showResult(STATE, activeTheme);
 }
 
 /**
@@ -112,6 +116,7 @@ export function prepareBoard(settings: GameSettings): void {
  * Cancels the active round before removing its elements.
  */
 export function clearBoard(): void {
+  hideResult();
   activeRound?.dispose();
   activeRound = null;
   CARD_VIEWS.clear();
