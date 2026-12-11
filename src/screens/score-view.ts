@@ -2,10 +2,10 @@ import { PLAYER_LABELS } from '../config/themes';
 import { requireElement } from '../dom';
 import type { RoundState } from '../game/memory-round';
 
-const SCREEN: HTMLElement = requireElement('#game-screen', HTMLElement);
-const BLUE_SCORE: HTMLElement = requireElement('#blue-score', HTMLElement);
-const ORANGE_SCORE: HTMLElement = requireElement('#orange-score', HTMLElement);
-const CURRENT_PLAYER: HTMLElement = requireElement('#current-player', HTMLElement);
+const SCREEN: HTMLElement = requireElement('game-screen');
+const BLUE_SCORE: HTMLElement = requireElement('blue-score');
+const ORANGE_SCORE: HTMLElement = requireElement('orange-score');
+const CURRENT_PLAYER: HTMLElement = requireElement('current-player');
 
 /**
  * Displays the current scores and the active player.

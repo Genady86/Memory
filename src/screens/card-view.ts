@@ -1,8 +1,8 @@
 import { assetUrl } from '../config/card-catalog';
-import { requireElement } from '../dom';
+import { requireTemplate } from '../dom';
 import type { MemoryCard } from '../types/card';
 
-const TEMPLATE: HTMLTemplateElement = requireElement('#card-template', HTMLTemplateElement);
+const TEMPLATE: HTMLTemplateElement = requireTemplate('card-template');
 
 /**
  * Returns a card label without exposing covered motifs.
@@ -51,6 +51,23 @@ function setCardImages(button: HTMLButtonElement, card: MemoryCard): void {
 }
 
 /**
+ * Clones the button from the HTML card template.
+ *
+ * @returns A new card button.
+ */
+function cloneCardButton(): HTMLButtonElement {
+  const SOURCE: Element | null = TEMPLATE.content.firstElementChild;
+  if (!SOURCE) {
+    throw new Error('Missing card template content');
+  }
+  const BUTTON: Node = SOURCE.cloneNode(true);
+  if (!(BUTTON instanceof HTMLButtonElement)) {
+    throw new Error('Invalid card template');
+  }
+  return BUTTON;
+}
+
+/**
  * Creates a native button and delegates selections to the round.
  *
  * @param card - Card model.
@@ -58,10 +75,7 @@ function setCardImages(button: HTMLButtonElement, card: MemoryCard): void {
  * @returns Interactive card element.
  */
 export function renderCard(card: MemoryCard, onSelect: (card: MemoryCard) => void): HTMLButtonElement {
-  const BUTTON: Node | undefined = TEMPLATE.content.firstElementChild?.cloneNode(true);
-  if (!(BUTTON instanceof HTMLButtonElement)) {
-    throw new Error('Invalid card template');
-  }
+  const BUTTON: HTMLButtonElement = cloneCardButton();
   BUTTON.dataset.cardId = String(card.id);
   BUTTON.dataset.motif = card.motif.id;
   setCardImages(BUTTON, card);

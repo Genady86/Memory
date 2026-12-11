@@ -7,10 +7,10 @@ export type RoundOutcome = PlayerColor | 'draw' | null;
 /** Current interaction phase of a memory round. */
 export type RoundPhase = 'ready' | 'one-open' | 'checking' | 'closing' | 'complete' | 'disposed';
 
-/** Timer abstraction for deterministic tests and browser integration. */
-export interface RoundScheduler {
-  set(callback: () => void, delay: number): number;
-  clear(id: number): void;
+/** Points earned by the two players. */
+export interface PlayerScores {
+  blue: number;
+  orange: number;
 }
 
 /** Observable round state. */
@@ -19,7 +19,7 @@ export interface RoundState {
   matchedPairs: number;
   totalPairs: number;
   currentPlayer: PlayerColor;
-  scores: Readonly<Record<PlayerColor, number>>;
+  scores: PlayerScores;
   outcome: RoundOutcome;
 }
 
@@ -34,25 +34,21 @@ export class MemoryRound {
   private first: MemoryCard | null = null;
   private matchedPairs: number = 0;
   private currentPlayer: PlayerColor;
-  private readonly scores: Record<PlayerColor, number> = { blue: 0, orange: 0 };
+  private readonly scores: PlayerScores = { blue: 0, orange: 0 };
   private timer: number | null = null;
-  private generation: number = 0;
   private readonly cards: MemoryCard[];
-  private readonly scheduler: RoundScheduler;
   private readonly onChange: () => void;
 
   /**
    * Creates a round from a fresh paired deck.
    *
    * @param cards - Cards belonging to this round.
-   * @param scheduler - Timer implementation.
    * @param onChange - Notification after each state transition.
    * @param startingPlayer - Player selected in settings.
    */
-  constructor(cards: MemoryCard[], scheduler: RoundScheduler, onChange: () => void, startingPlayer: PlayerColor) {
+  constructor(cards: MemoryCard[], onChange: () => void, startingPlayer: PlayerColor) {
     this.currentPlayer = startingPlayer;
     this.cards = cards;
-    this.scheduler = scheduler;
     this.onChange = onChange;
   }
 
@@ -67,7 +63,7 @@ export class MemoryRound {
       matchedPairs: this.matchedPairs,
       totalPairs: this.cards.length / PAIR_SIZE,
       currentPlayer: this.currentPlayer,
-      scores: { ...this.scores },
+      scores: { blue: this.scores.blue, orange: this.scores.orange },
       outcome: this.getOutcome()
     };
   }
@@ -107,9 +103,8 @@ export class MemoryRound {
    * Cancels pending work and permanently deactivates this round.
    */
   dispose(): void {
-    this.generation++;
     if (this.timer !== null) {
-      this.scheduler.clear(this.timer);
+      window.clearTimeout(this.timer);
       this.timer = null;
     }
     this.first = null;
@@ -202,22 +197,21 @@ export class MemoryRound {
   }
 
   /**
-   * Schedules a transition guarded against obsolete round callbacks.
+   * Starts a timer that runs only while it belongs to this round.
    *
-   * @param callback - Deferred state transition.
-   * @param delay - Delay in milliseconds.
+   * @param callback - Action after the delay.
+   * @param delay - Waiting time in milliseconds.
    */
   private schedule(callback: () => void, delay: number): void {
     if (this.phase === 'disposed') {
       return;
     }
-    const GENERATION: number = ++this.generation;
-    this.timer = this.scheduler.set((): void => {
-      if (this.generation === GENERATION && this.phase !== 'disposed') {
-        this.generation++;
+    const TIMER: number = window.setTimeout((): void => {
+      if (this.timer === TIMER && this.phase !== 'disposed') {
         this.timer = null;
         callback();
       }
     }, delay);
+    this.timer = TIMER;
   }
 }

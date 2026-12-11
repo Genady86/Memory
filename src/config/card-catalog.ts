@@ -1,7 +1,14 @@
 import type { CardMotif } from '../types/card';
 import type { Theme } from '../types/settings';
 
-const MOTIF_NAMES: Record<Theme, readonly string[]> = {
+interface MotifNames {
+  'code-vibes': string[];
+  games: string[];
+  'da-projects': string[];
+  food: string[];
+}
+
+const MOTIF_NAMES: MotifNames = {
   'code-vibes': [
     'git', 'typescript', 'javascript', 'html', 'vscode', 'css',
     'django', 'angular', 'terminal', 'python', 'github', 'nodejs',
@@ -57,7 +64,9 @@ function createMotif(theme: Theme, name: string): CardMotif {
  * @returns A fresh collection of motif descriptors.
  */
 export function getMotifs(theme: Theme): CardMotif[] {
-  return MOTIF_NAMES[theme].map((name: string): CardMotif =>
-    createMotif(theme, name)
-  );
+  const MOTIFS: CardMotif[] = [];
+  for (const name of MOTIF_NAMES[theme]) {
+    MOTIFS.push(createMotif(theme, name));
+  }
+  return MOTIFS;
 }

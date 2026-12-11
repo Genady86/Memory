@@ -1,24 +1,27 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { MemoryCard } from '../src/types/card.ts';
+
+let nextTimerId = 0;
+const allTimers = new Map();
+globalThis.window = {
+  setTimeout(callback, delay) {
+    const id = ++nextTimerId;
+    allTimers.set(id, { callback, delay });
+    return id;
+  },
+  clearTimeout(id) { allTimers.delete(id); }
+};
 import { MemoryRound, REVEAL_DELAY, FLIP_DELAY } from '../src/game/memory-round.ts';
 
 function fixture(pairCount = 3, startingPlayer = 'blue') {
-  const cards = Array.from({ length: pairCount * 2 }, (_, id) => ({
-    id, motif: { id: String(Math.floor(id / 2)), label: 'Motif', image: '' },
-    isFlipped: false, isMatched: false
-  }));
-  const pending = new Map();
-  let nextId = 0;
+  allTimers.clear();
+  const cards = Array.from({ length: pairCount * 2 }, (_, id) =>
+    new MemoryCard(id, { id: String(Math.floor(id / 2)), label: 'Motif', image: '' })
+  );
+  const pending = allTimers;
   let notifications = 0;
-  const scheduler = {
-    set(callback, delay) {
-      const id = ++nextId;
-      pending.set(id, { callback, delay });
-      return id;
-    },
-    clear(id) { pending.delete(id); }
-  };
-  const round = new MemoryRound(cards, scheduler, () => notifications++, startingPlayer);
+  const round = new MemoryRound(cards, () => notifications++, startingPlayer);
   function tick(delay) {
     assert.equal(pending.size, 1);
     const [id, task] = pending.entries().next().value;
@@ -230,4 +233,12 @@ test('disposed round with one open card cannot accept further input', () => {
   assert.equal(round.select(cards[1]), false);
   assert.equal(round.getState().matchedPairs, 0);
   assert.equal(pending.size, 0);
+});
+
+test('each card is a separate class instance', () => {
+  const { cards } = fixture();
+  assert.ok(cards.every(card => card instanceof MemoryCard));
+  assert.notEqual(cards[0], cards[1]);
+  cards[0].isFlipped = true;
+  assert.equal(cards[1].isFlipped, false);
 });

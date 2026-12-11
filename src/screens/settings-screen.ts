@@ -1,17 +1,17 @@
 import { clearBoard, prepareBoard } from './game-board';
-import { requireElement } from '../dom';
+import { requireElement, requireButton, requireForm } from '../dom';
 import { completeSettings, readSelection } from '../game/settings-selection';
 import type { GameSettings, SettingsSelection } from '../types/settings';
 import { updatePreview, updateSummary } from './settings-preview';
 import { initResultScreen } from './result-screen';
 import { initExitDialog } from './exit-dialog';
 
-const FORM: HTMLFormElement = requireElement('#settings-form', HTMLFormElement);
-const START_GAME: HTMLButtonElement = requireElement('#start-game-button', HTMLButtonElement);
-const SETTINGS_SCREEN: HTMLElement = requireElement('#settings-screen', HTMLElement);
-const SETTINGS_TITLE: HTMLElement = requireElement('#settings-title', HTMLElement);
-const GAME_SCREEN: HTMLElement = requireElement('#game-screen', HTMLElement);
-const GAME_TITLE: HTMLElement = requireElement('#game-title', HTMLElement);
+const FORM: HTMLFormElement = requireForm('settings-form');
+const START_GAME: HTMLButtonElement = requireButton('start-game-button');
+const SETTINGS_SCREEN: HTMLElement = requireElement('settings-screen');
+const SETTINGS_TITLE: HTMLElement = requireElement('settings-title');
+const GAME_SCREEN: HTMLElement = requireElement('game-screen');
+const GAME_TITLE: HTMLElement = requireElement('game-title');
 
 /**
  * Returns the current validated settings for the upcoming game module.
@@ -73,10 +73,10 @@ function returnToHome(): void {
   clearBoard();
   GAME_SCREEN.hidden = true;
   SETTINGS_SCREEN.hidden = true;
-  requireElement('#home-screen', HTMLElement).hidden = false;
+  requireElement('home-screen').hidden = false;
   FORM.reset();
   refreshSettings();
-  requireElement('#start-button', HTMLButtonElement).focus();
+  requireButton('start-button').focus();
 }
 
 /**

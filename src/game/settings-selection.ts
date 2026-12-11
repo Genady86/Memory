@@ -6,7 +6,7 @@ import type { BoardSize, GameSettings, PlayerColor, SettingsSelection, Theme } f
  * @param value - Untrusted form value.
  * @returns The selected theme or null.
  */
-function parseTheme(value: FormDataEntryValue | null): Theme | null {
+function parseTheme(value: string | null): Theme | null {
   if (value === 'code-vibes' || value === 'games' ||
       value === 'da-projects' || value === 'food') {
     return value;
@@ -20,7 +20,7 @@ function parseTheme(value: FormDataEntryValue | null): Theme | null {
  * @param value - Untrusted form value.
  * @returns The player color or null.
  */
-function parsePlayer(value: FormDataEntryValue | null): PlayerColor | null {
+function parsePlayer(value: string | null): PlayerColor | null {
   return value === 'blue' || value === 'orange' ? value : null;
 }
 
@@ -30,8 +30,23 @@ function parsePlayer(value: FormDataEntryValue | null): PlayerColor | null {
  * @param value - Untrusted form value.
  * @returns The board size or null.
  */
-function parseBoard(value: FormDataEntryValue | null): BoardSize | null {
+function parseBoard(value: string | null): BoardSize | null {
   return value === '4x4' || value === '4x6' || value === '6x6' ? value : null;
+}
+
+/**
+ * Reads the checked radio button in a group.
+ *
+ * @param form - Settings form.
+ * @param name - Radio group name.
+ * @returns Selected value or null.
+ */
+function readRadio(form: HTMLFormElement, name: string): string | null {
+  const INPUT: Element | null = form.querySelector(`input[name="${name}"]:checked`);
+  if (INPUT instanceof HTMLInputElement) {
+    return INPUT.value;
+  }
+  return null;
 }
 
 /**
@@ -41,11 +56,10 @@ function parseBoard(value: FormDataEntryValue | null): BoardSize | null {
  * @returns Current selection, including missing values.
  */
 export function readSelection(form: HTMLFormElement): SettingsSelection {
-  const DATA: FormData = new FormData(form);
   return {
-    theme: parseTheme(DATA.get('theme')),
-    playerColor: parsePlayer(DATA.get('player')),
-    boardSize: parseBoard(DATA.get('board'))
+    theme: parseTheme(readRadio(form, 'theme')),
+    playerColor: parsePlayer(readRadio(form, 'player')),
+    boardSize: parseBoard(readRadio(form, 'board'))
   };
 }
 

@@ -1,10 +1,10 @@
-import { requireElement } from '../dom';
+import { requireElement, requireButton } from '../dom';
 
-const HOME_SCREEN: HTMLElement = requireElement('#home-screen', HTMLElement);
-const SETTINGS_SCREEN: HTMLElement = requireElement('#settings-screen', HTMLElement);
-const SETTINGS_TITLE: HTMLElement = requireElement('#settings-title', HTMLElement);
-const START_BUTTON: HTMLButtonElement = requireElement('#start-button', HTMLButtonElement);
-const BACK_BUTTON: HTMLButtonElement = requireElement('#back-button', HTMLButtonElement);
+const HOME_SCREEN: HTMLElement = requireElement('home-screen');
+const SETTINGS_SCREEN: HTMLElement = requireElement('settings-screen');
+const SETTINGS_TITLE: HTMLElement = requireElement('settings-title');
+const START_BUTTON: HTMLButtonElement = requireButton('start-button');
+const BACK_BUTTON: HTMLButtonElement = requireButton('back-button');
 
 /**
  * Opens the settings screen and moves keyboard focus to its heading.

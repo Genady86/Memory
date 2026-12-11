@@ -1,56 +1,80 @@
 import { getMotifs } from '../config/card-catalog';
-import type { BoardDimensions, CardMotif, MemoryCard } from '../types/card';
-import type { BoardSize, GameSettings } from '../types/settings';
+import { MemoryCard } from '../types/card';
+import type { BoardDimensions, CardMotif } from '../types/card';
+import type { GameSettings } from '../types/settings';
 
-export const BOARD_DIMENSIONS: Record<BoardSize, BoardDimensions> = {
+interface BoardSizes {
+  '4x4': BoardDimensions;
+  '4x6': BoardDimensions;
+  '6x6': BoardDimensions;
+}
+
+export const BOARD_DIMENSIONS: BoardSizes = {
   '4x4': { rows: 4, columns: 4 },
   '4x6': { rows: 4, columns: 6 },
   '6x6': { rows: 6, columns: 6 }
 };
 
-const CARDS_PER_PAIR: number = 2;
-
 /**
- * Randomizes a copy of an array using Fisher-Yates.
+ * Creates two separate cards for each available motif.
  *
- * @param items - Original collection.
- * @returns Shuffled copy without altering the input.
+ * @param motifs - Motifs belonging to the selected theme.
+ * @returns Cards with the same motif in each pair.
  */
-export function shuffle<T>(items: readonly T[]): T[] {
-  const RESULT: T[] = [...items];
-  for (let index: number = RESULT.length - 1; index > 0; index--) {
-    const TARGET: number = Math.floor(Math.random() * (index + 1));
-    [RESULT[index], RESULT[TARGET]] = [RESULT[TARGET], RESULT[index]];
+function createPairs(motifs: CardMotif[]): MemoryCard[] {
+  const CARDS: MemoryCard[] = [];
+  for (const motif of motifs) {
+    CARDS.push(new MemoryCard(0, motif));
+    CARDS.push(new MemoryCard(0, motif));
   }
-  return RESULT;
+  return CARDS;
 }
 
 /**
- * Creates a covered, unmatched card.
+ * Shuffles the deck by swapping cards with random positions.
  *
- * @param motif - Motif assigned to the card.
- * @param id - Unique card identifier within the round.
- * @returns Initial card state.
+ * @param cards - Deck to shuffle.
  */
-function createCard(motif: CardMotif, id: number): MemoryCard {
-  return { id, motif, isFlipped: false, isMatched: false };
+function shuffleCards(cards: MemoryCard[]): void {
+  for (let index: number = cards.length - 1; index > 0; index--) {
+    const TARGET: number = Math.floor(Math.random() * (index + 1));
+    const CARD: MemoryCard = cards[index];
+    cards[index] = cards[TARGET];
+    cards[TARGET] = CARD;
+  }
 }
 
 /**
- * Selects unique motifs, duplicates them and shuffles the cards.
+ * Selects random motifs without repeating them.
+ *
+ * @param motifs - Available motifs.
+ * @param count - Number of required pairs.
+ * @returns Selected motifs.
+ */
+function chooseMotifs(motifs: CardMotif[], count: number): CardMotif[] {
+  const SELECTED: CardMotif[] = [];
+  while (SELECTED.length < count) {
+    const INDEX: number = Math.floor(Math.random() * motifs.length);
+    SELECTED.push(motifs[INDEX]);
+    motifs.splice(INDEX, 1);
+  }
+  return SELECTED;
+}
+
+/**
+ * Creates the selected board with shuffled card pairs.
  *
  * @param settings - Validated game configuration.
- * @returns Complete deck containing exactly two cards per motif.
+ * @returns Complete deck.
  */
 export function createDeck(settings: GameSettings): MemoryCard[] {
   const SIZE: BoardDimensions = BOARD_DIMENSIONS[settings.boardSize];
-  const COUNT: number = SIZE.rows * SIZE.columns / CARDS_PER_PAIR;
-  const MOTIFS: CardMotif[] = shuffle(getMotifs(settings.theme)).slice(0, COUNT);
-  const CARDS: MemoryCard[] = MOTIFS.flatMap(
-    (motif: CardMotif, index: number): MemoryCard[] => [
-      createCard(motif, index * CARDS_PER_PAIR),
-      createCard(motif, index * CARDS_PER_PAIR + 1)
-    ]
-  );
-  return shuffle(CARDS).map((card: MemoryCard, id: number): MemoryCard => ({ ...card, id }));
+  const COUNT: number = SIZE.rows * SIZE.columns / 2;
+  const MOTIFS: CardMotif[] = chooseMotifs(getMotifs(settings.theme), COUNT);
+  const CARDS: MemoryCard[] = createPairs(MOTIFS);
+  shuffleCards(CARDS);
+  for (let index: number = 0; index < CARDS.length; index++) {
+    CARDS[index].id = index;
+  }
+  return CARDS;
 }

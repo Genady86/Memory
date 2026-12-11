@@ -1,19 +1,19 @@
 import { PLAYER_LABELS } from '../config/themes';
-import { requireElement } from '../dom';
+import { requireElement, requireButton } from '../dom';
 import type { RoundState } from '../game/memory-round';
 import type { Theme } from '../types/settings';
 import { closeExitDialog } from './exit-dialog';
 
-const SCREEN: HTMLElement = requireElement('#result-screen', HTMLElement);
-const GAME: HTMLElement = requireElement('#game-screen', HTMLElement);
-const TITLE: HTMLElement = requireElement('#result-title', HTMLElement);
-const OUTCOME: HTMLElement = requireElement('#result-outcome', HTMLElement);
-const BLUE: HTMLElement = requireElement('#result-blue-score', HTMLElement);
-const ORANGE: HTMLElement = requireElement('#result-orange-score', HTMLElement);
-const DETAILS: HTMLElement = requireElement('#result-details', HTMLElement);
-const CONTINUE: HTMLButtonElement = requireElement('#show-result-button', HTMLButtonElement);
-const BACK: HTMLButtonElement = requireElement('#result-home-button', HTMLButtonElement);
-const CONFETTI: HTMLElement = requireElement('#result-confetti', HTMLElement);
+const SCREEN: HTMLElement = requireElement('result-screen');
+const GAME: HTMLElement = requireElement('game-screen');
+const TITLE: HTMLElement = requireElement('result-title');
+const OUTCOME: HTMLElement = requireElement('result-outcome');
+const BLUE: HTMLElement = requireElement('result-blue-score');
+const ORANGE: HTMLElement = requireElement('result-orange-score');
+const DETAILS: HTMLElement = requireElement('result-details');
+const CONTINUE: HTMLButtonElement = requireButton('show-result-button');
+const BACK: HTMLButtonElement = requireButton('result-home-button');
+const CONFETTI: HTMLElement = requireElement('result-confetti');
 const RESULT_DELAY: number = 1600;
 
 let timer: number | null = null;
@@ -56,7 +56,7 @@ function revealResult(): void {
  */
 function configureResult(state: RoundState, theme: Theme): void {
   SCREEN.dataset.theme = theme;
-  SCREEN.dataset.outcome = state.outcome ?? 'draw';
+  SCREEN.dataset.outcome = state.outcome === null ? 'draw' : state.outcome;
   SCREEN.dataset.stage = 'game-over';
   BLUE.textContent = String(state.scores.blue);
   ORANGE.textContent = String(state.scores.orange);

@@ -2,7 +2,7 @@ import { BOARD_LABELS, PLAYER_LABELS, THEME_LABELS } from '../config/themes';
 import { requireElement } from '../dom';
 import { BOARD_DIMENSIONS, createDeck } from '../game/deck';
 import { MemoryRound } from '../game/memory-round';
-import type { RoundScheduler, RoundState } from '../game/memory-round';
+import type { RoundState } from '../game/memory-round';
 import type { BoardDimensions, MemoryCard } from '../types/card';
 import type { GameSettings, Theme } from '../types/settings';
 import { renderCard, updateCard } from './card-view';
@@ -10,15 +10,16 @@ import { updateScore } from './score-view';
 import { showResult, hideResult } from './result-screen';
 import { closeExitDialog, isExitDialogOpen } from './exit-dialog';
 
-const SCREEN: HTMLElement = requireElement('#game-screen', HTMLElement);
-const BOARD: HTMLElement = requireElement('#memory-board', HTMLElement);
-const SUMMARY: HTMLElement = requireElement('#game-summary', HTMLElement);
-const STATUS: HTMLElement = requireElement('#round-status', HTMLElement);
-const CARD_VIEWS: Map<MemoryCard, HTMLButtonElement> = new Map();
-const SCHEDULER: RoundScheduler = {
-  set: (callback: () => void, delay: number): number => window.setTimeout(callback, delay),
-  clear: (id: number): void => window.clearTimeout(id)
-};
+const SCREEN: HTMLElement = requireElement('game-screen');
+const BOARD: HTMLElement = requireElement('memory-board');
+const SUMMARY: HTMLElement = requireElement('game-summary');
+const STATUS: HTMLElement = requireElement('round-status');
+interface CardView {
+  card: MemoryCard;
+  button: HTMLButtonElement;
+}
+
+const CARD_VIEWS: CardView[] = [];
 
 let activeRound: MemoryRound | null = null;
 let activeTheme: Theme = 'code-vibes';
@@ -69,9 +70,9 @@ function refreshBoard(): void {
   }
   const STATE: RoundState = ROUND.getState();
   BOARD.dataset.phase = STATE.phase;
-  CARD_VIEWS.forEach((button: HTMLButtonElement, card: MemoryCard): void => {
-    updateCard(button, card, ROUND.canSelect(card));
-  });
+  for (const view of CARD_VIEWS) {
+    updateCard(view.button, view.card, ROUND.canSelect(view.card));
+  }
   updateScore(STATE);
   STATUS.textContent = getStatus(STATE);
   showResult(STATE, activeTheme);
@@ -90,7 +91,7 @@ function createCardView(card: MemoryCard, round: MemoryRound): HTMLButtonElement
       round.select(card);
     }
   });
-  CARD_VIEWS.set(card, BUTTON);
+  CARD_VIEWS.push({ card: card, button: BUTTON });
   return BUTTON;
 }
 
@@ -102,14 +103,12 @@ function createCardView(card: MemoryCard, round: MemoryRound): HTMLButtonElement
 export function prepareBoard(settings: GameSettings): void {
   clearBoard();
   const CARDS: MemoryCard[] = createDeck(settings);
-  const ROUND: MemoryRound = new MemoryRound(CARDS, SCHEDULER, refreshBoard, settings.playerColor);
-  const FRAGMENT: DocumentFragment = document.createDocumentFragment();
+  const ROUND: MemoryRound = new MemoryRound(CARDS, refreshBoard, settings.playerColor);
   activeRound = ROUND;
   configureBoard(settings);
-  CARDS.forEach((card: MemoryCard): void => {
-    FRAGMENT.append(createCardView(card, ROUND));
-  });
-  BOARD.replaceChildren(FRAGMENT);
+  for (const card of CARDS) {
+    BOARD.appendChild(createCardView(card, ROUND));
+  }
   refreshBoard();
 }
 
@@ -119,9 +118,11 @@ export function prepareBoard(settings: GameSettings): void {
 export function clearBoard(): void {
   closeExitDialog();
   hideResult();
-  activeRound?.dispose();
+  if (activeRound !== null) {
+    activeRound.dispose();
+  }
   activeRound = null;
-  CARD_VIEWS.clear();
+  CARD_VIEWS.length = 0;
   BOARD.replaceChildren();
   delete BOARD.dataset.phase;
   STATUS.textContent = '';
