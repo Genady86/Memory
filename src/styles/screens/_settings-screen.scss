@@ -26,7 +26,7 @@
 
 .settings-form {
   display: grid;
-  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
   gap: 2.5rem 4rem;
   align-items: start;
 
@@ -120,7 +120,6 @@
   display: flex;
   flex-wrap: wrap;
   align-items: stretch;
-  gap: 0.25rem;
   min-width: 0;
   padding: 14px 20px;
   min-height: 81px;
@@ -192,4 +191,57 @@
   width: 24px;
   height: 24px;
   vertical-align: middle;
+}
+
+@media (min-width: 1000px) {
+  .settings-summary {
+    width: 546.08px;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .settings-summary__item {
+    position: relative;
+    padding: 0;
+    font-size: 18px;
+
+    &::after {
+      content: '';
+      position: absolute;
+      right: -9px;
+      height: 24px;
+      width: 3px;
+      background: $play-yellow;
+      transform: skewX(-15deg);
+    }
+  }
+
+  .settings-summary__start { flex-shrink: 0; }
+}
+
+@media (min-width: 1200px) and (min-height: 850px) {
+  .settings-screen__layout { position: relative; }
+
+  .settings-screen__header {
+    position: absolute;
+    bottom: calc(100% + 58px);
+    left: 3px;
+
+    h1 { margin: 0; }
+  }
+
+  .settings-form {
+    grid-template-columns: minmax(0, 1fr) 546.08px;
+    grid-template-rows: 412px 81px;
+    row-gap: 45px;
+
+    &__choices { grid-row: 1 / 3; gap: 54px; }
+    legend { line-height: 32px; margin-bottom: 16px; }
+    &__footer { grid-column: 2; justify-content: flex-end; }
+  }
+
+  .settings-option { min-height: 24px; margin-left: 44px; }
+  .settings-legend-icon { width: 32px; height: 32px; }
+  .settings-back { position: absolute; left: 0; top: calc(100% + 12px); }
 }

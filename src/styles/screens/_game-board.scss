@@ -136,3 +136,25 @@
   white-space: nowrap;
   border: 0;
 }
+
+@media (min-width: 1000px) {
+  .game-screen[data-theme='code-vibes'] .game-screen__exit {
+    width: 207px;
+    min-height: 62px;
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  .game-screen[data-theme='games'] .game-screen__exit {
+    width: 195px;
+    min-height: 54px;
+    font-size: 20px;
+    font-weight: 700;
+    border: 2px solid #e71c4f;
+    border-radius: 10px;
+    background: rgba(237, 27, 118, 0.08);
+  }
+}
+
+.game-screen[data-theme='da-projects'] .game-screen__exit { border-radius: 5px; }
+.game-screen__exit:focus-visible { outline: 3px solid var(--game-accent); outline-offset: 3px; }

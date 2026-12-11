@@ -1,4 +1,4 @@
-// Preview colors and art are provisional approximations from the supplied Figma screenshots.
+// Theme colors and card geometry use available Figma component values.
 .theme-preview {
   --preview-background: linear-gradient(223.71deg, #303131 43.86%, #6D6D6D 122.2%);
   --preview-card: #4DD5BC;
@@ -156,7 +156,7 @@
 
 .theme-preview[data-theme='games'] {
   font-family: 'Orbitron', sans-serif;
-  .theme-preview__card { border-radius: 12px; }
+  .theme-preview__card { border-radius: 12px; aspect-ratio: 1; }
   .theme-preview__card--back {
     background: linear-gradient(147.13deg, #ED1B76 1.28%, #0A2835 142.53%);
   }
@@ -172,4 +172,4 @@
   .theme-preview__card { border-radius: 0; }
   .theme-preview__card--back { background: #F3832D; }
 }
-.theme-preview[data-theme='code-vibes'] .theme-preview__card--front img { width: 100%; max-height: 100%; }
+.theme-preview[data-theme='code-vibes'] .theme-preview__card--front img { width: 86%; max-height: 86%; }

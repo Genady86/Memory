@@ -53,3 +53,8 @@
 @media (prefers-reduced-motion: reduce) {
   .memory-card__inner { transition: none; }
 }
+
+.game-screen[data-theme='code-vibes'] .memory-card.is-matched .memory-card__front {
+  background: #fff;
+  box-shadow: inset 0 0 0 5px #4dd5bc, 6px 6px 8px rgba(77, 213, 188, 0.3);
+}
