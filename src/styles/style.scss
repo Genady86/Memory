@@ -1,6 +1,8 @@
 @use 'variables' as *;
 @use 'components/play-button';
 @use 'screens/home-screen';
+@use 'screens/settings-screen';
+@use 'themes/theme-preview';
 
 * {
   box-sizing: border-box;
@@ -17,10 +19,16 @@ body {
   display: none !important;
 }
 
-.settings-screen {
-  min-height: 100vh;
+.game-setup {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 1rem;
   min-height: 100svh;
   padding: 2rem;
-  color: $home-background;
-  background: $settings-background;
+  text-align: center;
+
+  h1, p {
+    margin: 0;
+  }
 }

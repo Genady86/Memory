@@ -25,8 +25,72 @@
       </section>
 
       <section id="settings-screen" class="settings-screen" aria-labelledby="settings-title" hidden>
-        <h1 id="settings-title" tabindex="-1">Settings</h1>
-        <button id="back-button" class="play-button" type="button">Back</button>
+        <div class="settings-screen__layout">
+          <header class="settings-screen__header">
+            <h1 id="settings-title" tabindex="-1">Settings</h1>
+          </header>
+          <form id="settings-form" class="settings-form">
+            <div class="settings-form__choices">
+              <fieldset>
+                <legend>Game themes</legend>
+                <label class="settings-option"><input type="radio" name="theme" value="code-vibes" required /> <span>Code vibes</span></label>
+                <label class="settings-option"><input type="radio" name="theme" value="games" /> <span>Games</span></label>
+                <label class="settings-option"><input type="radio" name="theme" value="da-projects" /> <span>DA Projects</span></label>
+                <label class="settings-option"><input type="radio" name="theme" value="food" /> <span>Food</span></label>
+              </fieldset>
+              <fieldset>
+                <legend>Choose player</legend>
+                <label class="settings-option"><input type="radio" name="player" value="blue" required /> <span>Blue Player</span><span class="player-dot player-dot--blue" aria-hidden="true"></span></label>
+                <label class="settings-option"><input type="radio" name="player" value="orange" /> <span>Orange Player</span><span class="player-dot player-dot--orange" aria-hidden="true"></span></label>
+              </fieldset>
+              <fieldset>
+                <legend>Board size</legend>
+                <label class="settings-option"><input type="radio" name="board" value="4x4" required /> <span>4 x 4</span></label>
+                <label class="settings-option"><input type="radio" name="board" value="4x6" /> <span>4 x 6</span></label>
+                <label class="settings-option"><input type="radio" name="board" value="6x6" /> <span>6 x 6</span></label>
+              </fieldset>
+            </div>
+
+            <figure id="theme-preview" class="theme-preview" data-theme="code-vibes" aria-labelledby="preview-title">
+              <div class="theme-preview__bar" aria-hidden="true">
+                <span id="preview-player">Player</span>
+                <span id="preview-board">Board size</span>
+                <span>Exit game</span>
+              </div>
+              <div class="theme-preview__cards" aria-hidden="true">
+                <div class="theme-preview__card theme-preview__card--front">
+                  <img data-preview-art="code-vibes" src="/assets/icons/preview-code.svg" alt="" />
+                  <img data-preview-art="games" src="/assets/icons/preview-games.svg" alt="" hidden />
+                  <img data-preview-art="da-projects" src="/assets/icons/preview-projects.svg" alt="" hidden />
+                  <img data-preview-art="food" src="/assets/icons/preview-food.svg" alt="" hidden />
+                </div>
+                <div class="theme-preview__card theme-preview__card--back">
+                  <span class="theme-preview__mark">&lt;/&gt;</span>
+                </div>
+              </div>
+              <figcaption class="theme-preview__caption">
+                Theme preview: <span id="preview-title">Code vibes</span>
+              </figcaption>
+            </figure>
+
+            <div class="settings-form__footer">
+              <button id="back-button" class="settings-back" type="button">&larr; Back</button>
+              <div class="settings-summary" aria-label="Selected settings">
+                <span id="summary-theme" class="settings-summary__item" data-selected="false">Theme</span>
+                <span id="summary-player" class="settings-summary__item" data-selected="false">Player</span>
+                <span id="summary-board" class="settings-summary__item" data-selected="false">Board size</span>
+                <button id="start-game-button" class="play-button settings-summary__start" type="submit" disabled>Start <span aria-hidden="true">&rarr;</span></button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section id="game-screen" class="game-setup" aria-labelledby="game-title" hidden>
+        <h1 id="game-title" tabindex="-1">Game setup</h1>
+        <p id="game-summary"></p>
+        <p>Game board and rules are planned for the next milestone.</p>
+        <button id="return-settings-button" class="play-button" type="button">Back to settings</button>
       </section>
     </main>
     <script type="module" src="/src/main.ts"></script>

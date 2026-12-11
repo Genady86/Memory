@@ -1,0 +1,81 @@
+import { BOARD_LABELS, PLAYER_LABELS, THEME_LABELS } from '../config/themes';
+import { requireElement } from '../dom';
+import { completeSettings, readSelection } from '../game/settings-selection';
+import type { GameSettings, SettingsSelection } from '../types/settings';
+import { updatePreview, updateSummary } from './settings-preview';
+
+const FORM: HTMLFormElement = requireElement('#settings-form', HTMLFormElement);
+const START_GAME: HTMLButtonElement = requireElement('#start-game-button', HTMLButtonElement);
+const SETTINGS_SCREEN: HTMLElement = requireElement('#settings-screen', HTMLElement);
+const SETTINGS_TITLE: HTMLElement = requireElement('#settings-title', HTMLElement);
+const GAME_SCREEN: HTMLElement = requireElement('#game-screen', HTMLElement);
+const GAME_TITLE: HTMLElement = requireElement('#game-title', HTMLElement);
+const GAME_SUMMARY: HTMLElement = requireElement('#game-summary', HTMLElement);
+const RETURN_BUTTON: HTMLButtonElement = requireElement('#return-settings-button', HTMLButtonElement);
+
+/**
+ * Returns the current validated settings for the upcoming game module.
+ *
+ * @returns Complete settings or null when choices are missing.
+ */
+export function getGameSettings(): GameSettings | null {
+  return completeSettings(readSelection(FORM));
+}
+
+/**
+ * Synchronizes preview, summary and availability of the start button.
+ */
+function refreshSettings(): void {
+  const SELECTION: SettingsSelection = readSelection(FORM);
+  updatePreview(SELECTION);
+  updateSummary(SELECTION);
+  START_GAME.disabled = completeSettings(SELECTION) === null;
+}
+
+/**
+ * Opens the game setup handoff with a validated configuration.
+ *
+ * @param settings - Complete game configuration.
+ */
+function openGameSetup(settings: GameSettings): void {
+  GAME_SUMMARY.textContent = [
+    THEME_LABELS[settings.theme], PLAYER_LABELS[settings.playerColor],
+    BOARD_LABELS[settings.boardSize]
+  ].join(' / ');
+  SETTINGS_SCREEN.hidden = true;
+  GAME_SCREEN.hidden = false;
+  GAME_TITLE.focus();
+}
+
+/**
+ * Handles a valid form submission and blocks incomplete selections.
+ *
+ * @param event - Settings form submission.
+ */
+function startGame(event: SubmitEvent): void {
+  event.preventDefault();
+  const SETTINGS: GameSettings | null = getGameSettings();
+  if (!SETTINGS) {
+    return;
+  }
+  openGameSetup(SETTINGS);
+}
+
+/**
+ * Returns to settings without losing the current choices.
+ */
+function returnToSettings(): void {
+  GAME_SCREEN.hidden = true;
+  SETTINGS_SCREEN.hidden = false;
+  SETTINGS_TITLE.focus();
+}
+
+/**
+ * Connects settings controls and initializes their state.
+ */
+export function initSettingsScreen(): void {
+  FORM.addEventListener('change', refreshSettings);
+  FORM.addEventListener('submit', startGame);
+  RETURN_BUTTON.addEventListener('click', returnToSettings);
+  refreshSettings();
+}

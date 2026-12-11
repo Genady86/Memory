@@ -1,0 +1,163 @@
+@use '../variables' as *;
+
+.settings-screen {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(1.25rem, 5vw, 4rem);
+  background: $settings-background;
+  color: $home-background;
+
+  &__layout {
+    width: min(100%, 1000px);
+  }
+
+  &__header h1 {
+    margin: 0 0 2rem;
+    font-size: clamp(2rem, 4vw, 3rem);
+  }
+}
+
+.settings-form {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+  gap: 2.5rem 4rem;
+  align-items: start;
+
+  &__choices {
+    display: grid;
+    gap: 1.25rem;
+  }
+
+  fieldset {
+    display: grid;
+    gap: 0.25rem;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  legend {
+    margin-bottom: 0.6rem;
+    padding: 0;
+    font-weight: 700;
+    font-size: 1.125rem;
+  }
+
+  &__footer {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+}
+
+.settings-option {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 36px;
+  width: fit-content;
+  max-width: 100%;
+  cursor: pointer;
+
+  input {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: $home-background;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid $home-background;
+      outline-offset: 3px;
+    }
+  }
+
+  &:hover span {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+.player-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+
+  &--blue { background: #168bd5; }
+  &--orange { background: #f58220; }
+}
+
+.settings-back {
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  background: transparent;
+  color: $home-background;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+
+  &:hover { text-decoration: underline; }
+  &:focus-visible { outline: 2px solid $home-background; }
+}
+
+.settings-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0.25rem;
+  min-width: 0;
+  padding: 0.35rem;
+  border: 1px solid #e6e3db;
+  background: #fff;
+
+  &__item {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.6rem 0.85rem;
+    color: #575757;
+    background: #f1f0eb;
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+
+    &[data-selected='true'] {
+      color: $home-background;
+      font-weight: 700;
+    }
+  }
+
+  &__start:disabled {
+    border-color: #e4e3df;
+    background: #e4e3df;
+    color: #777;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .settings-screen {
+    place-items: start center;
+  }
+
+  .settings-form {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .settings-summary {
+    width: 100%;
+  }
+
+  .settings-summary__item,
+  .settings-summary__start {
+    flex: 1 1 auto;
+  }
+}

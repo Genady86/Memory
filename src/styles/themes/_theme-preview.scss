@@ -1,0 +1,141 @@
+// Preview colors and art are provisional approximations from the supplied Figma screenshots.
+.theme-preview {
+  --preview-background: #303332;
+  --preview-card: #36b9a6;
+  --preview-shade: #167b71;
+  --preview-front: #f3f9f7;
+  --preview-bar: #244e49;
+  --preview-text: #e4fff9;
+
+  &[data-theme='games'] {
+    --preview-background: #244b5d;
+    --preview-card: #d01870;
+    --preview-shade: #771144;
+    --preview-front: #f9f4f8;
+    --preview-bar: #345b6c;
+    --preview-text: #fff;
+  }
+
+  &[data-theme='da-projects'] {
+    --preview-background: #bce3ed;
+    --preview-card: #217b96;
+    --preview-shade: #17637c;
+    --preview-front: #f3fbff;
+    --preview-bar: #f4fbfe;
+    --preview-text: #17637c;
+  }
+
+  &[data-theme='food'] {
+    --preview-background: #e9e1d8;
+    --preview-card: #fa862a;
+    --preview-shade: #e8741e;
+    --preview-front: #fff8f1;
+    --preview-bar: #fff;
+    --preview-text: #9c4a0b;
+  }
+
+  position: relative;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 0.75rem;
+  min-width: 0;
+  min-height: 260px;
+  aspect-ratio: 1.15;
+  margin: 0;
+  padding: clamp(0.75rem, 2vw, 1.25rem);
+  border-radius: 8px;
+  background: var(--preview-background);
+  color: var(--preview-text);
+  overflow: hidden;
+
+  &__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.25rem;
+    border-radius: 3px;
+    padding: 0.5rem;
+    background: var(--preview-bar);
+    color: var(--preview-text);
+    font-size: clamp(0.625rem, 1.1vw, 0.8rem);
+    font-weight: 700;
+  }
+
+  &__cards {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 100%;
+    min-height: 160px;
+  }
+
+  &__card {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: 37%;
+    max-width: 150px;
+    aspect-ratio: 0.85;
+    border-radius: 6px;
+    box-shadow: 0 8px 18px #0002;
+
+    &--back {
+      background: linear-gradient(135deg, var(--preview-card), var(--preview-shade));
+      transform: translate(-27%, -8%) rotate(-9deg);
+    }
+
+    &--front {
+      background: var(--preview-front);
+      transform: translate(37%, 15%) rotate(9deg);
+    }
+
+    img {
+      width: 62%;
+      height: auto;
+    }
+  }
+
+  &[data-theme='da-projects'] &__card,
+  &[data-theme='food'] &__card {
+    border-radius: 4px;
+    aspect-ratio: 1;
+    rotate: 0deg;
+  }
+
+  &[data-theme='da-projects'] &__card--back,
+  &[data-theme='food'] &__card--back {
+    transform: translate(-31%, -20%);
+  }
+
+  &[data-theme='da-projects'] &__card--front,
+  &[data-theme='food'] &__card--front {
+    transform: translate(39%, 20%);
+  }
+
+  &__mark {
+    display: grid;
+    place-items: center;
+    width: 42%;
+    aspect-ratio: 1.25;
+    border: 1px solid #ffffff55;
+    border-radius: 4px;
+    color: #ffffff99;
+    font-size: clamp(0.7rem, 2vw, 1.25rem);
+  }
+
+  &__caption {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+}
+
+.theme-preview[data-theme='food'] .theme-preview__caption {
+  color: #754019;
+}
+
+.theme-preview[data-theme='da-projects'] .theme-preview__caption {
+  color: #104c60;
+}
