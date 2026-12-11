@@ -1,0 +1,26 @@
+@use 'variables' as *;
+@use 'components/play-button';
+@use 'screens/home-screen';
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: $text-light;
+  background: $home-background;
+  font-family: $font-family;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.settings-screen {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 2rem;
+  color: $home-background;
+  background: $settings-background;
+}

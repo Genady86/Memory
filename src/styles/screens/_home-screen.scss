@@ -1,0 +1,66 @@
+@use '../variables' as *;
+
+.home-screen {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  padding: 2rem;
+  isolation: isolate;
+  background: $home-background;
+
+  &__content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+
+    p {
+      margin: 0 0 0.5rem;
+      text-align: left;
+      font-size: clamp(0.9rem, 1.4vw, 1.25rem);
+    }
+
+    h1 {
+      margin: 0 0 2rem;
+      font-size: clamp(2.25rem, 5.2vw, 5rem);
+      line-height: 1.1;
+      font-weight: 700;
+    }
+  }
+
+  &__controller {
+    position: absolute;
+    z-index: -1;
+    width: clamp(160px, 30vw, 420px);
+    opacity: 0.14;
+    filter: invert(94%) sepia(30%) saturate(650%) hue-rotate(354deg);
+    pointer-events: none;
+    animation: controller-float 5s ease-in-out infinite alternate;
+
+    &--left {
+      bottom: -7%;
+      left: -8%;
+      rotate: -25deg;
+    }
+
+    &--right {
+      top: -9%;
+      right: -9%;
+      rotate: 20deg;
+      animation-delay: -2.5s;
+    }
+  }
+}
+
+@keyframes controller-float {
+  from { transform: translateY(0); }
+  to { transform: translateY(-22px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-screen__controller {
+    animation: none;
+  }
+}

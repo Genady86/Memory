@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg" />
+    <title>Memory</title>
+  </head>
+  <body>
+    <main>
+      <section id="home-screen" class="home-screen" aria-labelledby="home-title">
+        <img class="home-screen__controller home-screen__controller--left"
+          src="/assets/icons/controller.svg" alt="" aria-hidden="true" />
+        <img class="home-screen__controller home-screen__controller--right"
+          src="/assets/icons/controller.svg" alt="" aria-hidden="true" />
+        <header class="home-screen__content">
+          <p>It's time to...</p>
+          <h1 id="home-title">Ready to play?</h1>
+          <button id="start-button" class="play-button" type="button">
+            <img src="/assets/icons/controller.svg" alt="" />
+            <span>Play</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </header>
+      </section>
+
+      <section id="settings-screen" class="settings-screen" aria-labelledby="settings-title" hidden>
+        <h1 id="settings-title" tabindex="-1">Settings</h1>
+        <button id="back-button" class="play-button" type="button">Back</button>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
