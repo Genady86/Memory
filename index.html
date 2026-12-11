@@ -1,23 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/assets/icons/controller.svg" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/controller.svg">
     <title>Memory</title>
   </head>
   <body>
     <main>
       <section id="home-screen" class="home-screen" aria-labelledby="home-title">
         <img class="home-screen__controller home-screen__controller--left"
-          src="/assets/icons/controller.svg" alt="" aria-hidden="true" />
+          src="/assets/icons/controller.svg" alt="" aria-hidden="true">
         <header class="home-screen__content">
           <p>It&rsquo;s play time.</p>
           <h1 id="home-title">Ready to play?</h1>
           <button id="start-button" class="play-button" type="button">
-            <img src="/assets/icons/controller.svg" alt="" />
+            <img src="/assets/icons/controller.svg" alt="">
             <span>Play</span>
-            <img class="play-arrow" src="/assets/icons/play-arrow.svg" alt="" />
+            <img class="play-arrow" src="/assets/icons/play-arrow.svg" alt="">
           </button>
         </header>
       </section>
@@ -30,33 +30,33 @@
           <form id="settings-form" class="settings-form">
             <div class="settings-form__choices">
               <fieldset>
-                <legend><img class="settings-legend-icon" src="/assets/icons/palette.svg" alt="" /> Game themes</legend>
+                <legend><img class="settings-legend-icon" src="/assets/icons/palette.svg" alt=""> Game themes</legend>
                 <label class="settings-option">
-                  <input type="radio" name="theme" value="code-vibes" required />
+                  <input type="radio" name="theme" value="code-vibes" required>
                   <span>Code vibes</span>
                 </label>
                 <label class="settings-option">
-                  <input type="radio" name="theme" value="games" />
+                  <input type="radio" name="theme" value="games">
                   <span>Games</span>
                 </label>
                 <label class="settings-option">
-                  <input type="radio" name="theme" value="da-projects" />
+                  <input type="radio" name="theme" value="da-projects">
                   <span>DA Projects</span>
                 </label>
                 <label class="settings-option">
-                  <input type="radio" name="theme" value="food" />
+                  <input type="radio" name="theme" value="food">
                   <span>Food</span>
                 </label>
               </fieldset>
               <fieldset>
                 <legend>Choose player</legend>
                 <label class="settings-option">
-                  <input type="radio" name="player" value="blue" required />
+                  <input type="radio" name="player" value="blue" required>
                   <span>Blue Player</span>
                   <span class="player-dot player-dot--blue" aria-hidden="true"></span>
                 </label>
                 <label class="settings-option">
-                  <input type="radio" name="player" value="orange" />
+                  <input type="radio" name="player" value="orange">
                   <span>Orange Player</span>
                   <span class="player-dot player-dot--orange" aria-hidden="true"></span>
                 </label>
@@ -64,15 +64,15 @@
               <fieldset>
                 <legend>Board size</legend>
                 <label class="settings-option">
-                  <input type="radio" name="board" value="4x4" required />
+                  <input type="radio" name="board" value="4x4" required>
                   <span>4 x 4</span>
                 </label>
                 <label class="settings-option">
-                  <input type="radio" name="board" value="4x6" />
+                  <input type="radio" name="board" value="4x6">
                   <span>4 x 6</span>
                 </label>
                 <label class="settings-option">
-                  <input type="radio" name="board" value="6x6" />
+                  <input type="radio" name="board" value="6x6">
                   <span>6 x 6</span>
                 </label>
               </fieldset>
@@ -86,13 +86,13 @@
               </div>
               <div class="theme-preview__cards" aria-hidden="true">
                 <div class="theme-preview__card theme-preview__card--front">
-                  <img data-preview-art="code-vibes" src="/assets/themes/code-vibes/git.svg" alt="" />
-                  <img data-preview-art="games" src="/assets/themes/games/dice.png" alt="" hidden />
-                  <img data-preview-art="da-projects" src="/assets/themes/da-projects/wave.png" alt="" hidden />
-                  <img data-preview-art="food" src="/assets/themes/food/wrap.png" alt="" hidden />
+                  <img data-preview-art="code-vibes" src="/assets/themes/code-vibes/git.svg" alt="">
+                  <img data-preview-art="games" src="/assets/themes/games/dice.png" alt="" hidden>
+                  <img data-preview-art="da-projects" src="/assets/themes/da-projects/wave.png" alt="" hidden>
+                  <img data-preview-art="food" src="/assets/themes/food/wrap.png" alt="" hidden>
                 </div>
                 <div class="theme-preview__card theme-preview__card--back">
-                  <img class="theme-preview__mark" src="/assets/icons/card-back-mark.png" alt="" />
+                  <img class="theme-preview__mark" src="/assets/icons/card-back-mark.png" alt="">
                 </div>
               </div>
               <figcaption class="theme-preview__caption">
@@ -141,8 +141,8 @@
         </dialog>
       </section>
       <section id="result-screen" class="result-screen" aria-labelledby="result-title" hidden>
-        <div id="result-confetti" class="result-confetti" aria-hidden="true" hidden>
-          <div class="result-confetti__strip"></div>
+        <div id="result-confetti" class="result-confetti" hidden>
+          <div class="result-confetti__strip" aria-hidden="true"></div>
         </div>
         <div class="result-screen__content">
           <h1 id="result-title" class="result-screen__title" tabindex="-1">Game over</h1>
@@ -155,7 +155,7 @@
           </div>
           <div id="result-details" class="result-screen__details" aria-live="polite" hidden>
             <p class="result-screen__lead">The winner is</p>
-            <h2 id="result-outcome" class="result-screen__outcome"></h2>
+            <h2 id="result-outcome" class="result-screen__outcome">Round result</h2>
             <svg class="result-screen__symbol result-screen__pawn" viewBox="0 0 100 125" aria-hidden="true">
               <circle cx="50" cy="24" r="20" fill="currentColor"/>
               <path d="M37 45h26l8 13H29z M39 60h22c0 26 9 37 22 46v8H17v-8c13-9 22-20 22-46z M12 115h76v8H12z" fill="currentColor"/>
@@ -175,10 +175,10 @@
         <button class="memory-card" type="button" aria-pressed="false">
           <span class="memory-card__inner" aria-hidden="true">
             <span class="memory-card__face memory-card__back">
-              <img class="memory-card__mark" alt="" />
+              <img class="memory-card__mark" alt="">
             </span>
             <span class="memory-card__face memory-card__front">
-              <img class="memory-card__motif" alt="" />
+              <img class="memory-card__motif" alt="">
             </span>
           </span>
         </button>
