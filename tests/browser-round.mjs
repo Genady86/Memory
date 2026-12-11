@@ -80,7 +80,7 @@ try {
       const open = () => cards().filter(card => card.classList.contains('is-flipped') && !card.classList.contains('is-matched'));
       const phase = () => board.dataset.phase;
       const start = () => byId('start-game-button').click();
-      const exit = () => byId('return-settings-button').click();
+      const exit = () => { byId('return-settings-button').click(); byId('confirm-exit-button').click(); };
       const choose = (name, value) => form.querySelector('input[name="' + name + '"][value="' + value + '"]').click();
       byId('start-button').click();
       check(byId('start-game-button').disabled, 'Initial settings validation');
@@ -103,6 +103,12 @@ try {
           const a = deck[0], b = deck.find(c => c.dataset.motif !== a.dataset.motif);
           a.click(); a.click();
           check(open().length === 1 && phase() === 'one-open', 'Duplicate click');
+          byId('return-settings-button').click();
+          check(byId('exit-dialog').open && document.activeElement === byId('cancel-exit-button'), 'Exit modal and focus');
+          b.click();
+          check(open().length === 1 && phase() === 'one-open', 'Modal blocks card input');
+          byId('cancel-exit-button').click();
+          check(!byId('exit-dialog').open && open().length === 1 && phase() === 'one-open', 'Cancel keeps round');
           b.click();
           for (const c of deck) c.click();
           check(open().length === 2 && phase() === 'checking', 'Input lock');
@@ -118,7 +124,7 @@ try {
           fresh.click();
           check(open().length === 1, 'Fresh round');
           exit();
-          results.push({ theme, player, size });
+          results.push({ theme, player, size, exitCancel: true, exitConfirm: true });
         }
       }
       return results;
@@ -137,7 +143,7 @@ try {
       const open = () => cards().filter(c => c.classList.contains('is-flipped') && !c.classList.contains('is-matched'));
       const matched = () => cards().filter(c => c.classList.contains('is-matched'));
       const start = () => byId('start-game-button').click();
-      const exit = () => byId('return-settings-button').click();
+      const exit = () => { byId('return-settings-button').click(); byId('confirm-exit-button').click(); };
       async function waitPhase(expected) {
         for (let i = 0; i < 160; i++) {
           if (phase() === expected) return;
@@ -218,8 +224,8 @@ try {
     }, outcome === 'orange' ? 'orange' : 'blue', outcome, theme);
     await sleep(950);
     const screenshot = await call('Page.captureScreenshot', { format: 'png' });
-    fs.mkdirSync('docs/result-screens', { recursive: true });
-    fs.writeFileSync('docs/result-screens/' + theme + '-' + timed.outcome + '.png', Buffer.from(screenshot.data, 'base64'));
+    fs.mkdirSync('docs/m1-6-screens/results', { recursive: true });
+    fs.writeFileSync('docs/m1-6-screens/results/' + theme + '-' + timed.outcome + '.png', Buffer.from(screenshot.data, 'base64'));
     await evaluate(() => {
       const byId = id => document.getElementById(id);
       byId('result-home-button').click();
@@ -244,13 +250,84 @@ try {
     await call('Input.dispatchKeyEvent', { type: 'keyUp', key: ' ', code: 'Space', windowsVirtualKeyCode: 32, nativeVirtualKeyCode: 32 });
     const keyboard = await evaluate(() => document.querySelector('.memory-card').classList.contains('is-flipped'));
     assert.equal(keyboard, true);
+    await evaluate(() => document.getElementById('return-settings-button').click());
+    await call('Input.dispatchKeyEvent', { type: 'rawKeyDown', key: 'Escape', code: 'Escape', windowsVirtualKeyCode: 27 });
+    await call('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Escape', code: 'Escape', windowsVirtualKeyCode: 27 });
+    await sleep(100);
+    assert.equal(await evaluate(() => !document.getElementById('exit-dialog').open && document.querySelectorAll('.memory-card.is-flipped').length === 1), true);
     assert.equal(await evaluate(() => Number(document.getElementById('blue-score').textContent) + Number(document.getElementById('orange-score').textContent)), 0);
     report.viewports.push({ width, height, cases, timedResults, keyboard });
     console.log(width + 'x' + height + ': 24 configurations, mismatch, restart, full round and keyboard PASS');
   }
+  report.layoutChecks = [];
+  for (const [width, height] of [[320,568],[768,1024],[1366,768],[1440,1024],[1920,1080],[2560,1440]]) {
+    await call('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false });
+    await call('Page.navigate', { url });
+    await sleep(350);
+    const home = await evaluate(async () => {
+      await document.fonts.ready;
+      const title = document.getElementById('home-title'), play = document.getElementById('start-button');
+      const r = play.getBoundingClientRect(), heading = title.getBoundingClientRect();
+      if (r.left < 0 || r.right > innerWidth || heading.left < 0 || heading.right > innerWidth) throw Error('Home clipping');
+      return { buttonWidth:r.width, buttonHeight:r.height, titleSize:getComputedStyle(title).fontSize, animation:getComputedStyle(document.querySelector('.home-screen__controller')).animationName };
+    });
+    assert.equal(home.animation,'controller-float');
+    if (width >= 1440) { assert.equal(home.buttonWidth,250); assert.equal(home.buttonHeight,98); assert.equal(home.titleSize,'140px'); }
+    const save = async name => {
+      const screenshot=await call('Page.captureScreenshot',{format:'png'});
+      fs.mkdirSync('docs/m1-6-screens/layout',{recursive:true});
+      fs.writeFileSync('docs/m1-6-screens/layout/'+width+'-'+name+'.png',Buffer.from(screenshot.data,'base64'));
+    };
+    if ([320,1440,1920].includes(width)) await save('home');
+    const layouts=await evaluate(async () => {
+      const byId=id=>document.getElementById(id);
+      const choose=(n,v)=>byId('settings-form').querySelector('[name="'+n+'"][value="'+v+'"]').click();
+      const bounds=el=>{const r=el.getBoundingClientRect();return {width:r.width,height:r.height,left:r.left,right:r.right};};
+      const check=(v,m)=>{if(!v)throw Error(m);};
+      const fits=el=>{const r=bounds(el);return r.left>=-1&&r.right<=innerWidth+1;};
+      byId('start-button').click();
+      const result=[];
+      for (const theme of ['code-vibes','games','da-projects','food']) {
+        choose('theme',theme);choose('player','blue');choose('board','6x6');
+        check(fits(byId('theme-preview'))&&fits(document.querySelector('.settings-summary')),'Settings clipping');
+        check(document.documentElement.scrollWidth<=innerWidth,'Settings overflow');
+        const preview=bounds(byId('theme-preview'));
+        if(innerWidth>=1440)check(Math.abs(preview.width-460)<1&&Math.abs(preview.height-412)<1,'Preview dimensions');
+        if(innerWidth>=1200&&innerHeight>=850){
+          const form=bounds(byId('settings-form')), top=byId('settings-form').getBoundingClientRect().top;
+          check(Math.abs(form.height-539)<2,'Settings reference height');
+          check(Math.abs(top-(innerHeight-539)/2)<2,'Settings centered reference top');
+          check(Math.abs(bounds(document.querySelector('.settings-summary')).width-546.08)<1,'Settings summary width');
+        }
+        byId('start-game-button').click();
+        const board=bounds(byId('memory-board')), exit=bounds(byId('return-settings-button'));
+        check(fits(byId('memory-board'))&&fits(byId('return-settings-button')),'Board clipping');
+        check(document.documentElement.scrollWidth<=innerWidth,'Board overflow');
+        if(innerWidth>=1440){check(Math.abs(board.width-750)<1,'Board width');if(theme==='code-vibes')check(exit.width===207&&exit.height===62,'Code exit size');if(theme==='games')check(exit.width===195&&exit.height===54,'Games exit size');}
+        byId('return-settings-button').click();
+        check(byId('exit-dialog').open&&fits(byId('exit-dialog')),'Dialog clipping');
+        byId('cancel-exit-button').click();
+        byId('return-settings-button').click();byId('confirm-exit-button').click();
+        result.push({theme,preview,board,exit});
+      }
+      return result;
+    });
+    if ([320,1440,1920].includes(width)) {
+      await save('settings');
+      await evaluate(()=>{document.getElementById('start-game-button').click();document.getElementById('return-settings-button').click();});
+      await save('exit-food');
+      await evaluate(()=>{document.getElementById('cancel-exit-button').click();});
+      await save('board-food');
+    }
+    await call('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
+    assert.equal(await evaluate(()=>getComputedStyle(document.querySelector('.home-screen__controller')).animationName),'none');
+    await call('Emulation.setEmulatedMedia',{features:[]});
+    report.layoutChecks.push({width,height,home,layouts,reducedMotion:true});
+    console.log('Layout '+width+'x'+height+' PASS');
+  }
   assert.deepEqual(report.errors, []);
   report.passed = true;
-  fs.writeFileSync('docs/m1-5-browser-report.json', JSON.stringify(report, null, 2) + '\n');
+  fs.writeFileSync('docs/m1-6-browser-report.json', JSON.stringify(report, null, 2) + '\n');
   console.log('Browser PASS: 72 configurations, 12 complete rounds, 0 browser errors');
 } finally {
   if (socket) socket.close();

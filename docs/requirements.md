@@ -1,12 +1,12 @@
 # Memory - Anforderungsmatrix
 
-Stand: M1.5, 11.12.2026. Verbindliche Quelle: [offizielle Checkliste](memory-checklist.md). Diese Matrix ist eine eigene Arbeitsdokumentation, keine Abnahme durch die Akademie. PASS bezeichnet den konkret getesteten Umfang.
+Stand: M1.6, 11.12.2026. Verbindliche Quelle: [offizielle Checkliste](memory-checklist.md). Diese Matrix ist eine eigene Arbeitsdokumentation, keine Abnahme durch die Akademie. PASS bezeichnet den konkret getesteten Umfang.
 
 | ID | Anforderung | Status | Nachweis / Restarbeit |
 |---|---|---|---|
-| US1.1 | Homescreen nach Vorgabe | Teilweise | m1-1-2-original-assets.md; finaler visueller Figma-Abgleich offen |
+| US1.1 | Homescreen nach Vorgabe | Teilweise | m1-6-browser-report.json: Titel und Button nach Referenz; vollstaendiger visueller Abgleich offen |
 | US1.2 | Button zur Settings-Page | PASS | tests/browser-round.mjs; m1-4-browser-report.json |
-| US1.3 | Controller positioniert und animiert | Teilweise | m1-1-1-figma-sync.md; Originalasset integriert; finale Positionspr?fung offen |
+| US1.3 | Controller positioniert und animiert | PASS (funktional) | m1-6-browser-report.json; Originalgrafik, Animation und Reduced Motion; exakte Figma-Animationskurve offen |
 | US2.1 | Zwei Spielerfarben | PASS | m1-4-browser-report.json, beide Startfarben |
 | US2.2 | Drei Spielfeldgr??en | PASS | m1-4-browser-report.json, 4x4 / 4x6 / 6x6 |
 | US2.3 | Verschiedene Themes | PASS | m1-4-browser-report.json |
@@ -15,7 +15,7 @@ Stand: M1.5, 11.12.2026. Verbindliche Quelle: [offizielle Checkliste](memory-che
 | US3.2 | Kartenmotive ?ndern sich | PASS | m1-4-browser-report.json; m1-2-test-report.json |
 | US4.1 | Spielfeldgr??e entspricht Auswahl | PASS | m1-4-browser-report.json |
 | US4.2 | Theme-Farben und Motive | PASS (funktional) | m1-2-test-report.json, m1-4-browser-report.json; finale visuelle Pr?fung offen |
-| US4.3 | Punktestand, aktueller Spieler, Exit Game | PASS | m1-4-browser-report.json, tests/memory-round.test.mjs |
+| US4.3 | Punktestand, aktueller Spieler, Exit Game | PASS | m1-6-browser-report.json; 72 Dialog-Abbruch- und Bestaetigungsfaelle |
 | US4.4 | Fl?ssige Kartenanimation | PASS (funktional) | m1-2-test-report.json; m1-4-browser-report.json |
 | US5.1 | Game-over-Anzeige mit Punktestand | PASS (funktional) | m1-5-browser-report.json; eigene Ergebnisansicht, finaler visueller Figma-Abgleich offen |
 | US5.2 | Neue Runde nach Spielende | PASS | m1-5-browser-report.json; Back to start und Settings-Reset in 12 Runden |
@@ -33,3 +33,6 @@ Vier Themes, 72 Originalmotive, lokale Fonts, Theme-Vorschau, Tastaturbedienung,
 - npm test
 - npm run test:browser
 - npm run build
+
+## M1.6 Designabgleich
+Siehe [Designbericht](m1-6-figma-sync.md), [Browsertests](m1-6-browser-report.json) und [Screenshots](m1-6-screens/). Keine pixelgenaue Endabnahme; fehlende Originalquellen sind dokumentiert.
