@@ -1,102 +1,67 @@
 # Memory
 
-Ein responsives Memory-Spiel f?r zwei Personen am selben Ger?t. Ausbildungsprojekt der Developer Akademie (TypeScript & SCSS).
+Responsives Memory-Spiel für zwei Personen am selben Gerät. Ausbildungsprojekt der Developer Akademie: HTML, Vanilla TypeScript, SCSS und Vite.
 
-**Status:** Funktional gepr?ft; lokaler Produktions-Build gepr?ft. Das Repository bleibt privat, bis die Ver?ffentlichung der bereitgestellten Originalgrafiken gekl?rt ist.
+**M2.3:** Unterrichtsabgleich und funktionale Regression. Einzelbelege für bestimmte Browser-APIs und CSS-Details bleiben offen. Repository privat; keine öffentliche Auslieferung ohne Rechtefreigabe.
 
-## Spiel starten
-
-Voraussetzungen: Node.js und npm (getestet mit Node.js 26.13.1), ein moderner Browser. F?r die automatisierten Browsertests wird Chrome, Edge oder Chromium ben?tigt.
-
+## Lokal starten
 ```bash
 npm ci
 npm run dev
 ```
+Vite zeigt die lokale URL (standardmäßig http://localhost:5173/). Mit Strg+C beendest du den Server.
 
-Die lokale Adresse wird von Vite im Terminal ausgegeben (standardm??ig http://localhost:5173/). Mit Strg+C beendest du den Server.
+## Regeln
+Wähle Theme, Startspieler und Spielfeldgröße. Zwei gleiche Motive geben einen Punkt, der Spieler bleibt am Zug. Bei einem falschen Paar wechselt der Spieler nach der Schließanimation. Am Ende gewinnt der höhere Punktestand, Gleichstand ergibt Draw. Exit game öffnet die Bestätigung, Back to start ermöglicht eine neue Runde.
 
-## Spielregeln
-
-1. Play anklicken, Theme, Startspieler und Spielfeldgr??e w?hlen.
-2. Zwei Karten aufdecken. Gleiche Motive ergeben einen Punkt; der Spieler bleibt am Zug.
-3. Bei unterschiedlichen Motiven werden die Karten wieder verdeckt und der andere Spieler ?bernimmt.
-4. Sobald alle Paare gefunden sind, entscheidet der Endstand. Bei Gleichstand erscheint Draw.
-5. Back to start startet die Auswahl f?r eine neue Runde. Exit game bietet einen Best?tigungsdialog.
-
-| Theme | Spielfeld | Kartenpaare |
+| Themes | Größe | Paare |
 |---|---|---|
-| Code Vibes, Games, DA Projects, Food | 4 ? 4 | 8 |
-| Alle vier Themes | 4 ? 6 | 12 |
-| Alle vier Themes | 6 ? 6 | 18 |
+| Code Vibes, Games, DA Projects, Food | 4 × 4 | 8 |
+| Alle vier | 4 × 6 | 12 |
+| Alle vier | 6 × 6 | 18 |
 
-## Zusatzfunktionen
+## Umsetzung
+MemoryCard erzeugt unabhängige Kartenobjekte. Interfaces beschreiben Objekte, Type-Aliases erlaubte Werte. Ein gemeinsamer Click Listener am Spielfeld ermittelt die Karte über event.target und closest(). SCSS dreht den inneren Kartencontainer über is-flipped. Native Timer verhindern vorzeitige Eingaben und werden beim Abbruch gelöscht.
 
-- Vier statt zwei Themes, jeweils 18 Originalmotive (insgesamt 72).
-- Live-Vorschau und Zusammenfassung der Einstellungen.
-- Zweistufige Ergebnisanzeige mit blauem/orangem Gewinner oder Unentschieden; Konfetti bei Sieg, langer Streifen ab 1440 px.
-- Exit-Best?tigung, Schutz vor Mehrfachklicks und veralteten Timern.
-- Tastaturbedienung, dynamische zug?ngliche Kartennamen, Live-Spielstand, Fokusf?hrung, Reduced Motion und verbesserte Textkontraste.
-- Lokale Schriftarten, responsive Layouts und automatisierte Unit-, Browser-, Code- und Deployment-Tests.
+Extras: vier Themes, 72 Originalmotive, Live-Vorschau, Punkte, Exit-Dialog, Gewinner/Draw, Konfetti, Tastaturbedienung, Fokusführung, zugängliche Kartennamen und Reduced Motion.
 
-## Lernstand und Umsetzung
+## Struktur
+- index.html: statische Screens und Kartentemplate
+- src/main.ts: Einstieg
+- src/dom.ts: HTML-Zugriff
+- src/config/: Theme-Namen und Motivkatalog
+- src/types/: Typen, Interfaces und MemoryCard
+- src/game/: Deck, Einstellungen und MemoryRound
+- src/screens/: Ansicht und Klicksteuerung
+- src/styles/: SCSS
+- public/assets/: Grafiken und Schriftlizenzen
+- tests/: separate Prüfwerkzeuge
+- docs/: Lernunterlagen und Nachweise
+- dist/: generierter Build
 
-Die Anwendung verwendet eine eigene Kartenklasse, einfache Arrays, Schleifen, Interfaces, typisierte Funktionen, direkte DOM-Zugriffe und native Timer. Die fortgeschrittenen Testwerkzeuge sind vom Anwendungscode getrennt. Die einzelnen Unterrichtsnachweise und offenen API-Details stehen in [M2.2 Curriculum Compliance](docs/m2-2-curriculum.md).
-
-## Technologie und Struktur
-
-HTML5, TypeScript (Strict Mode), SCSS und Vite. Kein Frontend-Framework, kein Backend, kein Benutzerkonto. Der Spielstand liegt nur im Arbeitsspeicher der Seite.
-
-```text
-index.html             Statische Screens und Kartentemplate
-src/
-  main.ts              Einstieg und Initialisierung
-  dom.ts               Typgepr?fter Zugriff auf HTML-Elemente
-  config/              Theme-Namen und Motivkatalog
-  types/               Typen und Interfaces
-  game/                Settings, Deck, MemoryRound
-  screens/             Darstellung, Navigation und Ereignisse
-  styles/              SCSS-Module
-public/assets/         Grafiken, Fonts und Font-Lizenzen
-tests/                 Wiederverwendbare Pr?fungen
-docs/                  Anforderungen, Nachweise, Lernunterlage
-dist/                  Generierter Produktions-Build (nicht in Git)
-```
-
-## Pr?fen und bauen
-
+## Testen
 ```bash
 npm test
-node tests/code-audit.mjs
 npm run build
+node tests/code-audit.mjs
 npm run test:browser
 node tests/deployment.mjs
 npm run preview -- --host 127.0.0.1
 ```
+Browsertests benötigen Chromium, Chrome oder Edge (optional CHROME_PATH). HTML-Validierung separat mit Nu Html Checker und Java. Die Testwerkzeuge gehören nicht zur ausgelieferten Anwendung.
 
-Die Browsertests suchen eine vorhandene Chromium-Installation. Falls n?tig CHROME_PATH auf die ausf?hrbare Datei setzen. Der Deployment-Test pr?ft den fertigen Build an zwei lokalen URL-Pfaden; vorher npm run build ausf?hren.
-
-Die HTML-Validierung erfolgt lokal mit dem offiziellen Nu Html Checker (Java erforderlich). Nach Bezug von vnu.jar aus dem offiziellen Projekt:
-
-```bash
-java -jar /pfad/zu/vnu.jar --format json --stdout index.html dist/index.html
-```
-
-## Abgabe und Deployment
-
-Nur den Inhalt von dist/ auf einen freigegebenen statischen Webserver ?bertragen, nicht das Repository, docs/, die Original-ZIP, node_modules oder Zugangsdaten. Die Vite-Basis ist relativ (./). Die Anwendung wurde lokal unter / und /portfolio/memory/ gepr?ft. Keine ?ffentliche Ver?ffentlichung ohne gekl?rte Nutzungsrechte. Siehe [Deployment-Anleitung](docs/deployment.md) und [Asset-Rechte](docs/asset-rights.md).
-
-## Dokumentation und Lernmaterial
-
-- [Offizielle Checkliste](docs/memory-checklist.md) (unver?nderte Quelle)
+## Dokumentation
+- [Offizielle Checkliste](docs/memory-checklist.md)
 - [Anforderungsmatrix](docs/requirements.md)
-- [Qualit?tspr?fung M2.0](docs/m2-0-final-qa.md)
-- [Unterrichtsabgleich M2.2](docs/m2-2-curriculum.md)
-- [Lernunterlage zur Code-Erkl?rung](docs/learning-guide-de.md)
-- [Deployment-Nachweis](docs/m2-2-deployment-report.json)
-- [HTML-Validierung](docs/m2-2-html-validation.json)
+- [M2.3 Unterrichtsabgleich](docs/m2-3-curriculum.md)
+- [API-Inventar](docs/m2-3-api-inventory.json)
+- [Deutsche Lernunterlage](docs/learning-guide-de.md)
+- [Browser-Nachweis](docs/m2-3-browser-report.json)
+- [Code-Audit](docs/m2-3-code-audit.json)
+- [HTML-Validierung](docs/m2-3-html-validation.json)
+- [Deployment-Nachweis](docs/m2-3-deployment-report.json)
+- [Deployment](docs/deployment.md)
+- [Asset-Rechte](docs/asset-rights.md)
 
-## Herkunft und Rechte
-
-Ausbildungsprojekt mit Figma-Vorlage der Developer Akademie. Originalgrafiken stammen aus der bereitgestellten Komponentenbibliothek; die ?ffentliche Nutzung ist nicht abschlie?end gekl?rt. Die f?nf Schriftfamilien werden mit ihren OFL-1.1-Lizenzdateien ausgeliefert. Ergebnisgrafiken sind eigene Ersatzdarstellungen. Es wird keine pauschale Open-Source-Lizenz f?r fremde Inhalte erteilt.
-
-Die Umsetzung wurde mit KI-Unterst?tzung entwickelt und gepr?ft. Die Lernunterlage dient dem eigenst?ndigen Verst?ndnis; die pers?nliche Projektabnahme und die geltenden Ausbildungsregeln bleiben ma?geblich.
+## Herkunft und Abgabe
+Originalgrafiken aus der bereitgestellten Figma-Komponentenbibliothek. Ergebnisgrafiken sind Ersatzdarstellungen; vollständige pixelgenaue Figma-Endabnahme offen. Schriftlizenzen liegen bei. Nur dist/ nach Freigabe auf den Ausbildungsserver übertragen. Keine Veröffentlichung der Original-ZIP oder Schulunterlagen. KI-Unterstützung transparent angeben; die Lernunterlage dient dem selbstständigen Verständnis. Keine vollständige Curriculum-Zertifizierung behauptet.

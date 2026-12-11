@@ -1,38 +1,35 @@
 # Deployment-Anleitung (Windows / Ubuntu)
 
-## Lokal pr?fen
-
-Im Projektordner:
+## Lokal prüfen
 
 ```bash
 npm ci
 npm test
-node tests/code-audit.mjs
 npm run build
+node tests/code-audit.mjs
 node tests/deployment.mjs
 npm run preview -- --host 127.0.0.1
 ```
 
-Die Ausgabeadresse im Browser ?ffnen. Auf GENAS-DEV kann der vorhandene Projektordner in VS Code ge?ffnet werden. Keine Administratorrechte notwendig. Der Preview-Server ist ein lokales Pr?fwerkzeug, kein Produktionsserver.
+Die ausgegebene Adresse im Browser öffnen. Auf GENAS-DEV kann der vorhandene Projektordner in VS Code geöffnet werden. Keine Administratorrechte notwendig. Der Preview-Server ist ein lokales Prüfwerkzeug, kein Produktionsserver.
 
-## Was wird ver?ffentlicht?
+## Nach Rechtefreigabe
 
-Nur der **Inhalt** von dist/ (index.html und assets/). Vite b?ndelt TypeScript als JavaScript und SCSS als CSS, kopiert ?ffentliche Assets und erzeugt relative Links. Die Anwendung ben?tigt keinen Node.js-Server im Hosting-Betrieb.
+Nur den **Inhalt** von dist/ auf den bestätigten statischen Webserver übertragen. Vite bündelt TypeScript als JavaScript und SCSS als CSS, kopiert öffentliche Assets und erzeugt relative Links. Die Anwendung benötigt keinen Node.js-Server im Hosting-Betrieb.
 
-Nach schriftlicher Rechtefreigabe und Best?tigung des konkreten Zielordners kann ein vorhandener SFTP/FTP-Zugang zum Ausbildungsserver genutzt werden. Bevorzugt SFTP, wenn verf?gbar. Vorhandene Zielinhalte sichern; nicht die Dateien anderer Projekte ?berschreiben. Zugangsdaten niemals ins Repository oder in die URL schreiben.
+1. Rechtefreigabe und Zielordner klären.
+2. dist/ frisch bauen und lokal prüfen.
+3. Bestehende Zielinhalte sichern. Möglichst SFTP verwenden; niemals Zugangsdaten ins Repository schreiben. Dateien anderer Projekte nicht überschreiben.
+4. Inhalt von dist/ in den bestätigten Zielordner übertragen.
+5. Live-Adresse mit abschließendem Slash oder index.html öffnen; Webserver muss index.html als Standarddokument ausliefern.
+6. Vier Themes, beide Spielerfarben, drei Größen, einen Sieg und Exit/Back to start prüfen.
+7. Netzwerk- und Browserkonsole auf 404/Fehler kontrollieren; Smartphone prüfen.
+8. Live-URL und Testdatum erst nach tatsächlichem Erfolg in README aufnehmen.
 
-- Zielordner und Freigabe kl?ren.
-- dist/ frisch bauen und lokal pr?fen.
-- Inhalt des Build-Ordners in den best?tigten Zielordner ?bertragen.
-- Live-Adresse mit abschlie?endem Slash bzw. index.html ?ffnen; Webserver muss index.html als Standarddokument ausliefern.
-- Alle vier Themes, beide Spielerfarben, drei Gr??en, einen Sieg und Exit/Back to start pr?fen.
-- Netzwerk- und Browserkonsole auf 404/Fehler kontrollieren; auf Smartphone testen.
-- Live-URL und Testdatum erst nach tats?chlichem Erfolg in README aufnehmen.
+Kein Upload von docs/, Original-ZIP, .git, node_modules oder privaten Nachweisen. Bei Fehlern den vorherigen gesicherten Stand wiederherstellen.
 
-Kein Upload von docs/, Original-ZIP, .git, node_modules oder privaten Nachweisen. Bei Fehlern: vorherigen gesicherten Stand wiederherstellen.
+## Prüfnachweis
 
-## Pr?fnachweis
+tests/deployment.mjs startet einen lokalen HTTP-Server auf 127.0.0.1 mit zufälligem Port. Er liefert ausschließlich Dateien aus dist/ aus. Dateiinhalt per SHA-256 geprüft; fehlende Datei liefert 404. Chromium prüft beide URL-Basen, 72 Motive, Schriftfamilien, vollständige 4x4-Runden, Endstand, Konfetti, Rückkehr und delegierte Klicks auf untergeordnete Kartenelemente. Temporäres Browserprofil und Prüfserver werden beendet.
 
-tests/deployment.mjs startet einen lokalen HTTP-Server auf 127.0.0.1 mit zuf?lligem Port. Er liefert ausschlie?lich Dateien aus dist/ aus, ohne SPA-Fallback. Jeder Dateiinhalt wird per SHA-256 gegen die lokale Datei gepr?ft; eine nicht vorhandene Datei liefert 404. Chromium pr?ft beide URL-Basen, alle 72 Kartenmotive ?ber 6x6-Runden (je Theme), Schriftfamilien, vollst?ndige 4x4-Runde, Endstand, Konfetti und R?ckkehr. Der Server und das tempor?re Browserprofil werden anschlie?end beendet. Das ist eine lokale Hosting-Simulation, keine Best?tigung der sp?teren Live-Umgebung.
-
-Fehlende Rechte oder Zugangsdaten sind ein Freigabeblocker, kein Anlass, Sicherheitsmechanismen zu umgehen.
+Das ist eine lokale Hosting-Simulation, keine Bestätigung der späteren Live-Umgebung. Fehlende Rechte oder Zugangsdaten bleiben Freigabeblocker.

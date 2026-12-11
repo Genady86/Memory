@@ -1,0 +1,1376 @@
+{
+  "scope": "Application lexical inventory only. Property tokens may include filenames, CSS selectors, or comments. Not an AST or full semantics proof.",
+  "sourceCount": 17,
+  "files": [
+    {
+      "file": "dom.ts",
+      "memberCalls": [
+        {
+          "name": "getElementById",
+          "status": "DIRECT",
+          "evidence": "Q10 02:27"
+        }
+      ],
+      "lexicalPropertyTokens": [
+        "getElementById"
+      ],
+      "constructors": [
+        {
+          "name": "Error",
+          "status": "OPEN",
+          "evidence": "Throw/Error not individually shown"
+        }
+      ],
+      "conversions": []
+    },
+    {
+      "file": "main.ts",
+      "memberCalls": [],
+      "lexicalPropertyTokens": [
+        "scss"
+      ],
+      "constructors": [],
+      "conversions": []
+    },
+    {
+      "file": "config/card-catalog.ts",
+      "memberCalls": [
+        {
+          "name": "push",
+          "status": "PRIOR_TRANSCRIPT_SUMMARY",
+          "evidence": "Earlier TS transcript 09.12; full text not retrieved"
+        },
+        {
+          "name": "replaceAll",
+          "status": "OPEN",
+          "evidence": "Human-readable motif label"
+        }
+      ],
+      "lexicalPropertyTokens": [
+        "push",
+        "replaceAll"
+      ],
+      "constructors": [],
+      "conversions": []
+    },
+    {
+      "file": "config/themes.ts",
+      "memberCalls": [],
+      "lexicalPropertyTokens": [],
+      "constructors": [],
+      "conversions": []
+    },
+    {
+      "file": "game/deck.ts",
+      "memberCalls": [
+        {
+          "name": "floor",
+          "status": "OPEN",
+          "evidence": "Random integer index"
+        },
+        {
+          "name": "push",
+          "status": "PRIOR_TRANSCRIPT_SUMMARY",
+          "evidence": "Earlier TS transcript 09.12; full text not retrieved"
+        },
+        {
+          "name": "random",
+          "status": "OPEN",
+          "evidence": "Random motif selection and shuffle"
+        },
+        {
+          "name": "splice",
+          "status": "OPEN",
+          "evidence": "Remove selected motif"
+        }
+      ],
+      "lexicalPropertyTokens": [
+        "boardSize",
+        "columns",
+        "floor",
+        "id",
+        "length",
+        "push",
+        "random",
+        "rows",
+        "splice",
+        "theme"
+      ],
+      "constructors": [
+        {
+          "name": "MemoryCard",
+          "status": "PROJECT_CLASS",
+          "evidence": "Q14 class/constructor, Q07 project card requirement"
+        }
+      ],
+      "conversions": []
+    },
+    {
+      "file": "game/memory-round.ts",
+      "memberCalls": [
+        {
+          "name": "canSelect",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "clearTimeout",
+          "status": "OPEN",
+          "evidence": "Cancel old timer"
+        },
+        {
+          "name": "closePair",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "comparePair",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "finishMismatch",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "finishTurn",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "getOutcome",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "hasCard",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "markPair",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "onChange",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "schedule",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "setPhase",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "setTimeout",
+          "status": "OPEN",
+          "evidence": "Card/result delay"
+        }
+      ],
+      "lexicalPropertyTokens": [
+        "blue",
+        "canSelect",
+        "cards",
+        "clearTimeout",
+        "closePair",
+        "comparePair",
+        "currentPlayer",
+        "finishMismatch",
+        "finishTurn",
+        "first",
+        "getOutcome",
+        "hasCard",
+        "id",
+        "isFlipped",
+        "isMatched",
+        "length",
+        "markPair",
+        "matchedPairs",
+        "motif",
+        "onChange",
+        "orange",
+        "phase",
+        "schedule",
+        "scores",
+        "setPhase",
+        "setTimeout",
+        "timer"
+      ],
+      "constructors": [],
+      "conversions": []
+    },
+    {
+      "file": "game/settings-selection.ts",
+      "memberCalls": [
+        {
+          "name": "querySelector",
+          "status": "OPEN",
+          "evidence": "Read checked radio or locate images"
+        }
+      ],
+      "lexicalPropertyTokens": [
+        "boardSize",
+        "playerColor",
+        "querySelector",
+        "theme",
+        "value"
+      ],
+      "constructors": [],
+      "conversions": []
+    },
+    {
+      "file": "screens/card-view.ts",
+      "memberCalls": [
+        {
+          "name": "cloneNode",
+          "status": "OPEN",
+          "evidence": "Keep card HTML separate from TS"
+        },
+        {
+          "name": "querySelector",
+          "status": "OPEN",
+          "evidence": "Read checked radio or locate images"
+        },
+        {
+          "name": "setAttribute",
+          "status": "OPEN",
+          "evidence": "Accessible card state"
+        },
+        {
+          "name": "toggle",
+          "status": "DIRECT",
+          "evidence": "Q10 05:40 (second force argument not individually shown)"
+        }
+      ],
+      "lexicalPropertyTokens": [
+        "cardId",
+        "classList",
+        "cloneNode",
+        "content",
+        "dataset",
+        "firstElementChild",
+        "id",
+        "image",
+        "isFlipped",
+        "isMatched",
+        "label",
+        "memory",
+        "motif",
+        "png",
+        "querySelector",
+        "setAttribute",
+        "src",
+        "tabIndex",
+        "toggle"
+      ],
+      "constructors": [
+        {
+          "name": "Error",
+          "status": "OPEN",
+          "evidence": "Throw/Error not individually shown"
+        },
+        {
+          "name": "card",
+          "status": "PROJECT_CLASS",
+          "evidence": "Q14 class/constructor, Q07 project card requirement"
+        }
+      ],
+      "conversions": [
+        {
+          "name": "String",
+          "status": "OPEN",
+          "evidence": "Conversion function not individually shown"
+        }
+      ]
+    },
+    {
+      "file": "screens/exit-dialog.ts",
+      "memberCalls": [
+        {
+          "name": "addEventListener",
+          "status": "DIRECT",
+          "evidence": "Q10 03:13 (click shown; change/submit not individually shown)"
+        },
+        {
+          "name": "close",
+          "status": "OPEN",
+          "evidence": "Native dialog"
+        },
+        {
+          "name": "focus",
+          "status": "OPEN",
+          "evidence": "Keyboard focus restoration"
+        },
+        {
+          "name": "showModal",
+          "status": "OPEN",
+          "evidence": "Native accessible modal"
+        }
+      ],
+      "lexicalPropertyTokens": [
+        "addEventListener",
+        "close",
+        "focus",
+        "open",
+        "showModal"
+      ],
+      "constructors": [],
+      "conversions": []
+    },
+    {
+      "file": "screens/game-board.ts",
+      "memberCalls": [
+        {
+          "name": "addEventListener",
+          "status": "DIRECT",
+          "evidence": "Q10 03:13 (click shown; change/submit not individually shown)"
+        },
+        {
+          "name": "appendChild",
+          "status": "OPEN",
+          "evidence": "Insert the card template"
+        },
+        {
+          "name": "canSelect",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "closest",
+          "status": "DIRECT",
+          "evidence": "Q10 04:26"
+        },
+        {
+          "name": "dispose",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "getState",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        },
+        {
+          "name": "push",
+          "status": "PRIOR_TRANSCRIPT_SUMMARY",
+          "evidence": "Earlier TS transcript 09.12; full text not retrieved"
+        },
+        {
+          "name": "select",
+          "status": "PROJECT_METHOD",
+          "evidence": "Own function or class method; Q03/Q14 establish function and class concepts, not this implementation"
+        }
+      ],
+      "lexicalPropertyTokens": [
+        "addEventListener",
+        "appendChild",
+        "blue",
+        "boardSize",
+        "button",
+        "canSelect",
+        "card",
+        "closest",
+        "currentPlayer",
+        "dataset",
+        "dispose",
+        "getState",
+        "length",
+        "matchedPairs",
+        "memory",
+        "orange",
+        "outcome",
+        "phase",
+        "player",
+        "playerColor",
+        "push",
+        "scores",
+        "select",
+        "size",
+        "target",
+        "textContent",
+        "theme",
+        "totalPairs"
+      ],
+      "constructors": [
+        {
+          "name": "MemoryRound",
+          "status": "PROJECT_CLASS",
+          "evidence": "Q14 class/constructor, Q07 project card requirement"
+        }
+      ],
+      "conversions": []
+    },
+    {
+      "file": "screens/home-screen.ts",
+      "memberCalls": [
+        {
+          "name": "addEventListener",
+          "status": "DIRECT",
+          "evidence": "Q10 03:13 (click shown; change/submit not individually shown)"
+        },
+        {
+          "name": "focus",
+          "status": "OPEN",
+          "evidence": "Keyboard focus restoration"
+        }
+      ],
+      "lexicalPropertyTokens": [
+        "addEventListener",
+        "focus",
+        "hidden"
+      ],
+      "constructors": [],
+      "conversions": []
+    },
+    {
+      "file": "screens/result-screen.ts",
+      "memberCalls": [
+        {
+          "name": "addEventListener",
+          "status": "DIRECT",
+          "evidence": "Q10 03:13 (click shown; change/submit not individually shown)"
+        },
+        {
+          "name": "clearTimeout",
+          "status": "OPEN",
+          "evidence": "Cancel old timer"
+        },
+        {
+          "name": "focus",
+          "status": "OPEN",
+          "evidence": "Keyboard focus restoration"
+        },
+        {
+          "name": "setTimeout",
+          "status": "OPEN",
+          "evidence": "Card/result delay"
+        }
+      ],
+      "lexicalPropertyTokens": [
+        "addEventListener",
+        "blue",
+        "clearTimeout",
+        "dataset",
+        "focus",
+        "hidden",
+        "orange",
+        "outcome",
+        "phase",
+        "scores",
+        "setTimeout",
+        "stage",
+        "textContent",
+        "theme"
+      ],
+      "constructors": [],
+      "conversions": [
+        {
+          "name": "String",
+          "status": "OPEN",
+          "evidence": "Conversion function not individually shown"
+        }
+      ]
+    },
+    {
+      "file": "screens/score-view.ts",
+      "memberCalls": [],
+      "lexicalPropertyTokens": [
+        "blue",
+        "currentPlayer",
+        "dataset",
+        "orange",
+        "player",
+        "scores",
+        "textContent"
+      ],
+      "constructors": [],
+      "conversions": [
+        {
+          "name": "String",
+          "status": "OPEN",
+          "evidence": "Conversion function not individually shown"
+        }
+      ]
+    },
+    {
+      "file": "screens/settings-preview.ts",
+      "memberCalls": [
+        {
+          "name": "querySelectorAll",
+          "status": "OPEN",
+          "evidence": "Locate theme previews"
+        }
+      ],
+      "lexicalPropertyTokens": [
+        "boardSize",
+        "dataset",
+        "hidden",
+        "length",
+        "playerColor",
+        "previewArt",
+        "querySelectorAll",
+        "selected",
+        "textContent",
+        "theme"
+      ],
+      "constructors": [],
+      "conversions": [
+        {
+          "name": "Boolean",
+          "status": "OPEN",
+          "evidence": "Conversion function not individually shown"
+        },
+        {
+          "name": "String",
+          "status": "OPEN",
+          "evidence": "Conversion function not individually shown"
+        }
+      ]
+    },
+    {
+      "file": "screens/settings-screen.ts",
+      "memberCalls": [
+        {
+          "name": "addEventListener",
+          "status": "DIRECT",
+          "evidence": "Q10 03:13 (click shown; change/submit not individually shown)"
+        },
+        {
+          "name": "focus",
+          "status": "OPEN",
+          "evidence": "Keyboard focus restoration"
+        },
+        {
+          "name": "preventDefault",
+          "status": "OPEN",
+          "evidence": "Keep form submission local"
+        },
+        {
+          "name": "reset",
+          "status": "OPEN",
+          "evidence": "Reset settings"
+        }
+      ],
+      "lexicalPropertyTokens": [
+        "addEventListener",
+        "disabled",
+        "focus",
+        "hidden",
+        "preventDefault",
+        "reset"
+      ],
+      "constructors": [],
+      "conversions": []
+    },
+    {
+      "file": "types/card.ts",
+      "memberCalls": [],
+      "lexicalPropertyTokens": [
+        "id",
+        "motif"
+      ],
+      "constructors": [],
+      "conversions": []
+    },
+    {
+      "file": "types/settings.ts",
+      "memberCalls": [],
+      "lexicalPropertyTokens": [],
+      "constructors": [],
+      "conversions": []
+    }
+  ],
+  "css": {
+    "properties": [
+      {
+        "name": "--board-gap",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--board-width",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--card-back",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--card-front",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--card-radius",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--columns",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--exit-confirm-text",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--game-accent",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--game-bg",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--game-panel",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--game-text",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--player-blue",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--player-orange",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--preview-background",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--preview-bar",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--preview-card",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--preview-front",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--preview-shade",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--preview-text",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--result-accent",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--result-bg",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--result-blue",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--result-orange",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--result-panel",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--result-radius",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "--result-text",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "accent-color",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "align-items",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q04 flex example",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "align-self",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "animation",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "aspect-ratio",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q10 01:17",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "backface-visibility",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 07:54",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "background",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 04:25/04:49 background-color concept",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "background-image",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "border",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 04:53",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "border-bottom",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "border-color",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "border-radius",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "bottom",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 04:02",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "box-shadow",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "box-sizing",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "clip-path",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "color",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "content",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "cursor",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "display",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q04 flex example",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "filter",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "flex",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "flex-direction",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "flex-shrink",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "flex-wrap",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "font",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "font-display",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "font-family",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "font-size",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "font-style",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "font-weight",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "gap",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "grid-column",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "grid-row",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "grid-template-columns",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "grid-template-rows",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "height",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 02:27",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "inset",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 04:13",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "isolation",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "justify-content",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q04 flex example",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "justify-items",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "justify-self",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "left",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 03:59",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "line-height",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "margin",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "margin-bottom",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "margin-inline",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "margin-left",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "margin-top",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "max-height",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "max-width",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "min-height",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "min-width",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "object-fit",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "opacity",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "outline",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "outline-offset",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "overflow",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "overflow-wrap",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "padding",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q04 nesting example",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "perspective",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "place-items",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "pointer-events",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "position",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 02:08/03:45 relative and absolute",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "right",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 03:56",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "rotate",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "row-gap",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "src",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "text-align",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "text-decoration",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "text-underline-offset",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "top",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 03:51",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "transform",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 05:46",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "transform-style",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 03:17",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "transition",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 02:45",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "translate",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "vertical-align",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "visibility",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "white-space",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "width",
+        "status": "PROPERTY_DEMONSTRATED",
+        "evidence": "Q11 02:27",
+        "note": "Property-level check does not verify each value or selector combination"
+      },
+      {
+        "name": "z-index",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail retained; no exact property/value evidence",
+        "note": "Property-level check does not verify each value or selector combination"
+      }
+    ],
+    "functions": [
+      {
+        "name": "brightness",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "calc",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "clamp",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "format",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "hue-rotate",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "inset",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "invert",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "linear-gradient",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "min",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "minmax",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "not",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "repeat",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "rgba",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "rotate",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "rotateY",
+        "status": "DIRECT",
+        "evidence": "Q11 05:46"
+      },
+      {
+        "name": "saturate",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "sepia",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "skewX",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "translate",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "translateX",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "translateY",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "url",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      },
+      {
+        "name": "var",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail; exact function not individually evidenced"
+      }
+    ],
+    "atRules": [
+      {
+        "name": "font-face",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail"
+      },
+      {
+        "name": "keyframes",
+        "status": "EXACT_EVIDENCE_OPEN",
+        "evidence": "Existing design detail"
+      },
+      {
+        "name": "media",
+        "status": "DIRECT",
+        "evidence": "Q04"
+      },
+      {
+        "name": "use",
+        "status": "DIRECT",
+        "evidence": "Q04"
+      }
+    ]
+  },
+  "otherSyntax": "See m2-3-curriculum.md for syntax, HTML and Vite decisions. No claim of full individual course coverage."
+}

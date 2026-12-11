@@ -123,7 +123,12 @@ try {
       const groups=new Map();
       for(const card of document.querySelectorAll('.memory-card'))groups.set(card.dataset.motif,[...(groups.get(card.dataset.motif)??[]),card]);
       for(const pair of groups.values()){
-        pair[0].click();pair[1].click();
+        el('memory-board').click();
+        check(el('memory-board').dataset.phase==='ready','Board background ignored');
+        pair[0].querySelector('.memory-card__mark').click();
+        check(el('memory-board').dataset.phase==='one-open','Nested image click reaches card');
+        pair[1].querySelector('.memory-card__inner').click();
+        check(el('memory-board').dataset.phase==='checking','Nested inner click reaches card');
         for(let i=0;i<100&&el('memory-board').dataset.phase==='checking';i++)await sleep(20);
         check(['ready','complete'].includes(el('memory-board').dataset.phase),'Pair phase');
       }
@@ -134,14 +139,14 @@ try {
       const image=new Image();image.src=confetti.slice(5,-2);await image.decode();
       el('result-home-button').click();
       check(!el('home-screen').hidden&&el('result-screen').hidden,'Home navigation');
-      return {themes,result:'blue',finalScore:8,confettiLoaded:true,backToHome:true};
+      return {themes,result:'blue',finalScore:8,confettiLoaded:true,backToHome:true,delegatedChildClicks:true,backgroundClickIgnored:true};
     });
     report.mounts.push({base,files:files.length,byteCount:files.reduce((n,f)=>n+fs.statSync(path.join(root,f)).size,0),missingFile404:true,...evidence});
     console.log('Deployment '+base+' PASS: '+files.length+' files, 4 themes, complete round');
   }
   assert.deepEqual(report.errors,[]);
   report.passed=true;
-  fs.writeFileSync('docs/m2-2-deployment-report.json',JSON.stringify(report,null,2)+'\n');
+  fs.writeFileSync('docs/m2-3-deployment-report.json',JSON.stringify(report,null,2)+'\n');
 } finally {
   if (socket) socket.close();
   if (browser) browser.kill();
