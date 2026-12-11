@@ -102,6 +102,14 @@
           <div id="memory-board" class="memory-board" role="group" aria-label="Memory cards"></div>
           <p id="round-status" class="game-screen__hint" role="status" aria-live="polite" aria-atomic="true"></p>
         </div>
+        <dialog id="exit-dialog" class="exit-dialog" aria-labelledby="exit-title" aria-describedby="exit-description">
+          <h2 id="exit-title">Exit game?</h2>
+          <p id="exit-description">Your current game progress will be lost.</p>
+          <div class="exit-dialog__actions">
+            <button id="cancel-exit-button" class="exit-dialog__button" type="button">No, back to game</button>
+            <button id="confirm-exit-button" class="exit-dialog__button exit-dialog__button--confirm" type="button">Yes, exit game</button>
+          </div>
+        </dialog>
       </section>
       <section id="result-screen" class="result-screen" aria-labelledby="result-title" hidden>
         <div id="result-confetti" class="result-confetti" aria-hidden="true" hidden>

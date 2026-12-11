@@ -2,6 +2,7 @@ import { PLAYER_LABELS } from '../config/themes';
 import { requireElement } from '../dom';
 import type { RoundState } from '../game/memory-round';
 import type { Theme } from '../types/settings';
+import { closeExitDialog } from './exit-dialog';
 
 const SCREEN: HTMLElement = requireElement('#result-screen', HTMLElement);
 const GAME: HTMLElement = requireElement('#game-screen', HTMLElement);
@@ -76,6 +77,7 @@ export function showResult(state: RoundState, theme: Theme): void {
   if (state.phase !== 'complete' || state.outcome === null || !SCREEN.hidden) {
     return;
   }
+  closeExitDialog();
   configureResult(state, theme);
   GAME.hidden = true;
   SCREEN.hidden = false;

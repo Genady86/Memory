@@ -4,6 +4,7 @@ import { completeSettings, readSelection } from '../game/settings-selection';
 import type { GameSettings, SettingsSelection } from '../types/settings';
 import { updatePreview, updateSummary } from './settings-preview';
 import { initResultScreen } from './result-screen';
+import { initExitDialog } from './exit-dialog';
 
 const FORM: HTMLFormElement = requireElement('#settings-form', HTMLFormElement);
 const START_GAME: HTMLButtonElement = requireElement('#start-game-button', HTMLButtonElement);
@@ -11,7 +12,6 @@ const SETTINGS_SCREEN: HTMLElement = requireElement('#settings-screen', HTMLElem
 const SETTINGS_TITLE: HTMLElement = requireElement('#settings-title', HTMLElement);
 const GAME_SCREEN: HTMLElement = requireElement('#game-screen', HTMLElement);
 const GAME_TITLE: HTMLElement = requireElement('#game-title', HTMLElement);
-const RETURN_BUTTON: HTMLButtonElement = requireElement('#return-settings-button', HTMLButtonElement);
 
 /**
  * Returns the current validated settings for the upcoming game module.
@@ -85,7 +85,7 @@ function returnToHome(): void {
 export function initSettingsScreen(): void {
   FORM.addEventListener('change', refreshSettings);
   FORM.addEventListener('submit', startGame);
-  RETURN_BUTTON.addEventListener('click', returnToSettings);
+  initExitDialog(returnToSettings);
   initResultScreen(returnToHome);
   refreshSettings();
 }

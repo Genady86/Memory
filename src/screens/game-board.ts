@@ -8,6 +8,7 @@ import type { GameSettings, Theme } from '../types/settings';
 import { renderCard, updateCard } from './card-view';
 import { updateScore } from './score-view';
 import { showResult, hideResult } from './result-screen';
+import { closeExitDialog, isExitDialogOpen } from './exit-dialog';
 
 const SCREEN: HTMLElement = requireElement('#game-screen', HTMLElement);
 const BOARD: HTMLElement = requireElement('#memory-board', HTMLElement);
@@ -85,7 +86,7 @@ function refreshBoard(): void {
  */
 function createCardView(card: MemoryCard, round: MemoryRound): HTMLButtonElement {
   const BUTTON: HTMLButtonElement = renderCard(card, (): void => {
-    if (activeRound === round) {
+    if (activeRound === round && !isExitDialogOpen()) {
       round.select(card);
     }
   });
@@ -116,6 +117,7 @@ export function prepareBoard(settings: GameSettings): void {
  * Cancels the active round before removing its elements.
  */
 export function clearBoard(): void {
+  closeExitDialog();
   hideResult();
   activeRound?.dispose();
   activeRound = null;
