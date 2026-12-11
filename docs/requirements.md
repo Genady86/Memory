@@ -1,0 +1,35 @@
+# Memory - Anforderungsmatrix
+
+Stand: M1.4, 11.12.2026. Verbindliche Quelle: [offizielle Checkliste](memory-checklist.md). Diese Matrix ist eine eigene Arbeitsdokumentation, keine Abnahme durch die Akademie. PASS bezeichnet den konkret getesteten Umfang.
+
+| ID | Anforderung | Status | Nachweis / Restarbeit |
+|---|---|---|---|
+| US1.1 | Homescreen nach Vorgabe | Teilweise | m1-1-2-original-assets.md; finaler visueller Figma-Abgleich offen |
+| US1.2 | Button zur Settings-Page | PASS | tests/browser-round.mjs; m1-4-browser-report.json |
+| US1.3 | Controller positioniert und animiert | Teilweise | m1-1-1-figma-sync.md; Originalasset integriert; finale Positionspr?fung offen |
+| US2.1 | Zwei Spielerfarben | PASS | m1-4-browser-report.json, beide Startfarben |
+| US2.2 | Drei Spielfeldgr??en | PASS | m1-4-browser-report.json, 4x4 / 4x6 / 6x6 |
+| US2.3 | Verschiedene Themes | PASS | m1-4-browser-report.json |
+| US2.4 | Mindestens zwei Themes | PASS | vier Themes in allen 72 Konfigurationen |
+| US3.1 | Farbwechsel durch Layoutauswahl | PASS (funktional) | m1-2-test-report.json; Theme-Styles; finale visuelle Pr?fung offen |
+| US3.2 | Kartenmotive ?ndern sich | PASS | m1-4-browser-report.json; m1-2-test-report.json |
+| US4.1 | Spielfeldgr??e entspricht Auswahl | PASS | m1-4-browser-report.json |
+| US4.2 | Theme-Farben und Motive | PASS (funktional) | m1-2-test-report.json, m1-4-browser-report.json; finale visuelle Pr?fung offen |
+| US4.3 | Punktestand, aktueller Spieler, Exit Game | PASS | m1-4-browser-report.json, tests/memory-round.test.mjs |
+| US4.4 | Fl?ssige Kartenanimation | PASS (funktional) | m1-2-test-report.json; m1-4-browser-report.json |
+| US5.1 | Game-over-Anzeige mit Punktestand | Teilweise | Abschlussstatus und Punkte vorhanden; eigener Figma-Screen M1.5 offen |
+| US5.2 | Neue Runde nach Spielende | PASS (?ber Exit Game / Settings) | tests/browser-round.mjs, Neustart nach vollst?ndiger Runde |
+| US5.3 | Gewinner mit meisten Punkten angezeigt | PASS (funktional) | m1-4-browser-report.json, 18 modellbasierte Ergebnisszenarien; eigener Winner-Screen M1.5 offen |
+| CC1 | HTML Coding Conventions | Teilweise | gezielte bisherige Pr?fungen; vollst?ndiger Dokumentabgleich M2.0 |
+| CC2 | TypeScript Coding Conventions | Teilweise | m1-4-code-audit.json; vollst?ndiger Dokumentabgleich M2.0 |
+
+## Eigene Implementierungsentscheidungen
+Die Checkliste definiert keine konkrete Punktezahl pro Paar und keinen Zeitpunkt des Spielerwechsels. Wir verwenden einen Punkt je Paar, bei Treffern bleibt der Spieler am Zug, bei Fehlern wechselt er nach der Schlie?animation. Die ausgew?hlte Farbe beginnt. Beide Punkte starten bei null. Bei gleichen Punkten endet die Runde unentschieden. Die Summe der Punkte entspricht der Anzahl gefundener Paare.
+
+## Zusatzfunktionen f?r die Abgabe
+Vier Themes, 72 Originalmotive, lokale Fonts, Theme-Vorschau, Tastaturbedienung, Reduced Motion, sichere Timer, Eingabesperre, automatisierte Tests. Widescreen-Abgleich und Ergebnis-Screens sind noch offen.
+
+## Reproduzierbare Tests
+- npm test
+- npm run test:browser
+- npm run build

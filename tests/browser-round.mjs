@@ -91,6 +91,8 @@ try {
           const deck = cards(), [rows, cols] = size.split('x').map(Number);
           check(deck.length === rows * cols && phase() === 'ready', 'Deck initialization');
           check(byId('game-screen').dataset.theme === theme && byId('game-screen').dataset.player === player, 'Settings handoff');
+          check(byId('blue-score').textContent === '0' && byId('orange-score').textContent === '0', 'Initial score');
+          check(byId('current-player').textContent.toLowerCase().includes(player), 'Starting player label');
           check(new Set(deck.map(c => c.dataset.cardId)).size === deck.length, 'Unique IDs');
           const counts = {};
           for (const c of deck) counts[c.dataset.motif] = (counts[c.dataset.motif] ?? 0) + 1;
@@ -104,6 +106,8 @@ try {
           b.click();
           for (const c of deck) c.click();
           check(open().length === 2 && phase() === 'checking', 'Input lock');
+          check(byId('game-screen').dataset.player === player, 'Player retained during evaluation');
+          check(byId('blue-score').textContent === '0' && byId('orange-score').textContent === '0', 'Mismatch does not score');
           check(deck.every(c => c.getAttribute('aria-disabled') === 'true'), 'ARIA input lock');
           exit();
           check(cards().length === 0 && !byId('settings-screen').hidden, 'Exit cleanup');
@@ -120,7 +124,7 @@ try {
       return results;
     });
     assert.equal(cases.length, 24);
-    const timed = await evaluate(async () => {
+    const timed = await evaluate(async (starter, target) => {
       const byId = id => document.getElementById(id), board = byId('memory-board');
       const check = (condition, message) => { if (!condition) throw Error(message); };
       const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -137,37 +141,55 @@ try {
         }
         throw Error('Expected phase ' + expected + ', got ' + phase());
       }
+      const player = () => byId('game-screen').dataset.player;
+      const points = color => Number(byId(color + '-score').textContent);
+      const other = starter === 'blue' ? 'orange' : 'blue';
+      byId('settings-form').querySelector('[name="player"][value="' + starter + '"]').click();
       byId('settings-form').querySelector('[name="board"][value="4x4"]').click();
       start();
       let deck = cards(), a = deck[0], b = deck.find(c => c.dataset.motif !== a.dataset.motif);
       a.click(); b.click();
-      check(open().length === 2, 'Mismatch reveal');
+      check(open().length === 2 && player() === starter, 'Mismatch reveal');
       await waitPhase('closing');
-      check(open().length === 0, 'Mismatch hide');
+      check(open().length === 0 && player() === starter, 'Mismatch hide');
       deck.forEach(c => c.click());
       check(open().length === 0 && phase() === 'closing', 'Closing lock');
       await waitPhase('ready');
-      check(matched().length === 0, 'Mismatch score');
+      check(matched().length === 0 && points('blue') + points('orange') === 0 && player() === other, 'Mismatch score and turn');
       a.click(); b.click(); exit(); start();
       deck = cards(); deck[0].click();
       await wait(1600);
-      check(phase() === 'one-open' && open().length === 1 && matched().length === 0, 'Stale timer affected new round');
+      check(phase() === 'one-open' && open().length === 1 && matched().length === 0 && player() === starter && points('blue') + points('orange') === 0, 'Stale timer affected new round');
       exit(); start();
       deck = cards();
       const groups = new Map();
       for (const c of deck) groups.set(c.dataset.motif, [...(groups.get(c.dataset.motif) ?? []), c]);
       let count = 0;
-      for (const pair of groups.values()) {
+      const pairs = [...groups.values()];
+      const split = target === 'draw' ? pairs.length / 2 : pairs.length / 2 + 1;
+      for (const pair of pairs) {
+        if (count === split) {
+          pair[0].click(); pairs[count + 1][0].click();
+          await waitPhase('closing'); await waitPhase('ready');
+          check(player() === other, 'Turn switches after intentional mismatch');
+        }
+        const turn = player(), before = points(turn);
         pair[0].click(); pair[1].click(); count++;
+        check(points(turn) === before + 1 && player() === turn, 'Match awards point and retains turn');
+        check(points('blue') + points('orange') === count, 'Score conservation');
         check(matched().length === count * 2, 'Match state');
         await waitPhase(count === groups.size ? 'complete' : 'ready');
         pair[0].click(); pair[1].click();
-        check(matched().length === count * 2 && open().length === 0, 'Matched cards must remain');
+        check(matched().length === count * 2 && open().length === 0 && points('blue') + points('orange') === count, 'Matched cards must remain and not score twice');
       }
       check(byId('round-status').textContent.includes('All pairs found!'), 'Completion status');
       check(cards().every(c => c.getAttribute('aria-disabled') === 'true'), 'Completed round lock');
-      return { mismatches: 1, staleTimer: true, completedPairs: count, complete: phase() === 'complete' };
-    });
+      const result = byId('round-status').textContent;
+      check(result.toLowerCase().includes(target === 'draw' ? 'draw' : target + ' player wins'), 'Winner status');
+      const scores = { blue: points('blue'), orange: points('orange') };
+      check(scores[starter] === split && scores[other] === pairs.length - split, 'Final scores');
+      return { mismatches: 2, staleTimer: true, completedPairs: count, complete: phase() === 'complete', starter, outcome: target, scores };
+    }, width === 1920 ? 'orange' : 'blue', width === 390 ? 'draw' : width === 1920 ? 'orange' : 'blue');
     await call('Page.bringToFront');
     await call('Emulation.setFocusEmulationEnabled', { enabled: true });
     await evaluate(() => {
@@ -179,12 +201,13 @@ try {
     await call('Input.dispatchKeyEvent', { type: 'keyUp', key: ' ', code: 'Space', windowsVirtualKeyCode: 32, nativeVirtualKeyCode: 32 });
     const keyboard = await evaluate(() => document.querySelector('.memory-card').classList.contains('is-flipped'));
     assert.equal(keyboard, true);
+    assert.equal(await evaluate(() => Number(document.getElementById('blue-score').textContent) + Number(document.getElementById('orange-score').textContent)), 0);
     report.viewports.push({ width, height, cases, timed, keyboard });
     console.log(width + 'x' + height + ': 24 configurations, mismatch, restart, full round and keyboard PASS');
   }
   assert.deepEqual(report.errors, []);
   report.passed = true;
-  fs.writeFileSync('docs/m1-3-browser-report.json', JSON.stringify(report, null, 2) + '\n');
+  fs.writeFileSync('docs/m1-4-browser-report.json', JSON.stringify(report, null, 2) + '\n');
   console.log('Browser PASS: 72 configurations, 3 complete rounds, 0 browser errors');
 } finally {
   if (socket) socket.close();
