@@ -6,11 +6,11 @@ import type { RoundScheduler, RoundState } from '../game/memory-round';
 import type { BoardDimensions, MemoryCard } from '../types/card';
 import type { GameSettings } from '../types/settings';
 import { renderCard, updateCard } from './card-view';
+import { updateScore } from './score-view';
 
 const SCREEN: HTMLElement = requireElement('#game-screen', HTMLElement);
 const BOARD: HTMLElement = requireElement('#memory-board', HTMLElement);
 const SUMMARY: HTMLElement = requireElement('#game-summary', HTMLElement);
-const CURRENT_PLAYER: HTMLElement = requireElement('#current-player', HTMLElement);
 const STATUS: HTMLElement = requireElement('#round-status', HTMLElement);
 const CARD_VIEWS: Map<MemoryCard, HTMLButtonElement> = new Map();
 const SCHEDULER: RoundScheduler = {
@@ -35,7 +35,6 @@ function configureBoard(settings: GameSettings): void {
     THEME_LABELS[settings.theme], PLAYER_LABELS[settings.playerColor],
     BOARD_LABELS[settings.boardSize]
   ].join(' / ');
-  CURRENT_PLAYER.textContent = PLAYER_LABELS[settings.playerColor];
 }
 
 /**
@@ -47,7 +46,8 @@ function configureBoard(settings: GameSettings): void {
 function getStatus(state: RoundState): string {
   const PROGRESS: string = `Pairs: ${state.matchedPairs} / ${state.totalPairs}`;
   if (state.phase === 'complete') {
-    return `All pairs found! ${PROGRESS}`;
+    const RESULT: string = state.outcome === 'blue' || state.outcome === 'orange' ? `${PLAYER_LABELS[state.outcome]} wins!` : 'Draw!';
+    return `All pairs found! ${PROGRESS} - ${RESULT}`;
   }
   if (state.phase === 'one-open') {
     return `${PROGRESS} - Choose a second card.`;
@@ -68,6 +68,7 @@ function refreshBoard(): void {
   CARD_VIEWS.forEach((button: HTMLButtonElement, card: MemoryCard): void => {
     updateCard(button, card, ROUND.canSelect(card));
   });
+  updateScore(STATE);
   STATUS.textContent = getStatus(STATE);
 }
 
@@ -96,7 +97,7 @@ function createCardView(card: MemoryCard, round: MemoryRound): HTMLButtonElement
 export function prepareBoard(settings: GameSettings): void {
   clearBoard();
   const CARDS: MemoryCard[] = createDeck(settings);
-  const ROUND: MemoryRound = new MemoryRound(CARDS, SCHEDULER, refreshBoard);
+  const ROUND: MemoryRound = new MemoryRound(CARDS, SCHEDULER, refreshBoard, settings.playerColor);
   const FRAGMENT: DocumentFragment = document.createDocumentFragment();
   activeRound = ROUND;
   configureBoard(settings);

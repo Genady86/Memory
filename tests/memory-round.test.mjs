@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { MemoryRound, REVEAL_DELAY, FLIP_DELAY } from '../src/game/memory-round.ts';
 
-function fixture(pairCount = 3) {
+function fixture(pairCount = 3, startingPlayer = 'blue') {
   const cards = Array.from({ length: pairCount * 2 }, (_, id) => ({
     id, motif: { id: String(Math.floor(id / 2)), label: 'Motif', image: '' },
     isFlipped: false, isMatched: false
@@ -18,7 +18,7 @@ function fixture(pairCount = 3) {
     },
     clear(id) { pending.delete(id); }
   };
-  const round = new MemoryRound(cards, scheduler, () => notifications++);
+  const round = new MemoryRound(cards, scheduler, () => notifications++, startingPlayer);
   function tick(delay) {
     assert.equal(pending.size, 1);
     const [id, task] = pending.entries().next().value;
@@ -32,7 +32,7 @@ function fixture(pairCount = 3) {
 
 test('round starts covered and ready', () => {
   const { cards, round } = fixture();
-  assert.deepEqual(round.getState(), { phase: 'ready', matchedPairs: 0, totalPairs: 3 });
+  assert.deepEqual(round.getState(), { phase: 'ready', matchedPairs: 0, totalPairs: 3, currentPlayer: 'blue', scores: { blue: 0, orange: 0 }, outcome: null });
   assert.ok(cards.every(card => !card.isFlipped && !card.isMatched && round.canSelect(card)));
 });
 
@@ -89,7 +89,7 @@ test('all supported pair counts complete exactly once', () => {
       assert.equal(round.select(cards[i + 1]), true);
       tick(FLIP_DELAY);
     }
-    assert.deepEqual(round.getState(), { phase: 'complete', matchedPairs: count, totalPairs: count });
+    assert.deepEqual(round.getState(), { phase: 'complete', matchedPairs: count, totalPairs: count, currentPlayer: 'blue', scores: { blue: count, orange: 0 }, outcome: 'blue' });
     assert.ok(cards.every(card => card.isMatched && card.isFlipped && !round.canSelect(card)));
     assert.equal(round.select(cards[0]), false);
     assert.equal(pending.size, 0);
@@ -138,4 +138,76 @@ test('obsolete callbacks cannot unlock a later phase or a new round', () => {
   stale();
   assert.equal(fresh.round.getState().phase, 'one-open');
   assert.equal(fresh.cards.filter(card => card.isFlipped).length, 1);
+});
+
+test('both selected colors start at zero and keep their turn on a match', () => {
+  for (const player of ['blue', 'orange']) {
+    const { round, cards, tick } = fixture(3, player);
+    assert.equal(round.getState().currentPlayer, player);
+    assert.deepEqual(round.getState().scores, { blue: 0, orange: 0 });
+    round.select(cards[0]);
+    assert.equal(round.getState().scores[player], 0);
+    round.select(cards[1]);
+    assert.equal(round.getState().scores[player], 1);
+    assert.equal(round.getState().outcome, null);
+    tick(FLIP_DELAY);
+    round.select(cards[0]); round.select(cards[1]);
+    assert.equal(round.getState().scores[player], 1);
+    assert.equal(round.getState().currentPlayer, player);
+  }
+});
+
+test('mismatch switches only after closing with no points', () => {
+  for (const player of ['blue', 'orange']) {
+    const { round, cards, tick } = fixture(3, player);
+    round.select(cards[0]); round.select(cards[2]);
+    assert.equal(round.getState().currentPlayer, player);
+    tick(REVEAL_DELAY);
+    assert.equal(round.getState().currentPlayer, player);
+    tick(FLIP_DELAY);
+    assert.equal(round.getState().currentPlayer, player === 'blue' ? 'orange' : 'blue');
+    assert.deepEqual(round.getState().scores, { blue: 0, orange: 0 });
+  }
+});
+
+test('blue winner, orange winner and draw for every board and starter', () => {
+  for (const count of [8, 12, 18]) {
+    for (const firstPlayer of ['blue', 'orange']) {
+      for (const firstScore of [count / 2 - 1, count / 2, count / 2 + 1]) {
+        const { cards, round, tick } = fixture(count, firstPlayer);
+        for (let i = 0; i < count; i++) {
+          if (i === firstScore) {
+            round.select(cards[2 * i]); round.select(cards[2 * i + 2]);
+            tick(REVEAL_DELAY); tick(FLIP_DELAY);
+          }
+          round.select(cards[2 * i]); round.select(cards[2 * i + 1]);
+          tick(FLIP_DELAY);
+          const state = round.getState();
+          assert.equal(state.scores.blue + state.scores.orange, i + 1);
+          if (i < count - 1) assert.equal(state.outcome, null);
+        }
+        const secondPlayer = firstPlayer === 'blue' ? 'orange' : 'blue';
+        const expected = firstScore === count / 2 ? 'draw' : firstScore > count / 2 ? firstPlayer : secondPlayer;
+        assert.equal(round.getState().outcome, expected);
+        assert.equal(round.getState().scores[firstPlayer], firstScore);
+        assert.equal(round.getState().scores[secondPlayer], count - firstScore);
+      }
+    }
+  }
+});
+
+test('score snapshots cannot mutate the round and fresh rounds reset', () => {
+  const { round, cards, tick, pending } = fixture(3, 'orange');
+  round.select(cards[0]); round.select(cards[1]); tick(FLIP_DELAY);
+  round.getState().scores.orange = 99;
+  assert.equal(round.getState().scores.orange, 1);
+  round.select(cards[2]); round.select(cards[4]);
+  tick(REVEAL_DELAY);
+  const stale = [...pending.values()][0].callback;
+  round.dispose(); stale();
+  assert.equal(round.getState().currentPlayer, 'orange');
+  const fresh = fixture(3, 'blue').round.getState();
+  assert.deepEqual(fresh.scores, { blue: 0, orange: 0 });
+  assert.equal(fresh.currentPlayer, 'blue');
+  assert.equal(fresh.outcome, null);
 });
