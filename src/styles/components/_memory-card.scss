@@ -1,3 +1,5 @@
+@use '../abstracts/mixins' as mix;
+
 .memory-card {
   position: relative;
   display: block;
@@ -29,8 +31,7 @@
   &__face {
     position: absolute;
     inset: 0;
-    display: grid;
-    place-items: center;
+    @include mix.grid-center;
     overflow: hidden;
     border-radius: var(--card-radius);
     backface-visibility: hidden;

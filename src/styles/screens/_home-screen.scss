@@ -1,9 +1,10 @@
-@use '../variables' as *;
+@use '../abstracts/mixins' as mix;
+
+@use '../abstracts/variables' as *;
 
 .home-screen {
   position: relative;
-  display: grid;
-  place-items: center;
+  @include mix.grid-center;
   min-height: 100vh;
   min-height: 100svh;
   overflow: hidden;

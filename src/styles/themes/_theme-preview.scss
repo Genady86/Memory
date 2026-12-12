@@ -1,3 +1,5 @@
+@use '../abstracts/mixins' as mix;
+
 // Theme colors and card geometry use available Figma component values.
 .theme-preview {
   --preview-background: linear-gradient(223.71deg, #303131 43.86%, #6D6D6D 122.2%);
@@ -65,16 +67,14 @@
 
   &__cards {
     position: relative;
-    display: grid;
-    place-items: center;
+    @include mix.grid-center;
     width: 100%;
     min-height: 160px;
   }
 
   &__card {
     position: absolute;
-    display: grid;
-    place-items: center;
+    @include mix.grid-center;
     width: 37%;
     max-width: 150px;
     aspect-ratio: 0.85;

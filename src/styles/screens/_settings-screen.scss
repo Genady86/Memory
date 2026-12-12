@@ -1,8 +1,9 @@
-@use '../variables' as *;
+@use '../abstracts/mixins' as mix;
+
+@use '../abstracts/variables' as *;
 
 .settings-screen {
-  display: grid;
-  place-items: center;
+  @include mix.grid-center;
   min-height: 100vh;
   min-height: 100svh;
   padding: clamp(1.25rem, 5vw, 4rem);

@@ -1,5 +1,5 @@
-@use 'variables' as *;
-@use 'fonts';
+@use 'abstracts/variables' as *;
+@use 'base/fonts';
 @use 'components/play-button';
 @use 'screens/home-screen';
 @use 'screens/settings-screen';
