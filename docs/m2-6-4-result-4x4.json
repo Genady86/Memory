@@ -1,0 +1,3992 @@
+{
+  "viewports": [],
+  "errors": [],
+  "passed": true,
+  "cases": [
+    {
+      "theme": "code-vibes",
+      "outcome": "blue",
+      "size": "4x4",
+      "blue": 5,
+      "orange": 3,
+      "pairs": 8,
+      "stage": "game-over",
+      "automatic": true,
+      "layouts": [
+        {
+          "width": 1440,
+          "height": 1024,
+          "scrollWidth": 1440,
+          "scrollHeight": 1024,
+          "score": {
+            "x": 558.5,
+            "y": 266.59375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 615.1875,
+            "y": 120.203125,
+            "width": 209.609375,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 554.390625,
+            "y": 447.1875,
+            "width": 331.203125,
+            "height": 75
+          },
+          "button": {
+            "x": 621.21875,
+            "y": 841.78125,
+            "width": 197.546875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 619.984375,
+            "y": 534.1875,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 224.75,
+            "y": 120.203125,
+            "width": 990.5,
+            "height": 783.578125
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080,
+          "score": {
+            "x": 798.5,
+            "y": 291.390625,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 855.1875,
+            "y": 138.59375,
+            "width": 209.609375,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 794.390625,
+            "y": 478.390625,
+            "width": 331.203125,
+            "height": 75
+          },
+          "button": {
+            "x": 861.21875,
+            "y": 879.390625,
+            "width": 197.546875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 859.984375,
+            "y": 565.390625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 464.75,
+            "y": 138.59375,
+            "width": 990.5,
+            "height": 802.796875
+          }
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "scrollWidth": 1351,
+          "scrollHeight": 867,
+          "score": {
+            "x": 514,
+            "y": 191.421875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 570.6875,
+            "y": 48,
+            "width": 209.609375,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 517.15625,
+            "y": 369.046875,
+            "width": 316.6875,
+            "height": 71.71875
+          },
+          "button": {
+            "x": 576.71875,
+            "y": 757.390625,
+            "width": 197.546875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 575.5,
+            "y": 452.765625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 990,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 180.25,
+            "y": 48,
+            "width": 990.5,
+            "height": 771.390625
+          }
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 390,
+          "scrollHeight": 844,
+          "score": {
+            "x": 33.5,
+            "y": 276.4375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 132.109375,
+            "y": 188.5625,
+            "width": 125.765625,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 101.15625,
+            "y": 402.4375,
+            "width": 187.6875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 122.140625,
+            "y": 593.4375,
+            "width": 145.703125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 150,
+            "y": 456.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 390,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 188.5625,
+            "width": 358,
+            "height": 466.875
+          }
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "scrollWidth": 320,
+          "scrollHeight": 568,
+          "score": {
+            "x": 16,
+            "y": 138.4375,
+            "width": 288,
+            "height": 62
+          },
+          "title": {
+            "x": 97.109375,
+            "y": 50.5625,
+            "width": 125.765625,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 66.15625,
+            "y": 264.4375,
+            "width": 187.6875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 87.140625,
+            "y": 455.4375,
+            "width": 145.703125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 115,
+            "y": 318.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 320,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 50.5625,
+            "width": 288,
+            "height": 466.875
+          }
+        },
+        {
+          "width": 568,
+          "height": 320,
+          "scrollWidth": 568,
+          "scrollHeight": 531,
+          "score": {
+            "x": 122.5,
+            "y": 119.875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 221.109375,
+            "y": 32,
+            "width": 125.765625,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 190.15625,
+            "y": 245.875,
+            "width": 187.6875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 211.140625,
+            "y": 436.875,
+            "width": 145.703125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 239,
+            "y": 300.375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 568,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 32,
+            "width": 536,
+            "height": 466.875
+          }
+        }
+      ],
+      "reducedMotion": true,
+      "restart": true
+    },
+    {
+      "theme": "code-vibes",
+      "outcome": "orange",
+      "size": "4x4",
+      "blue": 3,
+      "orange": 5,
+      "pairs": 8,
+      "stage": "game-over",
+      "automatic": false,
+      "layouts": [
+        {
+          "width": 1440,
+          "height": 1024,
+          "scrollWidth": 1440,
+          "scrollHeight": 1024,
+          "score": {
+            "x": 558.5,
+            "y": 266.59375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 615.1875,
+            "y": 120.203125,
+            "width": 209.609375,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 511.109375,
+            "y": 447.1875,
+            "width": 417.78125,
+            "height": 75
+          },
+          "button": {
+            "x": 621.21875,
+            "y": 841.78125,
+            "width": 197.546875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 620,
+            "y": 534.1875,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 224.75,
+            "y": 120.203125,
+            "width": 990.5,
+            "height": 783.578125
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080,
+          "score": {
+            "x": 798.5,
+            "y": 291.390625,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 855.1875,
+            "y": 138.59375,
+            "width": 209.609375,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 751.109375,
+            "y": 478.390625,
+            "width": 417.78125,
+            "height": 75
+          },
+          "button": {
+            "x": 861.21875,
+            "y": 879.390625,
+            "width": 197.546875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 860,
+            "y": 565.390625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 464.75,
+            "y": 138.59375,
+            "width": 990.5,
+            "height": 802.796875
+          }
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "scrollWidth": 1351,
+          "scrollHeight": 867,
+          "score": {
+            "x": 514,
+            "y": 191.421875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 570.6875,
+            "y": 48,
+            "width": 209.609375,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 475.765625,
+            "y": 369.046875,
+            "width": 399.46875,
+            "height": 71.71875
+          },
+          "button": {
+            "x": 576.71875,
+            "y": 757.390625,
+            "width": 197.546875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 575.5,
+            "y": 452.765625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 990,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 180.25,
+            "y": 48,
+            "width": 990.5,
+            "height": 771.390625
+          }
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 390,
+          "scrollHeight": 844,
+          "score": {
+            "x": 33.5,
+            "y": 276.4375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 132.109375,
+            "y": 188.5625,
+            "width": 125.765625,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 76.625,
+            "y": 402.4375,
+            "width": 236.75,
+            "height": 42.5
+          },
+          "button": {
+            "x": 122.140625,
+            "y": 593.4375,
+            "width": 145.703125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 150,
+            "y": 456.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 390,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 188.5625,
+            "width": 358,
+            "height": 466.875
+          }
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "scrollWidth": 320,
+          "scrollHeight": 568,
+          "score": {
+            "x": 16,
+            "y": 138.4375,
+            "width": 288,
+            "height": 62
+          },
+          "title": {
+            "x": 97.109375,
+            "y": 50.5625,
+            "width": 125.765625,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 41.625,
+            "y": 264.4375,
+            "width": 236.75,
+            "height": 42.5
+          },
+          "button": {
+            "x": 87.140625,
+            "y": 455.4375,
+            "width": 145.703125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 115,
+            "y": 318.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 320,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 50.5625,
+            "width": 288,
+            "height": 466.875
+          }
+        },
+        {
+          "width": 568,
+          "height": 320,
+          "scrollWidth": 568,
+          "scrollHeight": 531,
+          "score": {
+            "x": 122.5,
+            "y": 119.875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 221.109375,
+            "y": 32,
+            "width": 125.765625,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 165.625,
+            "y": 245.875,
+            "width": 236.75,
+            "height": 42.5
+          },
+          "button": {
+            "x": 211.140625,
+            "y": 436.875,
+            "width": 145.703125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 239,
+            "y": 300.375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 568,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 32,
+            "width": 536,
+            "height": 466.875
+          }
+        }
+      ],
+      "reducedMotion": true,
+      "restart": true
+    },
+    {
+      "theme": "code-vibes",
+      "outcome": "draw",
+      "size": "4x4",
+      "blue": 4,
+      "orange": 4,
+      "pairs": 8,
+      "stage": "game-over",
+      "automatic": false,
+      "layouts": [
+        {
+          "width": 1440,
+          "height": 1024,
+          "scrollWidth": 1440,
+          "scrollHeight": 1024,
+          "score": {
+            "x": 558.5,
+            "y": 297.09375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 615.1875,
+            "y": 150.703125,
+            "width": 209.609375,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 620.71875,
+            "y": 416.6875,
+            "width": 198.546875,
+            "height": 75
+          },
+          "button": {
+            "x": 621.21875,
+            "y": 811.28125,
+            "width": 197.546875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 620,
+            "y": 503.6875,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 224.75,
+            "y": 150.703125,
+            "width": 990.5,
+            "height": 722.578125
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080,
+          "score": {
+            "x": 798.5,
+            "y": 321.890625,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 855.1875,
+            "y": 169.09375,
+            "width": 209.609375,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 860.71875,
+            "y": 447.890625,
+            "width": 198.546875,
+            "height": 75
+          },
+          "button": {
+            "x": 861.21875,
+            "y": 848.890625,
+            "width": 197.546875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 860,
+            "y": 534.890625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 464.75,
+            "y": 169.09375,
+            "width": 990.5,
+            "height": 741.796875
+          }
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "scrollWidth": 1351,
+          "scrollHeight": 806,
+          "score": {
+            "x": 514,
+            "y": 191.421875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 570.6875,
+            "y": 48,
+            "width": 209.609375,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 580.578125,
+            "y": 308.046875,
+            "width": 189.84375,
+            "height": 71.71875
+          },
+          "button": {
+            "x": 576.71875,
+            "y": 696.390625,
+            "width": 197.546875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 575.5,
+            "y": 391.765625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 180.25,
+            "y": 48,
+            "width": 990.5,
+            "height": 710.390625
+          }
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 390,
+          "scrollHeight": 844,
+          "score": {
+            "x": 33.5,
+            "y": 296.4375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 132.109375,
+            "y": 208.5625,
+            "width": 125.765625,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 138.734375,
+            "y": 382.4375,
+            "width": 112.515625,
+            "height": 42.5
+          },
+          "button": {
+            "x": 122.140625,
+            "y": 573.4375,
+            "width": 145.703125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 149.984375,
+            "y": 436.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 208.5625,
+            "width": 358,
+            "height": 426.875
+          }
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "scrollWidth": 320,
+          "scrollHeight": 568,
+          "score": {
+            "x": 16,
+            "y": 158.4375,
+            "width": 288,
+            "height": 62
+          },
+          "title": {
+            "x": 97.109375,
+            "y": 70.5625,
+            "width": 125.765625,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 103.734375,
+            "y": 244.4375,
+            "width": 112.515625,
+            "height": 42.5
+          },
+          "button": {
+            "x": 87.140625,
+            "y": 435.4375,
+            "width": 145.703125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 114.984375,
+            "y": 298.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 70.5625,
+            "width": 288,
+            "height": 426.875
+          }
+        },
+        {
+          "width": 568,
+          "height": 320,
+          "scrollWidth": 568,
+          "scrollHeight": 491,
+          "score": {
+            "x": 122.5,
+            "y": 119.875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 221.109375,
+            "y": 32,
+            "width": 125.765625,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 227.734375,
+            "y": 205.875,
+            "width": 112.515625,
+            "height": 42.5
+          },
+          "button": {
+            "x": 211.140625,
+            "y": 396.875,
+            "width": 145.703125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 238.984375,
+            "y": 260.375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 32,
+            "width": 536,
+            "height": 426.875
+          }
+        }
+      ],
+      "reducedMotion": true,
+      "restart": true
+    },
+    {
+      "theme": "games",
+      "outcome": "blue",
+      "size": "4x4",
+      "blue": 5,
+      "orange": 3,
+      "pairs": 8,
+      "stage": "game-over",
+      "automatic": true,
+      "layouts": [
+        {
+          "width": 1440,
+          "height": 1024,
+          "scrollWidth": 1440,
+          "scrollHeight": 1024,
+          "score": {
+            "x": 558.5,
+            "y": 266.09375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 598.328125,
+            "y": 119.703125,
+            "width": 243.328125,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 524.359375,
+            "y": 447.6875,
+            "width": 391.28125,
+            "height": 75
+          },
+          "button": {
+            "x": 610.984375,
+            "y": 842.28125,
+            "width": 218.03125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 620,
+            "y": 534.6875,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 224.75,
+            "y": 119.703125,
+            "width": 990.5,
+            "height": 784.578125
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080,
+          "score": {
+            "x": 798.5,
+            "y": 290.890625,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 838.328125,
+            "y": 138.09375,
+            "width": 243.328125,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 764.359375,
+            "y": 478.890625,
+            "width": 391.28125,
+            "height": 75
+          },
+          "button": {
+            "x": 850.984375,
+            "y": 879.890625,
+            "width": 218.03125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 860,
+            "y": 565.890625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 464.75,
+            "y": 138.09375,
+            "width": 990.5,
+            "height": 803.796875
+          }
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "scrollWidth": 1351,
+          "scrollHeight": 868,
+          "score": {
+            "x": 514,
+            "y": 191.421875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 553.828125,
+            "y": 48,
+            "width": 243.328125,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 488.421875,
+            "y": 370.046875,
+            "width": 374.140625,
+            "height": 71.71875
+          },
+          "button": {
+            "x": 566.484375,
+            "y": 758.390625,
+            "width": 218.03125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 575.484375,
+            "y": 453.765625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 990,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 180.25,
+            "y": 48,
+            "width": 990.5,
+            "height": 772.390625
+          }
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 390,
+          "scrollHeight": 844,
+          "score": {
+            "x": 33.5,
+            "y": 276.9375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 122,
+            "y": 189.0625,
+            "width": 146,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 84.125,
+            "y": 401.9375,
+            "width": 221.734375,
+            "height": 42.5
+          },
+          "button": {
+            "x": 115.3125,
+            "y": 592.9375,
+            "width": 159.359375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 149.984375,
+            "y": 456.4375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 390,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 189.0625,
+            "width": 358,
+            "height": 465.875
+          }
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "scrollWidth": 320,
+          "scrollHeight": 568,
+          "score": {
+            "x": 16,
+            "y": 138.9375,
+            "width": 288,
+            "height": 62
+          },
+          "title": {
+            "x": 87,
+            "y": 51.0625,
+            "width": 146,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 49.125,
+            "y": 263.9375,
+            "width": 221.734375,
+            "height": 42.5
+          },
+          "button": {
+            "x": 80.3125,
+            "y": 454.9375,
+            "width": 159.359375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 114.984375,
+            "y": 318.4375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 320,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 51.0625,
+            "width": 288,
+            "height": 465.875
+          }
+        },
+        {
+          "width": 568,
+          "height": 320,
+          "scrollWidth": 568,
+          "scrollHeight": 530,
+          "score": {
+            "x": 122.5,
+            "y": 119.875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 211,
+            "y": 32,
+            "width": 146,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 173.125,
+            "y": 244.875,
+            "width": 221.734375,
+            "height": 42.5
+          },
+          "button": {
+            "x": 204.3125,
+            "y": 435.875,
+            "width": 159.359375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 238.984375,
+            "y": 299.375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 568,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 32,
+            "width": 536,
+            "height": 465.875
+          }
+        }
+      ],
+      "reducedMotion": true,
+      "restart": true
+    },
+    {
+      "theme": "games",
+      "outcome": "orange",
+      "size": "4x4",
+      "blue": 3,
+      "orange": 5,
+      "pairs": 8,
+      "stage": "game-over",
+      "automatic": false,
+      "layouts": [
+        {
+          "width": 1440,
+          "height": 1024,
+          "scrollWidth": 1440,
+          "scrollHeight": 1024,
+          "score": {
+            "x": 558.5,
+            "y": 266.09375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 598.328125,
+            "y": 119.703125,
+            "width": 243.328125,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 477.5625,
+            "y": 447.6875,
+            "width": 484.875,
+            "height": 75
+          },
+          "button": {
+            "x": 610.984375,
+            "y": 842.28125,
+            "width": 218.03125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 620,
+            "y": 534.6875,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 224.75,
+            "y": 119.703125,
+            "width": 990.5,
+            "height": 784.578125
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080,
+          "score": {
+            "x": 798.5,
+            "y": 290.890625,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 838.328125,
+            "y": 138.09375,
+            "width": 243.328125,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 717.5625,
+            "y": 478.890625,
+            "width": 484.875,
+            "height": 75
+          },
+          "button": {
+            "x": 850.984375,
+            "y": 879.890625,
+            "width": 218.03125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 860,
+            "y": 565.890625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 464.75,
+            "y": 138.09375,
+            "width": 990.5,
+            "height": 803.796875
+          }
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "scrollWidth": 1351,
+          "scrollHeight": 868,
+          "score": {
+            "x": 514,
+            "y": 191.421875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 553.828125,
+            "y": 48,
+            "width": 243.328125,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 443.6875,
+            "y": 370.046875,
+            "width": 463.625,
+            "height": 71.71875
+          },
+          "button": {
+            "x": 566.484375,
+            "y": 758.390625,
+            "width": 218.03125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 575.5,
+            "y": 453.765625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 990,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 180.25,
+            "y": 48,
+            "width": 990.5,
+            "height": 772.390625
+          }
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 390,
+          "scrollHeight": 844,
+          "score": {
+            "x": 33.5,
+            "y": 276.9375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 122,
+            "y": 189.0625,
+            "width": 146,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 57.609375,
+            "y": 401.9375,
+            "width": 274.765625,
+            "height": 42.5
+          },
+          "button": {
+            "x": 115.3125,
+            "y": 592.9375,
+            "width": 159.359375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 149.984375,
+            "y": 456.4375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 390,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 189.0625,
+            "width": 358,
+            "height": 465.875
+          }
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "scrollWidth": 320,
+          "scrollHeight": 568,
+          "score": {
+            "x": 16,
+            "y": 138.9375,
+            "width": 288,
+            "height": 62
+          },
+          "title": {
+            "x": 87,
+            "y": 51.0625,
+            "width": 146,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 22.609375,
+            "y": 263.9375,
+            "width": 274.765625,
+            "height": 42.5
+          },
+          "button": {
+            "x": 80.3125,
+            "y": 454.9375,
+            "width": 159.359375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 114.984375,
+            "y": 318.4375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 320,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 51.0625,
+            "width": 288,
+            "height": 465.875
+          }
+        },
+        {
+          "width": 568,
+          "height": 320,
+          "scrollWidth": 568,
+          "scrollHeight": 530,
+          "score": {
+            "x": 122.5,
+            "y": 119.875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 211,
+            "y": 32,
+            "width": 146,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 146.609375,
+            "y": 244.875,
+            "width": 274.765625,
+            "height": 42.5
+          },
+          "button": {
+            "x": 204.3125,
+            "y": 435.875,
+            "width": 159.359375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 238.984375,
+            "y": 299.375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 568,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 32,
+            "width": 536,
+            "height": 465.875
+          }
+        }
+      ],
+      "reducedMotion": true,
+      "restart": true
+    },
+    {
+      "theme": "games",
+      "outcome": "draw",
+      "size": "4x4",
+      "blue": 4,
+      "orange": 4,
+      "pairs": 8,
+      "stage": "game-over",
+      "automatic": false,
+      "layouts": [
+        {
+          "width": 1440,
+          "height": 1024,
+          "scrollWidth": 1440,
+          "scrollHeight": 1024,
+          "score": {
+            "x": 558.5,
+            "y": 297.09375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 598.328125,
+            "y": 150.703125,
+            "width": 243.328125,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 610.875,
+            "y": 416.6875,
+            "width": 218.25,
+            "height": 75
+          },
+          "button": {
+            "x": 610.984375,
+            "y": 811.28125,
+            "width": 218.03125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 620,
+            "y": 503.6875,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 224.75,
+            "y": 150.703125,
+            "width": 990.5,
+            "height": 722.578125
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080,
+          "score": {
+            "x": 798.5,
+            "y": 321.890625,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 838.328125,
+            "y": 169.09375,
+            "width": 243.328125,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 850.875,
+            "y": 447.890625,
+            "width": 218.25,
+            "height": 75
+          },
+          "button": {
+            "x": 850.984375,
+            "y": 848.890625,
+            "width": 218.03125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 860,
+            "y": 534.890625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 464.75,
+            "y": 169.09375,
+            "width": 990.5,
+            "height": 741.796875
+          }
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "scrollWidth": 1351,
+          "scrollHeight": 806,
+          "score": {
+            "x": 514,
+            "y": 191.421875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 553.828125,
+            "y": 48,
+            "width": 243.328125,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 571.15625,
+            "y": 308.046875,
+            "width": 208.6875,
+            "height": 71.71875
+          },
+          "button": {
+            "x": 566.484375,
+            "y": 696.390625,
+            "width": 218.03125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 575.5,
+            "y": 391.765625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 180.25,
+            "y": 48,
+            "width": 990.5,
+            "height": 710.390625
+          }
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 390,
+          "scrollHeight": 844,
+          "score": {
+            "x": 33.5,
+            "y": 296.4375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 122,
+            "y": 208.5625,
+            "width": 146,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 133.15625,
+            "y": 382.4375,
+            "width": 123.6875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 115.3125,
+            "y": 573.4375,
+            "width": 159.359375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 150,
+            "y": 436.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 208.5625,
+            "width": 358,
+            "height": 426.875
+          }
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "scrollWidth": 320,
+          "scrollHeight": 568,
+          "score": {
+            "x": 16,
+            "y": 158.4375,
+            "width": 288,
+            "height": 62
+          },
+          "title": {
+            "x": 87,
+            "y": 70.5625,
+            "width": 146,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 98.15625,
+            "y": 244.4375,
+            "width": 123.6875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 80.3125,
+            "y": 435.4375,
+            "width": 159.359375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 115,
+            "y": 298.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 70.5625,
+            "width": 288,
+            "height": 426.875
+          }
+        },
+        {
+          "width": 568,
+          "height": 320,
+          "scrollWidth": 568,
+          "scrollHeight": 491,
+          "score": {
+            "x": 122.5,
+            "y": 119.875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 211,
+            "y": 32,
+            "width": 146,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 222.15625,
+            "y": 205.875,
+            "width": 123.6875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 204.3125,
+            "y": 396.875,
+            "width": 159.359375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 239,
+            "y": 260.375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 32,
+            "width": 536,
+            "height": 426.875
+          }
+        }
+      ],
+      "reducedMotion": true,
+      "restart": true
+    },
+    {
+      "theme": "da-projects",
+      "outcome": "blue",
+      "size": "4x4",
+      "blue": 5,
+      "orange": 3,
+      "pairs": 8,
+      "stage": "game-over",
+      "automatic": true,
+      "layouts": [
+        {
+          "width": 1440,
+          "height": 1024,
+          "scrollWidth": 1440,
+          "scrollHeight": 1024,
+          "score": {
+            "x": 558.5,
+            "y": 267.09375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 620.546875,
+            "y": 120.703125,
+            "width": 198.890625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 567.625,
+            "y": 446.6875,
+            "width": 304.75,
+            "height": 75
+          },
+          "button": {
+            "x": 628.765625,
+            "y": 841.28125,
+            "width": 182.453125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 620,
+            "y": 533.6875,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 224.75,
+            "y": 120.703125,
+            "width": 990.5,
+            "height": 782.578125
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080,
+          "score": {
+            "x": 798.5,
+            "y": 291.890625,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 860.546875,
+            "y": 139.09375,
+            "width": 198.890625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 807.625,
+            "y": 477.890625,
+            "width": 304.75,
+            "height": 75
+          },
+          "button": {
+            "x": 868.765625,
+            "y": 878.890625,
+            "width": 182.453125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 860,
+            "y": 564.890625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 464.75,
+            "y": 139.09375,
+            "width": 990.5,
+            "height": 801.796875
+          }
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "scrollWidth": 1351,
+          "scrollHeight": 866,
+          "score": {
+            "x": 514,
+            "y": 191.421875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 576.046875,
+            "y": 48,
+            "width": 198.890625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 529.796875,
+            "y": 368.046875,
+            "width": 291.390625,
+            "height": 71.71875
+          },
+          "button": {
+            "x": 584.265625,
+            "y": 756.390625,
+            "width": 182.453125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 575.484375,
+            "y": 451.765625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 990,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 180.25,
+            "y": 48,
+            "width": 990.5,
+            "height": 770.390625
+          }
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 390,
+          "scrollHeight": 844,
+          "score": {
+            "x": 33.5,
+            "y": 276.4375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 135.328125,
+            "y": 189.5625,
+            "width": 119.328125,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 108.65625,
+            "y": 401.4375,
+            "width": 172.6875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 127.171875,
+            "y": 592.4375,
+            "width": 135.640625,
+            "height": 62
+          },
+          "symbol": {
+            "x": 150,
+            "y": 455.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 390,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 189.5625,
+            "width": 358,
+            "height": 464.875
+          }
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "scrollWidth": 320,
+          "scrollHeight": 568,
+          "score": {
+            "x": 16,
+            "y": 138.4375,
+            "width": 288,
+            "height": 62
+          },
+          "title": {
+            "x": 100.328125,
+            "y": 51.5625,
+            "width": 119.328125,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 73.65625,
+            "y": 263.4375,
+            "width": 172.6875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 92.171875,
+            "y": 454.4375,
+            "width": 135.640625,
+            "height": 62
+          },
+          "symbol": {
+            "x": 115,
+            "y": 317.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 320,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 51.5625,
+            "width": 288,
+            "height": 464.875
+          }
+        },
+        {
+          "width": 568,
+          "height": 320,
+          "scrollWidth": 568,
+          "scrollHeight": 529,
+          "score": {
+            "x": 122.5,
+            "y": 118.875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 224.328125,
+            "y": 32,
+            "width": 119.328125,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 197.65625,
+            "y": 243.875,
+            "width": 172.6875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 216.171875,
+            "y": 434.875,
+            "width": 135.640625,
+            "height": 62
+          },
+          "symbol": {
+            "x": 239,
+            "y": 298.375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 568,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 32,
+            "width": 536,
+            "height": 464.875
+          }
+        }
+      ],
+      "reducedMotion": true,
+      "restart": true
+    },
+    {
+      "theme": "da-projects",
+      "outcome": "orange",
+      "size": "4x4",
+      "blue": 3,
+      "orange": 5,
+      "pairs": 8,
+      "stage": "game-over",
+      "automatic": false,
+      "layouts": [
+        {
+          "width": 1440,
+          "height": 1024,
+          "scrollWidth": 1440,
+          "scrollHeight": 1024,
+          "score": {
+            "x": 558.5,
+            "y": 267.09375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 620.546875,
+            "y": 120.703125,
+            "width": 198.890625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 524.359375,
+            "y": 446.6875,
+            "width": 391.265625,
+            "height": 75
+          },
+          "button": {
+            "x": 628.765625,
+            "y": 841.28125,
+            "width": 182.453125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 619.984375,
+            "y": 533.6875,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 224.75,
+            "y": 120.703125,
+            "width": 990.5,
+            "height": 782.578125
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080,
+          "score": {
+            "x": 798.5,
+            "y": 291.890625,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 860.546875,
+            "y": 139.09375,
+            "width": 198.890625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 764.359375,
+            "y": 477.890625,
+            "width": 391.265625,
+            "height": 75
+          },
+          "button": {
+            "x": 868.765625,
+            "y": 878.890625,
+            "width": 182.453125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 859.984375,
+            "y": 564.890625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 464.75,
+            "y": 139.09375,
+            "width": 990.5,
+            "height": 801.796875
+          }
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "scrollWidth": 1351,
+          "scrollHeight": 866,
+          "score": {
+            "x": 514,
+            "y": 191.421875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 576.046875,
+            "y": 48,
+            "width": 198.890625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 488.4375,
+            "y": 368.046875,
+            "width": 374.125,
+            "height": 71.71875
+          },
+          "button": {
+            "x": 584.265625,
+            "y": 756.390625,
+            "width": 182.453125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 575.5,
+            "y": 451.765625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 990,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 180.25,
+            "y": 48,
+            "width": 990.5,
+            "height": 770.390625
+          }
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 390,
+          "scrollHeight": 844,
+          "score": {
+            "x": 33.5,
+            "y": 276.4375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 135.328125,
+            "y": 189.5625,
+            "width": 119.328125,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 84.140625,
+            "y": 401.4375,
+            "width": 221.71875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 127.171875,
+            "y": 592.4375,
+            "width": 135.640625,
+            "height": 62
+          },
+          "symbol": {
+            "x": 150,
+            "y": 455.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 390,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 189.5625,
+            "width": 358,
+            "height": 464.875
+          }
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "scrollWidth": 320,
+          "scrollHeight": 568,
+          "score": {
+            "x": 16,
+            "y": 138.4375,
+            "width": 288,
+            "height": 62
+          },
+          "title": {
+            "x": 100.328125,
+            "y": 51.5625,
+            "width": 119.328125,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 49.140625,
+            "y": 263.4375,
+            "width": 221.71875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 92.171875,
+            "y": 454.4375,
+            "width": 135.640625,
+            "height": 62
+          },
+          "symbol": {
+            "x": 115,
+            "y": 317.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 320,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 51.5625,
+            "width": 288,
+            "height": 464.875
+          }
+        },
+        {
+          "width": 568,
+          "height": 320,
+          "scrollWidth": 568,
+          "scrollHeight": 529,
+          "score": {
+            "x": 122.5,
+            "y": 118.875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 224.328125,
+            "y": 32,
+            "width": 119.328125,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 173.140625,
+            "y": 243.875,
+            "width": 221.71875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 216.171875,
+            "y": 434.875,
+            "width": 135.640625,
+            "height": 62
+          },
+          "symbol": {
+            "x": 239,
+            "y": 298.375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 568,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 32,
+            "width": 536,
+            "height": 464.875
+          }
+        }
+      ],
+      "reducedMotion": true,
+      "restart": true
+    },
+    {
+      "theme": "da-projects",
+      "outcome": "draw",
+      "size": "4x4",
+      "blue": 4,
+      "orange": 4,
+      "pairs": 8,
+      "stage": "game-over",
+      "automatic": false,
+      "layouts": [
+        {
+          "width": 1440,
+          "height": 1024,
+          "scrollWidth": 1440,
+          "scrollHeight": 1024,
+          "score": {
+            "x": 558.5,
+            "y": 297.09375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 620.546875,
+            "y": 150.703125,
+            "width": 198.890625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 630.53125,
+            "y": 416.6875,
+            "width": 178.921875,
+            "height": 75
+          },
+          "button": {
+            "x": 628.765625,
+            "y": 811.28125,
+            "width": 182.453125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 620,
+            "y": 503.6875,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 224.75,
+            "y": 150.703125,
+            "width": 990.5,
+            "height": 722.578125
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080,
+          "score": {
+            "x": 798.5,
+            "y": 321.890625,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 860.546875,
+            "y": 169.09375,
+            "width": 198.890625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 870.53125,
+            "y": 447.890625,
+            "width": 178.921875,
+            "height": 75
+          },
+          "button": {
+            "x": 868.765625,
+            "y": 848.890625,
+            "width": 182.453125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 860,
+            "y": 534.890625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 464.75,
+            "y": 169.09375,
+            "width": 990.5,
+            "height": 741.796875
+          }
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "scrollWidth": 1351,
+          "scrollHeight": 806,
+          "score": {
+            "x": 514,
+            "y": 191.421875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 576.046875,
+            "y": 48,
+            "width": 198.890625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 589.953125,
+            "y": 308.046875,
+            "width": 171.078125,
+            "height": 71.71875
+          },
+          "button": {
+            "x": 584.265625,
+            "y": 696.390625,
+            "width": 182.453125,
+            "height": 62
+          },
+          "symbol": {
+            "x": 575.5,
+            "y": 391.765625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 180.25,
+            "y": 48,
+            "width": 990.5,
+            "height": 710.390625
+          }
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 390,
+          "scrollHeight": 844,
+          "score": {
+            "x": 33.5,
+            "y": 295.9375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 135.328125,
+            "y": 209.0625,
+            "width": 119.328125,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 144.296875,
+            "y": 381.9375,
+            "width": 101.390625,
+            "height": 42.5
+          },
+          "button": {
+            "x": 127.171875,
+            "y": 572.9375,
+            "width": 135.640625,
+            "height": 62
+          },
+          "symbol": {
+            "x": 149.984375,
+            "y": 436.4375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 209.0625,
+            "width": 358,
+            "height": 425.875
+          }
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "scrollWidth": 320,
+          "scrollHeight": 568,
+          "score": {
+            "x": 16,
+            "y": 157.9375,
+            "width": 288,
+            "height": 62
+          },
+          "title": {
+            "x": 100.328125,
+            "y": 71.0625,
+            "width": 119.328125,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 109.296875,
+            "y": 243.9375,
+            "width": 101.390625,
+            "height": 42.5
+          },
+          "button": {
+            "x": 92.171875,
+            "y": 434.9375,
+            "width": 135.640625,
+            "height": 62
+          },
+          "symbol": {
+            "x": 114.984375,
+            "y": 298.4375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 71.0625,
+            "width": 288,
+            "height": 425.875
+          }
+        },
+        {
+          "width": 568,
+          "height": 320,
+          "scrollWidth": 568,
+          "scrollHeight": 490,
+          "score": {
+            "x": 122.5,
+            "y": 118.875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 224.328125,
+            "y": 32,
+            "width": 119.328125,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 233.296875,
+            "y": 204.875,
+            "width": 101.390625,
+            "height": 42.5
+          },
+          "button": {
+            "x": 216.171875,
+            "y": 395.875,
+            "width": 135.640625,
+            "height": 62
+          },
+          "symbol": {
+            "x": 238.984375,
+            "y": 259.375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 32,
+            "width": 536,
+            "height": 425.875
+          }
+        }
+      ],
+      "reducedMotion": true,
+      "restart": true
+    },
+    {
+      "theme": "food",
+      "outcome": "blue",
+      "size": "4x4",
+      "blue": 5,
+      "orange": 3,
+      "pairs": 8,
+      "stage": "game-over",
+      "automatic": true,
+      "layouts": [
+        {
+          "width": 1440,
+          "height": 1024,
+          "scrollWidth": 1440,
+          "scrollHeight": 1024,
+          "score": {
+            "x": 558.5,
+            "y": 266.09375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 587.296875,
+            "y": 119.703125,
+            "width": 265.40625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 504.828125,
+            "y": 447.6875,
+            "width": 430.328125,
+            "height": 75
+          },
+          "button": {
+            "x": 600.765625,
+            "y": 842.28125,
+            "width": 238.46875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 619.984375,
+            "y": 534.6875,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 224.75,
+            "y": 119.703125,
+            "width": 990.5,
+            "height": 784.578125
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080,
+          "score": {
+            "x": 798.5,
+            "y": 290.890625,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 827.296875,
+            "y": 138.09375,
+            "width": 265.40625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 744.828125,
+            "y": 478.890625,
+            "width": 430.328125,
+            "height": 75
+          },
+          "button": {
+            "x": 840.765625,
+            "y": 879.890625,
+            "width": 238.46875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 859.984375,
+            "y": 565.890625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 464.75,
+            "y": 138.09375,
+            "width": 990.5,
+            "height": 803.796875
+          }
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "scrollWidth": 1351,
+          "scrollHeight": 868,
+          "score": {
+            "x": 514,
+            "y": 191.421875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 542.796875,
+            "y": 48,
+            "width": 265.40625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 469.765625,
+            "y": 370.046875,
+            "width": 411.46875,
+            "height": 71.71875
+          },
+          "button": {
+            "x": 556.265625,
+            "y": 758.390625,
+            "width": 238.46875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 575.5,
+            "y": 453.765625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 990,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 180.25,
+            "y": 48,
+            "width": 990.5,
+            "height": 772.390625
+          }
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 390,
+          "scrollHeight": 844,
+          "score": {
+            "x": 33.5,
+            "y": 276.9375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 115.375,
+            "y": 189.0625,
+            "width": 159.25,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 73.0625,
+            "y": 401.9375,
+            "width": 243.859375,
+            "height": 42.5
+          },
+          "button": {
+            "x": 108.5,
+            "y": 592.9375,
+            "width": 172.984375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 149.984375,
+            "y": 456.4375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 390,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 189.0625,
+            "width": 358,
+            "height": 465.875
+          }
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "scrollWidth": 320,
+          "scrollHeight": 568,
+          "score": {
+            "x": 16,
+            "y": 138.9375,
+            "width": 288,
+            "height": 62
+          },
+          "title": {
+            "x": 80.375,
+            "y": 51.0625,
+            "width": 159.25,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 38.0625,
+            "y": 263.9375,
+            "width": 243.859375,
+            "height": 42.5
+          },
+          "button": {
+            "x": 73.5,
+            "y": 454.9375,
+            "width": 172.984375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 114.984375,
+            "y": 318.4375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 320,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 51.0625,
+            "width": 288,
+            "height": 465.875
+          }
+        },
+        {
+          "width": 568,
+          "height": 320,
+          "scrollWidth": 568,
+          "scrollHeight": 530,
+          "score": {
+            "x": 122.5,
+            "y": 119.875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 204.375,
+            "y": 32,
+            "width": 159.25,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 162.0625,
+            "y": 244.875,
+            "width": 243.859375,
+            "height": 42.5
+          },
+          "button": {
+            "x": 197.5,
+            "y": 435.875,
+            "width": 172.984375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 238.984375,
+            "y": 299.375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Blue Player",
+          "scoreValues": [
+            5,
+            3
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 568,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 32,
+            "width": 536,
+            "height": 465.875
+          }
+        }
+      ],
+      "reducedMotion": true,
+      "restart": true
+    },
+    {
+      "theme": "food",
+      "outcome": "orange",
+      "size": "4x4",
+      "blue": 3,
+      "orange": 5,
+      "pairs": 8,
+      "stage": "game-over",
+      "automatic": false,
+      "layouts": [
+        {
+          "width": 1440,
+          "height": 1024,
+          "scrollWidth": 1440,
+          "scrollHeight": 1024,
+          "score": {
+            "x": 558.5,
+            "y": 266.09375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 587.296875,
+            "y": 119.703125,
+            "width": 265.40625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 457.546875,
+            "y": 447.6875,
+            "width": 524.890625,
+            "height": 75
+          },
+          "button": {
+            "x": 600.765625,
+            "y": 842.28125,
+            "width": 238.46875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 619.984375,
+            "y": 534.6875,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 224.75,
+            "y": 119.703125,
+            "width": 990.5,
+            "height": 784.578125
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080,
+          "score": {
+            "x": 798.5,
+            "y": 290.890625,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 827.296875,
+            "y": 138.09375,
+            "width": 265.40625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 697.546875,
+            "y": 478.890625,
+            "width": 524.890625,
+            "height": 75
+          },
+          "button": {
+            "x": 840.765625,
+            "y": 879.890625,
+            "width": 238.46875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 859.984375,
+            "y": 565.890625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 1440,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 464.75,
+            "y": 138.09375,
+            "width": 990.5,
+            "height": 803.796875
+          }
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "scrollWidth": 1351,
+          "scrollHeight": 868,
+          "score": {
+            "x": 514,
+            "y": 191.421875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 542.796875,
+            "y": 48,
+            "width": 265.40625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 424.5625,
+            "y": 370.046875,
+            "width": 501.875,
+            "height": 71.71875
+          },
+          "button": {
+            "x": 556.265625,
+            "y": 758.390625,
+            "width": 238.46875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 575.5,
+            "y": 453.765625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 990,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 180.25,
+            "y": 48,
+            "width": 990.5,
+            "height": 772.390625
+          }
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 390,
+          "scrollHeight": 844,
+          "score": {
+            "x": 33.5,
+            "y": 276.9375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 115.375,
+            "y": 189.0625,
+            "width": 159.25,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 46.28125,
+            "y": 401.9375,
+            "width": 297.4375,
+            "height": 42.5
+          },
+          "button": {
+            "x": 108.5,
+            "y": 592.9375,
+            "width": 172.984375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 150,
+            "y": 456.4375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 390,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 189.0625,
+            "width": 358,
+            "height": 465.875
+          }
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "scrollWidth": 320,
+          "scrollHeight": 572,
+          "score": {
+            "x": 16,
+            "y": 119.875,
+            "width": 288,
+            "height": 62
+          },
+          "title": {
+            "x": 80.375,
+            "y": 32,
+            "width": 159.25,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 16,
+            "y": 244.875,
+            "width": 288,
+            "height": 85
+          },
+          "button": {
+            "x": 73.5,
+            "y": 478.375,
+            "width": 172.984375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 115,
+            "y": 341.875,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 320,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 32,
+            "width": 288,
+            "height": 508.375
+          }
+        },
+        {
+          "width": 568,
+          "height": 320,
+          "scrollWidth": 568,
+          "scrollHeight": 530,
+          "score": {
+            "x": 122.5,
+            "y": 119.875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 204.375,
+            "y": 32,
+            "width": 159.25,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 135.28125,
+            "y": 244.875,
+            "width": 297.4375,
+            "height": 42.5
+          },
+          "button": {
+            "x": 197.5,
+            "y": 435.875,
+            "width": 172.984375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 239,
+            "y": 299.375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "Orange Player",
+          "scoreValues": [
+            3,
+            5
+          ],
+          "confettiHidden": false,
+          "confettiWidth": 568,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 32,
+            "width": 536,
+            "height": 465.875
+          }
+        }
+      ],
+      "reducedMotion": true,
+      "restart": true
+    },
+    {
+      "theme": "food",
+      "outcome": "draw",
+      "size": "4x4",
+      "blue": 4,
+      "orange": 4,
+      "pairs": 8,
+      "stage": "game-over",
+      "automatic": false,
+      "layouts": [
+        {
+          "width": 1440,
+          "height": 1024,
+          "scrollWidth": 1440,
+          "scrollHeight": 1024,
+          "score": {
+            "x": 558.5,
+            "y": 297.09375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 587.296875,
+            "y": 150.703125,
+            "width": 265.40625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 626.421875,
+            "y": 416.6875,
+            "width": 187.140625,
+            "height": 75
+          },
+          "button": {
+            "x": 600.765625,
+            "y": 811.28125,
+            "width": 238.46875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 620,
+            "y": 503.6875,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 224.75,
+            "y": 150.703125,
+            "width": 990.5,
+            "height": 722.578125
+          }
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "scrollWidth": 1920,
+          "scrollHeight": 1080,
+          "score": {
+            "x": 798.5,
+            "y": 321.890625,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 827.296875,
+            "y": 169.09375,
+            "width": 265.40625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 866.421875,
+            "y": 447.890625,
+            "width": 187.140625,
+            "height": 75
+          },
+          "button": {
+            "x": 840.765625,
+            "y": 848.890625,
+            "width": 238.46875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 860,
+            "y": 534.890625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti-wide.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 464.75,
+            "y": 169.09375,
+            "width": 990.5,
+            "height": 741.796875
+          }
+        },
+        {
+          "width": 1366,
+          "height": 768,
+          "scrollWidth": 1351,
+          "scrollHeight": 806,
+          "score": {
+            "x": 514,
+            "y": 191.421875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 542.796875,
+            "y": 48,
+            "width": 265.40625,
+            "height": 44.796875
+          },
+          "outcome": {
+            "x": 586.03125,
+            "y": 308.046875,
+            "width": 178.9375,
+            "height": 71.71875
+          },
+          "button": {
+            "x": 556.265625,
+            "y": 696.390625,
+            "width": 238.46875,
+            "height": 62
+          },
+          "symbol": {
+            "x": 575.5,
+            "y": 391.765625,
+            "width": 200,
+            "height": 250
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 180.25,
+            "y": 48,
+            "width": 990.5,
+            "height": 710.390625
+          }
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "scrollWidth": 390,
+          "scrollHeight": 844,
+          "score": {
+            "x": 33.5,
+            "y": 296.4375,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 115.375,
+            "y": 208.5625,
+            "width": 159.25,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 141.96875,
+            "y": 382.4375,
+            "width": 106.046875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 108.5,
+            "y": 573.4375,
+            "width": 172.984375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 149.984375,
+            "y": 436.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 208.5625,
+            "width": 358,
+            "height": 426.875
+          }
+        },
+        {
+          "width": 320,
+          "height": 568,
+          "scrollWidth": 320,
+          "scrollHeight": 568,
+          "score": {
+            "x": 16,
+            "y": 158.4375,
+            "width": 288,
+            "height": 62
+          },
+          "title": {
+            "x": 80.375,
+            "y": 70.5625,
+            "width": 159.25,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 106.96875,
+            "y": 244.4375,
+            "width": 106.046875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 73.5,
+            "y": 435.4375,
+            "width": 172.984375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 114.984375,
+            "y": 298.9375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 70.5625,
+            "width": 288,
+            "height": 426.875
+          }
+        },
+        {
+          "width": 568,
+          "height": 320,
+          "scrollWidth": 568,
+          "scrollHeight": 491,
+          "score": {
+            "x": 122.5,
+            "y": 119.875,
+            "width": 323,
+            "height": 62
+          },
+          "title": {
+            "x": 204.375,
+            "y": 32,
+            "width": 159.25,
+            "height": 26.875
+          },
+          "outcome": {
+            "x": 230.96875,
+            "y": 205.875,
+            "width": 106.046875,
+            "height": 42.5
+          },
+          "button": {
+            "x": 197.5,
+            "y": 396.875,
+            "width": 172.984375,
+            "height": 62
+          },
+          "symbol": {
+            "x": 238.984375,
+            "y": 260.375,
+            "width": 90,
+            "height": 112.5
+          },
+          "artVisible": true,
+          "otherVisible": false,
+          "label": "DRAW",
+          "scoreValues": [
+            4,
+            4
+          ],
+          "confettiHidden": true,
+          "confettiWidth": 0,
+          "confettiImage": "url(\"http://127.0.0.1:54622/assets/results/confetti.svg\")",
+          "animation": "confetti-in",
+          "content": {
+            "x": 16,
+            "y": 32,
+            "width": 536,
+            "height": 426.875
+          }
+        }
+      ],
+      "reducedMotion": true,
+      "restart": true
+    }
+  ],
+  "size": "4x4"
+}
