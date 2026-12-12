@@ -104,3 +104,29 @@
   height: 16px;
   flex: 0 0 33px;
 }
+
+// The Figma Play hover keeps the yellow and changes the icon artwork.
+.home-screen__content .play-button:hover {
+  background: $play-yellow;
+  transform: none;
+}
+
+@media (min-width: 601px) and (hover: hover) and (pointer: fine) {
+  .home-screen__content .play-button:hover {
+    width: min(269.229px, 100%);
+    min-height: 101.942px;
+
+    img {
+      content: url('/assets/icons/controller-hover.svg');
+      width: 50.6px;
+      height: 46.6px;
+    }
+
+    .play-arrow {
+      content: url('/assets/icons/play-arrow-hover.svg');
+      width: 40.6px;
+      height: 30px;
+      flex: 0 0 40.6px;
+    }
+  }
+}

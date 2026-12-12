@@ -96,6 +96,35 @@ try {
       if(ready)break;
     }
     assert.ok(ready);
+    await call('Emulation.setDeviceMetricsOverride',{width:1440,height:1024,deviceScaleFactor:1,mobile:false});
+    await call('Input.dispatchMouseEvent',{type:'mouseMoved',x:1,y:1});
+    const position=await evaluate(async()=>{
+      await document.fonts.ready;
+      const button=document.getElementById('start-button');
+      const rect=button.getBoundingClientRect();
+      const controller=document.querySelector('.home-screen__controller');
+      return {x:rect.x+rect.width/2,y:rect.y+rect.height/2,animation:getComputedStyle(controller).animationName};
+    });
+    assert.equal(position.animation,'controller-float');
+    await call('Input.dispatchMouseEvent',{type:'mouseMoved',x:position.x,y:position.y});
+    await sleep(250);
+    const hoverAssets=await evaluate(async()=>{
+      const button=document.getElementById('start-button');
+      if(!button.matches(':hover')) throw Error('Hover not active');
+      const assets=[];
+      for(const img of button.querySelectorAll('img')){
+        const content=getComputedStyle(img).content;
+        const match=/^url\("(.*)"\)$/.exec(content);
+        if(!match) throw Error('No hover artwork');
+        const image=new Image();
+        image.src=match[1];
+        await image.decode();
+        assets.push(new URL(image.src).pathname);
+      }
+      return assets;
+    });
+    assert.deepEqual(hoverAssets,[base+'assets/icons/controller-hover.svg',base+'assets/icons/play-arrow-hover.svg']);
+    await call('Input.dispatchMouseEvent',{type:'mouseMoved',x:1,y:1});
     const evidence=await evaluate(async()=>{
       const el=id=>document.getElementById(id);
       const check=(v,m)=>{if(!v)throw Error(m);};
@@ -141,12 +170,12 @@ try {
       check(!el('home-screen').hidden&&el('result-screen').hidden,'Home navigation');
       return {themes,result:'blue',finalScore:8,confettiLoaded:true,backToHome:true,delegatedChildClicks:true,backgroundClickIgnored:true};
     });
-    report.mounts.push({base,files:files.length,byteCount:files.reduce((n,f)=>n+fs.statSync(path.join(root,f)).size,0),missingFile404:true,...evidence});
+    report.mounts.push({base,files:files.length,byteCount:files.reduce((n,f)=>n+fs.statSync(path.join(root,f)).size,0),missingFile404:true,hoverAssets,controllerAnimation:position.animation,...evidence});
     console.log('Deployment '+base+' PASS: '+files.length+' files, 4 themes, complete round');
   }
   assert.deepEqual(report.errors,[]);
   report.passed=true;
-  fs.writeFileSync('docs/m2-5-5-deployment-report.json',JSON.stringify(report,null,2)+'\n');
+  fs.writeFileSync('docs/m2-6-1-deployment-report.json',JSON.stringify(report,null,2)+'\n');
 } finally {
   if (socket) socket.close();
   if (browser) browser.kill();

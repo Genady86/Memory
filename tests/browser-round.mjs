@@ -228,8 +228,8 @@ try {
     }, outcome === 'orange' ? 'orange' : 'blue', outcome, theme);
     await sleep(950);
     const screenshot = await call('Page.captureScreenshot', { format: 'png' });
-    fs.mkdirSync('docs/m2-5-5-screens/results', { recursive: true });
-    fs.writeFileSync('docs/m2-5-5-screens/results/' + theme + '-' + timed.outcome + '.png', Buffer.from(screenshot.data, 'base64'));
+    fs.mkdirSync('docs/m2-6-1-screens/results', { recursive: true });
+    fs.writeFileSync('docs/m2-6-1-screens/results/' + theme + '-' + timed.outcome + '.png', Buffer.from(screenshot.data, 'base64'));
     await evaluate(() => {
       const byId = id => document.getElementById(id);
       byId('result-home-button').click();
@@ -279,8 +279,8 @@ try {
     if (width >= 1440) { assert.equal(home.buttonWidth,250); assert.equal(home.buttonHeight,98); assert.equal(home.titleSize,'140px'); }
     const save = async name => {
       const screenshot=await call('Page.captureScreenshot',{format:'png'});
-      fs.mkdirSync('docs/m2-5-5-screens/layout',{recursive:true});
-      fs.writeFileSync('docs/m2-5-5-screens/layout/'+width+'-'+name+'.png',Buffer.from(screenshot.data,'base64'));
+      fs.mkdirSync('docs/m2-6-1-screens/layout',{recursive:true});
+      fs.writeFileSync('docs/m2-6-1-screens/layout/'+width+'-'+name+'.png',Buffer.from(screenshot.data,'base64'));
     };
     if ([320,1440,1920].includes(width)) await save('home');
     const layouts=await evaluate(async () => {
@@ -390,7 +390,7 @@ try {
   assert.ok(contrast.every(t=>t.controls.every(c=>c.ratio>=4.5)),'Contrast below 4.5:1');
   assert.deepEqual(report.errors, []);
   report.passed = true;
-  fs.writeFileSync('docs/m2-5-5-browser-report.json', JSON.stringify(report, null, 2) + '\n');
+  fs.writeFileSync('docs/m2-6-1-browser-report.json', JSON.stringify(report, null, 2) + '\n');
   console.log('Browser PASS: 72 configurations, 12 complete rounds, 0 browser errors');
 } finally {
   if (socket) socket.close();
