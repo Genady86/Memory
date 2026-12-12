@@ -1,0 +1,1842 @@
+{
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1024,
+      "mobile": false,
+      "initial": {
+        "scrollWidth": 1440,
+        "viewportWidth": 1440,
+        "preview": {
+          "x": 811.5,
+          "y": 243,
+          "width": 460,
+          "height": 412
+        },
+        "summary": {
+          "x": 725.421875,
+          "y": 700,
+          "width": 546.078125,
+          "height": 81
+        },
+        "button": {
+          "x": 1125.5,
+          "y": 714,
+          "width": 126,
+          "height": 53
+        },
+        "disabled": true,
+        "buttonColor": "rgb(219, 219, 214)",
+        "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-disabled.svg\")",
+        "radio": {
+          "x": 212.5,
+          "y": 292.78125,
+          "width": 24,
+          "height": 24
+        },
+        "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-unchecked.svg\")",
+        "selectedWeight": "400",
+        "front": {
+          "width": 180,
+          "height": 180,
+          "radius": "0px",
+          "background": "rgb(232, 243, 240)"
+        },
+        "back": {
+          "width": 180,
+          "height": 180,
+          "radius": "0px"
+        },
+        "theme": "code-vibes",
+        "labels": [
+          "Theme",
+          "Player",
+          "Board size"
+        ],
+        "previewLabels": [
+          "Player",
+          "Board size"
+        ]
+      },
+      "cases": [
+        {
+          "scrollWidth": 1440,
+          "viewportWidth": 1440,
+          "preview": {
+            "x": 811.5,
+            "y": 243,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 725.421875,
+            "y": 700,
+            "width": 546.078125,
+            "height": 81
+          },
+          "button": {
+            "x": 1125.5,
+            "y": 714,
+            "width": 126,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 212.5,
+            "y": 292.78125,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 180,
+            "height": 180,
+            "radius": "0px",
+            "background": "rgb(232, 243, 240)"
+          },
+          "back": {
+            "width": 180,
+            "height": 180,
+            "radius": "0px"
+          },
+          "theme": "code-vibes",
+          "labels": [
+            "Code vibes",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 1440,
+          "viewportWidth": 1440,
+          "preview": {
+            "x": 811.5,
+            "y": 243,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 725.421875,
+            "y": 700,
+            "width": 546.078125,
+            "height": 81
+          },
+          "button": {
+            "x": 1125.5,
+            "y": 714,
+            "width": 126,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 212.5,
+            "y": 328.640625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 170,
+            "height": 220,
+            "radius": "19px",
+            "background": "rgb(246, 241, 243)"
+          },
+          "back": {
+            "width": 170,
+            "height": 220,
+            "radius": "19px"
+          },
+          "theme": "games",
+          "labels": [
+            "Games",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 1440,
+          "viewportWidth": 1440,
+          "preview": {
+            "x": 811.5,
+            "y": 243,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 725.421875,
+            "y": 700,
+            "width": 546.078125,
+            "height": 81
+          },
+          "button": {
+            "x": 1125.5,
+            "y": 714,
+            "width": 126,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 212.5,
+            "y": 364.640625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 180,
+            "height": 150,
+            "radius": "13px",
+            "background": "rgb(240, 244, 245)"
+          },
+          "back": {
+            "width": 180,
+            "height": 150,
+            "radius": "13px"
+          },
+          "theme": "da-projects",
+          "labels": [
+            "DA Projects",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 1440,
+          "viewportWidth": 1440,
+          "preview": {
+            "x": 811.5,
+            "y": 243,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 725.421875,
+            "y": 700,
+            "width": 546.078125,
+            "height": 81
+          },
+          "button": {
+            "x": 1125.5,
+            "y": 714,
+            "width": 126,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 212.5,
+            "y": 400.640625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 170,
+            "height": 170,
+            "radius": "0px",
+            "background": "rgb(247, 230, 213)"
+          },
+          "back": {
+            "width": 170,
+            "height": 170,
+            "radius": "0px"
+          },
+          "theme": "food",
+          "labels": [
+            "Food",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ],
+          "hover": {
+            "scrollWidth": 1440,
+            "viewportWidth": 1440,
+            "preview": {
+              "x": 811.5,
+              "y": 243,
+              "width": 460,
+              "height": 412
+            },
+            "summary": {
+              "x": 725.421875,
+              "y": 700,
+              "width": 546.078125,
+              "height": 89
+            },
+            "button": {
+              "x": 1111.84375,
+              "y": 714,
+              "width": 139.65625,
+              "height": 61
+            },
+            "disabled": false,
+            "buttonColor": "rgb(240, 234, 110)",
+            "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-hover.svg\")",
+            "radio": {
+              "x": 212.5,
+              "y": 400.640625,
+              "width": 24,
+              "height": 24
+            },
+            "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+            "selectedWeight": "700",
+            "front": {
+              "width": 170,
+              "height": 170,
+              "radius": "0px",
+              "background": "rgb(247, 230, 213)"
+            },
+            "back": {
+              "width": 170,
+              "height": 170,
+              "radius": "0px"
+            },
+            "theme": "food",
+            "labels": [
+              "Food",
+              "Orange Player",
+              "6 x 6"
+            ],
+            "previewLabels": [
+              "Orange Player",
+              "6 x 6"
+            ]
+          }
+        }
+      ],
+      "keyboard": true,
+      "started": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "mobile": false,
+      "initial": {
+        "scrollWidth": 1920,
+        "viewportWidth": 1920,
+        "preview": {
+          "x": 1051.5,
+          "y": 271,
+          "width": 460,
+          "height": 412
+        },
+        "summary": {
+          "x": 965.421875,
+          "y": 728,
+          "width": 546.078125,
+          "height": 81
+        },
+        "button": {
+          "x": 1365.5,
+          "y": 742,
+          "width": 126,
+          "height": 53
+        },
+        "disabled": true,
+        "buttonColor": "rgb(219, 219, 214)",
+        "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-disabled.svg\")",
+        "radio": {
+          "x": 452.5,
+          "y": 320.640625,
+          "width": 24,
+          "height": 24
+        },
+        "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-unchecked.svg\")",
+        "selectedWeight": "400",
+        "front": {
+          "width": 180,
+          "height": 180,
+          "radius": "0px",
+          "background": "rgb(232, 243, 240)"
+        },
+        "back": {
+          "width": 180,
+          "height": 180,
+          "radius": "0px"
+        },
+        "theme": "code-vibes",
+        "labels": [
+          "Theme",
+          "Player",
+          "Board size"
+        ],
+        "previewLabels": [
+          "Player",
+          "Board size"
+        ]
+      },
+      "cases": [
+        {
+          "scrollWidth": 1920,
+          "viewportWidth": 1920,
+          "preview": {
+            "x": 1051.5,
+            "y": 271,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 965.421875,
+            "y": 728,
+            "width": 546.078125,
+            "height": 81
+          },
+          "button": {
+            "x": 1365.5,
+            "y": 742,
+            "width": 126,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 452.5,
+            "y": 320.640625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 180,
+            "height": 180,
+            "radius": "0px",
+            "background": "rgb(232, 243, 240)"
+          },
+          "back": {
+            "width": 180,
+            "height": 180,
+            "radius": "0px"
+          },
+          "theme": "code-vibes",
+          "labels": [
+            "Code vibes",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 1920,
+          "viewportWidth": 1920,
+          "preview": {
+            "x": 1051.5,
+            "y": 271,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 965.421875,
+            "y": 728,
+            "width": 546.078125,
+            "height": 81
+          },
+          "button": {
+            "x": 1365.5,
+            "y": 742,
+            "width": 126,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 452.5,
+            "y": 356.640625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 170,
+            "height": 220,
+            "radius": "19px",
+            "background": "rgb(246, 241, 243)"
+          },
+          "back": {
+            "width": 170,
+            "height": 220,
+            "radius": "19px"
+          },
+          "theme": "games",
+          "labels": [
+            "Games",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 1920,
+          "viewportWidth": 1920,
+          "preview": {
+            "x": 1051.5,
+            "y": 271,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 965.421875,
+            "y": 728,
+            "width": 546.078125,
+            "height": 81
+          },
+          "button": {
+            "x": 1365.5,
+            "y": 742,
+            "width": 126,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 452.5,
+            "y": 392.640625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 180,
+            "height": 150,
+            "radius": "13px",
+            "background": "rgb(240, 244, 245)"
+          },
+          "back": {
+            "width": 180,
+            "height": 150,
+            "radius": "13px"
+          },
+          "theme": "da-projects",
+          "labels": [
+            "DA Projects",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 1920,
+          "viewportWidth": 1920,
+          "preview": {
+            "x": 1051.5,
+            "y": 271,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 965.421875,
+            "y": 728,
+            "width": 546.078125,
+            "height": 81
+          },
+          "button": {
+            "x": 1365.5,
+            "y": 742,
+            "width": 126,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 452.5,
+            "y": 428.640625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 170,
+            "height": 170,
+            "radius": "0px",
+            "background": "rgb(247, 230, 213)"
+          },
+          "back": {
+            "width": 170,
+            "height": 170,
+            "radius": "0px"
+          },
+          "theme": "food",
+          "labels": [
+            "Food",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ],
+          "hover": {
+            "scrollWidth": 1920,
+            "viewportWidth": 1920,
+            "preview": {
+              "x": 1051.5,
+              "y": 271,
+              "width": 460,
+              "height": 412
+            },
+            "summary": {
+              "x": 965.421875,
+              "y": 728,
+              "width": 546.078125,
+              "height": 89
+            },
+            "button": {
+              "x": 1351.84375,
+              "y": 742,
+              "width": 139.65625,
+              "height": 61
+            },
+            "disabled": false,
+            "buttonColor": "rgb(240, 234, 110)",
+            "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-hover.svg\")",
+            "radio": {
+              "x": 452.5,
+              "y": 428.640625,
+              "width": 24,
+              "height": 24
+            },
+            "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+            "selectedWeight": "700",
+            "front": {
+              "width": 170,
+              "height": 170,
+              "radius": "0px",
+              "background": "rgb(247, 230, 213)"
+            },
+            "back": {
+              "width": 170,
+              "height": 170,
+              "radius": "0px"
+            },
+            "theme": "food",
+            "labels": [
+              "Food",
+              "Orange Player",
+              "6 x 6"
+            ],
+            "previewLabels": [
+              "Orange Player",
+              "6 x 6"
+            ]
+          }
+        }
+      ],
+      "keyboard": true,
+      "started": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "mobile": false,
+      "initial": {
+        "scrollWidth": 1351,
+        "viewportWidth": 1366,
+        "preview": {
+          "x": 767,
+          "y": 163.5,
+          "width": 460,
+          "height": 412
+        },
+        "summary": {
+          "x": 680.921875,
+          "y": 817.28125,
+          "width": 546.078125,
+          "height": 81
+        },
+        "button": {
+          "x": 1081,
+          "y": 831.28125,
+          "width": 126,
+          "height": 53
+        },
+        "disabled": true,
+        "buttonColor": "rgb(219, 219, 214)",
+        "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-disabled.svg\")",
+        "radio": {
+          "x": 124,
+          "y": 206.09375,
+          "width": 24,
+          "height": 24
+        },
+        "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-unchecked.svg\")",
+        "selectedWeight": "400",
+        "front": {
+          "width": 180,
+          "height": 180,
+          "radius": "0px",
+          "background": "rgb(232, 243, 240)"
+        },
+        "back": {
+          "width": 180,
+          "height": 180,
+          "radius": "0px"
+        },
+        "theme": "code-vibes",
+        "labels": [
+          "Theme",
+          "Player",
+          "Board size"
+        ],
+        "previewLabels": [
+          "Player",
+          "Board size"
+        ]
+      },
+      "cases": [
+        {
+          "scrollWidth": 1351,
+          "viewportWidth": 1366,
+          "preview": {
+            "x": 767,
+            "y": 163.5,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 680.921875,
+            "y": 817.28125,
+            "width": 546.078125,
+            "height": 81
+          },
+          "button": {
+            "x": 1081,
+            "y": 831.28125,
+            "width": 126,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 124,
+            "y": 206.09375,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 180,
+            "height": 180,
+            "radius": "0px",
+            "background": "rgb(232, 243, 240)"
+          },
+          "back": {
+            "width": 180,
+            "height": 180,
+            "radius": "0px"
+          },
+          "theme": "code-vibes",
+          "labels": [
+            "Code vibes",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 1351,
+          "viewportWidth": 1366,
+          "preview": {
+            "x": 767,
+            "y": 163.5,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 680.921875,
+            "y": 817.28125,
+            "width": 546.078125,
+            "height": 81
+          },
+          "button": {
+            "x": 1081,
+            "y": 831.28125,
+            "width": 126,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 124,
+            "y": 254.09375,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 170,
+            "height": 220,
+            "radius": "19px",
+            "background": "rgb(246, 241, 243)"
+          },
+          "back": {
+            "width": 170,
+            "height": 220,
+            "radius": "19px"
+          },
+          "theme": "games",
+          "labels": [
+            "Games",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 1351,
+          "viewportWidth": 1366,
+          "preview": {
+            "x": 767,
+            "y": 163.5,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 680.921875,
+            "y": 817.28125,
+            "width": 546.078125,
+            "height": 81
+          },
+          "button": {
+            "x": 1081,
+            "y": 831.28125,
+            "width": 126,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 124,
+            "y": 302.09375,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 180,
+            "height": 150,
+            "radius": "13px",
+            "background": "rgb(240, 244, 245)"
+          },
+          "back": {
+            "width": 180,
+            "height": 150,
+            "radius": "13px"
+          },
+          "theme": "da-projects",
+          "labels": [
+            "DA Projects",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 1351,
+          "viewportWidth": 1366,
+          "preview": {
+            "x": 767,
+            "y": 163.5,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 680.921875,
+            "y": 817.28125,
+            "width": 546.078125,
+            "height": 81
+          },
+          "button": {
+            "x": 1081,
+            "y": 831.28125,
+            "width": 126,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 124,
+            "y": 350.09375,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 170,
+            "height": 170,
+            "radius": "0px",
+            "background": "rgb(247, 230, 213)"
+          },
+          "back": {
+            "width": 170,
+            "height": 170,
+            "radius": "0px"
+          },
+          "theme": "food",
+          "labels": [
+            "Food",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ],
+          "hover": {
+            "scrollWidth": 1351,
+            "viewportWidth": 1366,
+            "preview": {
+              "x": 767,
+              "y": -30.5,
+              "width": 460,
+              "height": 412
+            },
+            "summary": {
+              "x": 680.921875,
+              "y": 623.28125,
+              "width": 546.078125,
+              "height": 89
+            },
+            "button": {
+              "x": 1067.34375,
+              "y": 637.28125,
+              "width": 139.65625,
+              "height": 61
+            },
+            "disabled": false,
+            "buttonColor": "rgb(240, 234, 110)",
+            "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-hover.svg\")",
+            "radio": {
+              "x": 124,
+              "y": 156.09375,
+              "width": 24,
+              "height": 24
+            },
+            "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+            "selectedWeight": "700",
+            "front": {
+              "width": 170,
+              "height": 170,
+              "radius": "0px",
+              "background": "rgb(247, 230, 213)"
+            },
+            "back": {
+              "width": 170,
+              "height": 170,
+              "radius": "0px"
+            },
+            "theme": "food",
+            "labels": [
+              "Food",
+              "Orange Player",
+              "6 x 6"
+            ],
+            "previewLabels": [
+              "Orange Player",
+              "6 x 6"
+            ]
+          }
+        }
+      ],
+      "keyboard": true,
+      "started": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "mobile": true,
+      "initial": {
+        "scrollWidth": 390,
+        "viewportWidth": 390,
+        "preview": {
+          "x": 20,
+          "y": 681.453125,
+          "width": 350,
+          "height": 313.46875
+        },
+        "summary": {
+          "x": 20,
+          "y": 1078.921875,
+          "width": 350,
+          "height": 138.1875
+        },
+        "button": {
+          "x": 40,
+          "y": 1150.109375,
+          "width": 310,
+          "height": 53
+        },
+        "disabled": true,
+        "buttonColor": "rgb(219, 219, 214)",
+        "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-disabled.svg\")",
+        "radio": {
+          "x": 20,
+          "y": 138.265625,
+          "width": 24,
+          "height": 24
+        },
+        "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-unchecked.svg\")",
+        "selectedWeight": "400",
+        "front": {
+          "width": 137,
+          "height": 137,
+          "radius": "0px",
+          "background": "rgb(232, 243, 240)"
+        },
+        "back": {
+          "width": 137,
+          "height": 137,
+          "radius": "0px"
+        },
+        "theme": "code-vibes",
+        "labels": [
+          "Theme",
+          "Player",
+          "Board size"
+        ],
+        "previewLabels": [
+          "Player",
+          "Board size"
+        ]
+      },
+      "cases": [
+        {
+          "scrollWidth": 390,
+          "viewportWidth": 390,
+          "preview": {
+            "x": 20,
+            "y": 681.453125,
+            "width": 350,
+            "height": 313.46875
+          },
+          "summary": {
+            "x": 20,
+            "y": 1078.921875,
+            "width": 350,
+            "height": 138.1875
+          },
+          "button": {
+            "x": 169.75,
+            "y": 1150.109375,
+            "width": 180.25,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 20,
+            "y": 138.265625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 137,
+            "height": 137,
+            "radius": "0px",
+            "background": "rgb(232, 243, 240)"
+          },
+          "back": {
+            "width": 137,
+            "height": 137,
+            "radius": "0px"
+          },
+          "theme": "code-vibes",
+          "labels": [
+            "Code vibes",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 390,
+          "viewportWidth": 390,
+          "preview": {
+            "x": 20,
+            "y": 681.453125,
+            "width": 350,
+            "height": 313.46875
+          },
+          "summary": {
+            "x": 20,
+            "y": 1078.921875,
+            "width": 350,
+            "height": 138.1875
+          },
+          "button": {
+            "x": 40,
+            "y": 1150.109375,
+            "width": 310,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 20,
+            "y": 186.265625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 129,
+            "height": 167,
+            "radius": "19px",
+            "background": "rgb(246, 241, 243)"
+          },
+          "back": {
+            "width": 129,
+            "height": 167,
+            "radius": "19px"
+          },
+          "theme": "games",
+          "labels": [
+            "Games",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 390,
+          "viewportWidth": 390,
+          "preview": {
+            "x": 20,
+            "y": 681.453125,
+            "width": 350,
+            "height": 313.46875
+          },
+          "summary": {
+            "x": 20,
+            "y": 1078.921875,
+            "width": 350,
+            "height": 138.1875
+          },
+          "button": {
+            "x": 169.75,
+            "y": 1150.109375,
+            "width": 180.25,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 20,
+            "y": 234.265625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 136,
+            "height": 114,
+            "radius": "13px",
+            "background": "rgb(240, 244, 245)"
+          },
+          "back": {
+            "width": 136,
+            "height": 114,
+            "radius": "13px"
+          },
+          "theme": "da-projects",
+          "labels": [
+            "DA Projects",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 390,
+          "viewportWidth": 390,
+          "preview": {
+            "x": 20,
+            "y": 681.453125,
+            "width": 350,
+            "height": 313.46875
+          },
+          "summary": {
+            "x": 20,
+            "y": 1078.921875,
+            "width": 350,
+            "height": 138.1875
+          },
+          "button": {
+            "x": 40,
+            "y": 1150.109375,
+            "width": 310,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 20,
+            "y": 282.265625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 129,
+            "height": 129,
+            "radius": "0px",
+            "background": "rgb(247, 230, 213)"
+          },
+          "back": {
+            "width": 129,
+            "height": 129,
+            "radius": "0px"
+          },
+          "theme": "food",
+          "labels": [
+            "Food",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        }
+      ],
+      "keyboard": true,
+      "started": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "mobile": true,
+      "initial": {
+        "scrollWidth": 320,
+        "viewportWidth": 320,
+        "preview": {
+          "x": 20,
+          "y": 681.453125,
+          "width": 280,
+          "height": 260
+        },
+        "summary": {
+          "x": 20,
+          "y": 1025.453125,
+          "width": 280,
+          "height": 195.375
+        },
+        "button": {
+          "x": 40,
+          "y": 1153.828125,
+          "width": 240,
+          "height": 53
+        },
+        "disabled": true,
+        "buttonColor": "rgb(219, 219, 214)",
+        "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-disabled.svg\")",
+        "radio": {
+          "x": 20,
+          "y": 138.265625,
+          "width": 24,
+          "height": 24
+        },
+        "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-unchecked.svg\")",
+        "selectedWeight": "400",
+        "front": {
+          "width": 108,
+          "height": 108,
+          "radius": "0px",
+          "background": "rgb(232, 243, 240)"
+        },
+        "back": {
+          "width": 108,
+          "height": 108,
+          "radius": "0px"
+        },
+        "theme": "code-vibes",
+        "labels": [
+          "Theme",
+          "Player",
+          "Board size"
+        ],
+        "previewLabels": [
+          "Player",
+          "Board size"
+        ]
+      },
+      "cases": [
+        {
+          "scrollWidth": 320,
+          "viewportWidth": 320,
+          "preview": {
+            "x": 20,
+            "y": 681.453125,
+            "width": 280,
+            "height": 260
+          },
+          "summary": {
+            "x": 20,
+            "y": 1025.453125,
+            "width": 280,
+            "height": 195.375
+          },
+          "button": {
+            "x": 40,
+            "y": 1153.828125,
+            "width": 240,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 20,
+            "y": 138.265625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 108,
+            "height": 108,
+            "radius": "0px",
+            "background": "rgb(232, 243, 240)"
+          },
+          "back": {
+            "width": 108,
+            "height": 108,
+            "radius": "0px"
+          },
+          "theme": "code-vibes",
+          "labels": [
+            "Code vibes",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 320,
+          "viewportWidth": 320,
+          "preview": {
+            "x": 20,
+            "y": 681.453125,
+            "width": 280,
+            "height": 260
+          },
+          "summary": {
+            "x": 20,
+            "y": 1025.453125,
+            "width": 280,
+            "height": 138.1875
+          },
+          "button": {
+            "x": 134.75,
+            "y": 1096.640625,
+            "width": 145.25,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 20,
+            "y": 186.265625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 101,
+            "height": 131,
+            "radius": "19px",
+            "background": "rgb(246, 241, 243)"
+          },
+          "back": {
+            "width": 101,
+            "height": 131,
+            "radius": "19px"
+          },
+          "theme": "games",
+          "labels": [
+            "Games",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 320,
+          "viewportWidth": 320,
+          "preview": {
+            "x": 20,
+            "y": 681.453125,
+            "width": 280,
+            "height": 260
+          },
+          "summary": {
+            "x": 20,
+            "y": 1025.453125,
+            "width": 280,
+            "height": 195.375
+          },
+          "button": {
+            "x": 40,
+            "y": 1153.828125,
+            "width": 240,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 20,
+            "y": 234.265625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 107,
+            "height": 89,
+            "radius": "13px",
+            "background": "rgb(240, 244, 245)"
+          },
+          "back": {
+            "width": 107,
+            "height": 89,
+            "radius": "13px"
+          },
+          "theme": "da-projects",
+          "labels": [
+            "DA Projects",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 320,
+          "viewportWidth": 320,
+          "preview": {
+            "x": 20,
+            "y": 681.453125,
+            "width": 280,
+            "height": 260
+          },
+          "summary": {
+            "x": 20,
+            "y": 1025.453125,
+            "width": 280,
+            "height": 138.1875
+          },
+          "button": {
+            "x": 134.75,
+            "y": 1096.640625,
+            "width": 145.25,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 20,
+            "y": 282.265625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 101,
+            "height": 101,
+            "radius": "0px",
+            "background": "rgb(247, 230, 213)"
+          },
+          "back": {
+            "width": 101,
+            "height": 101,
+            "radius": "0px"
+          },
+          "theme": "food",
+          "labels": [
+            "Food",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        }
+      ],
+      "keyboard": true,
+      "started": true
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "mobile": true,
+      "initial": {
+        "scrollWidth": 568,
+        "viewportWidth": 568,
+        "preview": {
+          "x": 54,
+          "y": 690.625,
+          "width": 460,
+          "height": 412
+        },
+        "summary": {
+          "x": 28.390625,
+          "y": 1186.625,
+          "width": 511.21875,
+          "height": 81
+        },
+        "button": {
+          "x": 381.671875,
+          "y": 1200.625,
+          "width": 137.9375,
+          "height": 53
+        },
+        "disabled": true,
+        "buttonColor": "rgb(219, 219, 214)",
+        "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-disabled.svg\")",
+        "radio": {
+          "x": 28.390625,
+          "y": 147.4375,
+          "width": 24,
+          "height": 24
+        },
+        "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-unchecked.svg\")",
+        "selectedWeight": "400",
+        "front": {
+          "width": 180,
+          "height": 180,
+          "radius": "0px",
+          "background": "rgb(232, 243, 240)"
+        },
+        "back": {
+          "width": 180,
+          "height": 180,
+          "radius": "0px"
+        },
+        "theme": "code-vibes",
+        "labels": [
+          "Theme",
+          "Player",
+          "Board size"
+        ],
+        "previewLabels": [
+          "Player",
+          "Board size"
+        ]
+      },
+      "cases": [
+        {
+          "scrollWidth": 568,
+          "viewportWidth": 568,
+          "preview": {
+            "x": 54,
+            "y": 690.625,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 28.390625,
+            "y": 1186.625,
+            "width": 511.21875,
+            "height": 138.1875
+          },
+          "button": {
+            "x": 48.390625,
+            "y": 1257.8125,
+            "width": 471.21875,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 28.390625,
+            "y": 147.4375,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 180,
+            "height": 180,
+            "radius": "0px",
+            "background": "rgb(232, 243, 240)"
+          },
+          "back": {
+            "width": 180,
+            "height": 180,
+            "radius": "0px"
+          },
+          "theme": "code-vibes",
+          "labels": [
+            "Code vibes",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 568,
+          "viewportWidth": 568,
+          "preview": {
+            "x": 54,
+            "y": 689.84375,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 28.390625,
+            "y": 1185.84375,
+            "width": 511.21875,
+            "height": 81
+          },
+          "button": {
+            "x": 387.625,
+            "y": 1199.84375,
+            "width": 131.984375,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 28.390625,
+            "y": 194.65625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 170,
+            "height": 220,
+            "radius": "19px",
+            "background": "rgb(246, 241, 243)"
+          },
+          "back": {
+            "width": 170,
+            "height": 220,
+            "radius": "19px"
+          },
+          "theme": "games",
+          "labels": [
+            "Games",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 568,
+          "viewportWidth": 568,
+          "preview": {
+            "x": 54,
+            "y": 689.84375,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 28.390625,
+            "y": 1185.84375,
+            "width": 511.21875,
+            "height": 138.1875
+          },
+          "button": {
+            "x": 48.390625,
+            "y": 1257.03125,
+            "width": 471.21875,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 28.390625,
+            "y": 242.65625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 180,
+            "height": 150,
+            "radius": "13px",
+            "background": "rgb(240, 244, 245)"
+          },
+          "back": {
+            "width": 180,
+            "height": 150,
+            "radius": "13px"
+          },
+          "theme": "da-projects",
+          "labels": [
+            "DA Projects",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        },
+        {
+          "scrollWidth": 568,
+          "viewportWidth": 568,
+          "preview": {
+            "x": 54,
+            "y": 689.84375,
+            "width": 460,
+            "height": 412
+          },
+          "summary": {
+            "x": 28.390625,
+            "y": 1185.84375,
+            "width": 511.21875,
+            "height": 81
+          },
+          "button": {
+            "x": 384.0625,
+            "y": 1199.84375,
+            "width": 135.546875,
+            "height": 53
+          },
+          "disabled": false,
+          "buttonColor": "rgb(240, 234, 110)",
+          "icon": "url(\"http://127.0.0.1:57330/assets/icons/start-normal.svg\")",
+          "radio": {
+            "x": 28.390625,
+            "y": 290.65625,
+            "width": 24,
+            "height": 24
+          },
+          "radioImage": "url(\"http://127.0.0.1:57330/assets/icons/radio-checked.svg\")",
+          "selectedWeight": "700",
+          "front": {
+            "width": 170,
+            "height": 170,
+            "radius": "0px",
+            "background": "rgb(247, 230, 213)"
+          },
+          "back": {
+            "width": 170,
+            "height": 170,
+            "radius": "0px"
+          },
+          "theme": "food",
+          "labels": [
+            "Food",
+            "Orange Player",
+            "6 x 6"
+          ],
+          "previewLabels": [
+            "Orange Player",
+            "6 x 6"
+          ]
+        }
+      ],
+      "keyboard": true,
+      "started": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

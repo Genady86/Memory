@@ -1,0 +1,39 @@
+
+> memory@1.0.0 test
+> node --test tests/memory-round.test.mjs tests/settings-selection.test.mjs tests/deck.test.mjs
+
+Ô£ö each theme has 18 distinct original motifs and fresh lists (1.6111ms)
+Ô£ö all board dimensions match the expected card counts (0.1655ms)
+Ô£ö all 24 configurations create valid pairs across six deterministic random streams (174.4407ms)
+Ô£ö shuffle changes card positions without losing pairs (29.1994ms)
+Ô£ö smaller boards use different valid subsets of motifs (18.1483ms)
+Ô£ö new rounds and individual cards have independent state (0.2245ms)
+Ô£ö round starts covered and ready (2.3896ms)
+Ô£ö first selection and duplicate clicks (0.216ms)
+Ô£ö foreign cards are rejected (0.7542ms)
+Ô£ö matching cards remain open and cannot be selected again (0.2412ms)
+Ô£ö mismatch locks input until both closing animations finish (0.2714ms)
+Ô£ö all supported pair counts complete exactly once (0.448ms)
+Ô£ö disposing during mismatch invalidates even a stale callback (0.2801ms)
+Ô£ö disposing during closing or match delay cancels pending work (0.1607ms)
+Ô£ö obsolete callbacks cannot unlock a later phase or a new round (0.125ms)
+Ô£ö both selected colors start at zero and keep their turn on a match (0.1848ms)
+Ô£ö mismatch switches only after closing with no points (0.1382ms)
+Ô£ö blue winner, orange winner and draw for every board and starter (0.7907ms)
+Ô£ö score snapshots cannot mutate the round and fresh rounds reset (0.1607ms)
+Ô£ö a consumed timer callback cannot notify twice (0.2386ms)
+Ô£ö disposed round with one open card cannot accept further input (0.1159ms)
+Ô£ö each card is a separate class instance (0.2859ms)
+Ô£ö all 24 valid settings combinations are accepted (1.8489ms)
+Ô£ö each missing radio selection prevents starting a round (0.2276ms)
+Ô£ö unknown or empty radio values are rejected (0.2261ms)
+Ô£ö non-input elements cannot provide a radio selection (0.1097ms)
+Ô£ö complete settings are independent of later selection changes (0.1295ms)
+Ôä╣ tests 27
+Ôä╣ suites 0
+Ôä╣ pass 27
+Ôä╣ fail 0
+Ôä╣ cancelled 0
+Ôä╣ skipped 0
+Ôä╣ todo 0
+Ôä╣ duration_ms 358.9596

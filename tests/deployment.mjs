@@ -133,6 +133,25 @@ try {
       await document.fonts.ready;
       check(document.fonts.check('700 40px "Red Rose"'),'Home font');
       el('start-button').click();
+      const settingsAssets=[];
+      async function decodeBackground(element,pseudo,filename){
+        const background=getComputedStyle(element,pseudo).backgroundImage;
+        const match=/^url\("(.*)"\)$/.exec(background);
+        check(match,'Settings artwork missing');
+        const image=new Image();
+        image.src=match[1];
+        await image.decode();
+        const pathname=new URL(image.src).pathname;
+        check(pathname.endsWith('/assets/icons/'+filename),'Wrong settings artwork');
+        settingsAssets.push(pathname);
+      }
+      const radio=el('settings-form').querySelector('input[name="theme"][value="code-vibes"]');
+      await decodeBackground(radio,null,'radio-unchecked.svg');
+      await decodeBackground(el('start-game-button'),'::before','start-disabled.svg');
+      choose('theme','code-vibes');
+      await decodeBackground(radio,null,'radio-checked.svg');
+      choose('player','blue');choose('board','4x4');
+      await decodeBackground(el('start-game-button'),'::before','start-normal.svg');
       const themes=[];
       for(const theme of ['code-vibes','games','da-projects','food']){
         choose('theme',theme);choose('player','blue');choose('board','6x6');
@@ -168,14 +187,14 @@ try {
       const image=new Image();image.src=confetti.slice(5,-2);await image.decode();
       el('result-home-button').click();
       check(!el('home-screen').hidden&&el('result-screen').hidden,'Home navigation');
-      return {themes,result:'blue',finalScore:8,confettiLoaded:true,backToHome:true,delegatedChildClicks:true,backgroundClickIgnored:true};
+      return {settingsAssets,themes,result:'blue',finalScore:8,confettiLoaded:true,backToHome:true,delegatedChildClicks:true,backgroundClickIgnored:true};
     });
     report.mounts.push({base,files:files.length,byteCount:files.reduce((n,f)=>n+fs.statSync(path.join(root,f)).size,0),missingFile404:true,hoverAssets,controllerAnimation:position.animation,...evidence});
     console.log('Deployment '+base+' PASS: '+files.length+' files, 4 themes, complete round');
   }
   assert.deepEqual(report.errors,[]);
   report.passed=true;
-  fs.writeFileSync('docs/m2-6-1-deployment-report.json',JSON.stringify(report,null,2)+'\n');
+  fs.writeFileSync('docs/m2-6-2-deployment-report.json',JSON.stringify(report,null,2)+'\n');
 } finally {
   if (socket) socket.close();
   if (browser) browser.kill();

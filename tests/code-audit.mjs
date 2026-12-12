@@ -43,5 +43,5 @@ for(const a of manifest)assert.equal(sha(a.path),a.sha256,a.path);
 assert.equal(sha('docs/figma-source/Memory.zip'),'4115a5fd1dcfb1b24f03c0918d03827e6d4dd94d8d398e33e60fbc1481fc0c7f');
 assert.equal(sha('docs/memory-checklist.md'),'be0b289800f52224220e142b7bdc7a815cf2a1d957faa29e112b45d51ef4a753');
 const report={files:checks,functions,maxLines:Math.max(...functions.map(f=>f.lines)),htmlIds:ids.length,originalAssets:76,limitations:'Regex checks of named functions and source structure plus manual review; not a full parser, HTML validator or WCAG certification. Inline callbacks reviewed manually.'};
-fs.writeFileSync('docs/m2-6-1-code-audit.json',JSON.stringify(report,null,2)+'\n');
+fs.writeFileSync('docs/m2-6-2-code-audit.json',JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({files:files.length,functions:functions.length,maxLines:report.maxLines,htmlIds:ids.length,originalAssets:76}));

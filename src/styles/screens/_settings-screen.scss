@@ -78,7 +78,17 @@
     width: 24px;
     height: 24px;
     margin: 0;
-    accent-color: $home-background;
+    appearance: none;
+    flex-shrink: 0;
+    background: url('/assets/icons/radio-unchecked.svg') center / contain no-repeat;
+
+    &:checked {
+      background-image: url('/assets/icons/radio-checked.svg');
+    }
+
+    &:checked + span {
+      font-weight: 700;
+    }
     cursor: pointer;
 
     &:focus-visible {
@@ -90,6 +100,13 @@
   &:hover span {
     text-decoration: underline;
     text-underline-offset: 3px;
+  }
+}
+
+@media (forced-colors: active) {
+  .settings-option input {
+    appearance: auto;
+    background: none;
   }
 }
 
@@ -174,6 +191,28 @@
 
 .settings-summary__start {
   min-width: 126px;
+  gap: 8px;
+
+  &::before {
+    content: '';
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    background: url('/assets/icons/start-normal.svg') center / contain no-repeat;
+  }
+
+  span { display: none; }
+
+  &:disabled::before {
+    background-image: url('/assets/icons/start-disabled.svg');
+  }
+
+  &:hover {
+    background: $play-yellow;
+    transform: none;
+  }
+
+  &:disabled:hover { background: #dbdbd6; }
   min-height: 53px;
   padding: 14px 20px;
   border: 0;
@@ -186,6 +225,19 @@
 @media (max-width: 700px) {
   .settings-form__choices { gap: 28px; }
   .settings-summary__item { font-size: 16px; }
+}
+
+@media (min-width: 1000px) and (hover: hover) and (pointer: fine) {
+  .settings-summary__start:not(:disabled):hover {
+    min-width: 139.657px;
+    min-height: 60.6566px;
+
+    &::before {
+      width: 33px;
+      height: 33px;
+      background-image: url('/assets/icons/start-hover.svg');
+    }
+  }
 }
 
 .settings-legend-icon {

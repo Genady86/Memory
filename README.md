@@ -2,7 +2,7 @@
 
 Responsives Memory-Spiel für zwei Personen am selben Gerät. Ausbildungsprojekt der Developer Akademie: HTML, Vanilla TypeScript, SCSS und Vite.
 
-**M2.3:** Unterrichtsabgleich und funktionale Regression. Einzelbelege für bestimmte Browser-APIs und CSS-Details bleiben offen. Repository privat; keine öffentliche Auslieferung ohne Rechtefreigabe.
+**M2.6.2:** Settings-Design und funktionale Regression. Einzelbelege für bestimmte Browser-APIs und CSS-Details bleiben offen. Repository privat; keine öffentliche Auslieferung ohne Rechtefreigabe.
 
 ## Lokal starten
 ```bash
@@ -49,6 +49,29 @@ node tests/deployment.mjs
 npm run preview -- --host 127.0.0.1
 ```
 Browsertests benötigen Chromium, Chrome oder Edge (optional CHROME_PATH). HTML-Validierung separat mit Nu Html Checker und Java. Die Testwerkzeuge gehören nicht zur ausgelieferten Anwendung.
+
+## User Stories & Status
+
+Die fünf User Stories sind funktional umgesetzt. Die vollständige visuelle Figma-Endabnahme und einzelne Unterrichtsnachweise bleiben offen.
+
+[Meine Abgabecheckliste](docs/checkliste-memory.md) · [Originale Checkliste](docs/memory-checklist.md)
+
+## Design-Abgleich & Qualitätssicherung
+
+| Phase | Bericht | Vergleichsbilder |
+|---|---|---|
+| M2.6.1 Homescreen | [Report](docs/m2-6-1-home-design.md) | [Screenshots](docs/m2-6-1-home-screens/) |
+| M2.6.2 Settings | [Report](docs/m2-6-2-settings-design.md) | [Screenshots](docs/m2-6-2-settings-screens/) |
+
+[Zentrale Figma-Übersicht](docs/m2-6-figma-abgleich.md) · [Testberichte](docs/test-reports/README.md) · [Dokumentation](docs/README.md)
+| Prüfung (M2.6.2) | Ergebnis |
+|---|---|
+| Unit-Tests | [27/27 bestanden](docs/m2-6-2-unit-tests.txt) |
+| Browser | [72 Konfigurationen, 12 Runden, 0 Fehler](docs/m2-6-2-browser-report.json) |
+| Settings | [6 Bildschirmgrößen × 4 Themes](docs/m2-6-2-settings-after.json) |
+| Code-Audit | [71 Funktionen, max. 14 Zeilen](docs/m2-6-2-code-audit.json) |
+| Build und lokales Deployment | [Bestanden, zwei URL-Pfade](docs/m2-6-2-deployment-report.json) |
+| npm audit | [0 gemeldete Schwachstellen](docs/m2-6-2-npm-audit.json) |
 
 ## Dokumentation
 - [Karten erstellen und mischen](docs/learning-deck-de.md)
