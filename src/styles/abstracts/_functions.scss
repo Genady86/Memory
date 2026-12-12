@@ -1,0 +1,6 @@
+@use 'sass:math';
+
+// Converts a pixel number to rem using a 16px reference.
+@function px-to-rem($pixel, $base: 16) {
+  @return math.div($pixel, $base) * 1rem;
+}
