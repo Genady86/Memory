@@ -12,7 +12,7 @@ Hier stehen meine Designänderungen und Nachweise pro Entwicklungsphase. Es werd
 ## Desktop und Mobile
 
 | Viewport | Home M2.6.1 | Settings M2.6.2 | Board M2.6.3 | Ergebnis M2.6.4 |
-|---|---|---|---|
+|---|---|---|---|---|
 | 1920 x 1080 | PASS | PASS | PASS | PASS |
 | 1440 x 1024 | PASS | PASS | PASS | PASS |
 | 1366 x 768 | PASS | PASS | PASS | PASS |
