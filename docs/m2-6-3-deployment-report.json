@@ -1,0 +1,112 @@
+{
+  "mounts": [
+    {
+      "base": "/",
+      "files": 104,
+      "byteCount": 2225215,
+      "missingFile404": true,
+      "hoverAssets": [
+        "/assets/icons/controller-hover.svg",
+        "/assets/icons/play-arrow-hover.svg"
+      ],
+      "controllerAnimation": "controller-float",
+      "settingsAssets": [
+        "/assets/icons/radio-unchecked.svg",
+        "/assets/icons/start-disabled.svg",
+        "/assets/icons/radio-checked.svg",
+        "/assets/icons/start-normal.svg"
+      ],
+      "themes": [
+        {
+          "theme": "code-vibes",
+          "cardCount": 36,
+          "decodedImages": 72,
+          "font": "Red Rose",
+          "exitAsset": "/assets/icons/exit-code-vibes.svg"
+        },
+        {
+          "theme": "games",
+          "cardCount": 36,
+          "decodedImages": 72,
+          "font": "Orbitron",
+          "exitAsset": "/assets/icons/exit-games.svg"
+        },
+        {
+          "theme": "da-projects",
+          "cardCount": 36,
+          "decodedImages": 72,
+          "font": "Figtree",
+          "exitAsset": "/assets/icons/exit-da-projects.svg"
+        },
+        {
+          "theme": "food",
+          "cardCount": 36,
+          "decodedImages": 72,
+          "font": "Delius Unicase",
+          "exitAsset": "/assets/icons/exit-food.svg"
+        }
+      ],
+      "result": "blue",
+      "finalScore": 8,
+      "confettiLoaded": true,
+      "backToHome": true,
+      "delegatedChildClicks": true,
+      "backgroundClickIgnored": true
+    },
+    {
+      "base": "/portfolio/memory/",
+      "files": 104,
+      "byteCount": 2225215,
+      "missingFile404": true,
+      "hoverAssets": [
+        "/portfolio/memory/assets/icons/controller-hover.svg",
+        "/portfolio/memory/assets/icons/play-arrow-hover.svg"
+      ],
+      "controllerAnimation": "controller-float",
+      "settingsAssets": [
+        "/portfolio/memory/assets/icons/radio-unchecked.svg",
+        "/portfolio/memory/assets/icons/start-disabled.svg",
+        "/portfolio/memory/assets/icons/radio-checked.svg",
+        "/portfolio/memory/assets/icons/start-normal.svg"
+      ],
+      "themes": [
+        {
+          "theme": "code-vibes",
+          "cardCount": 36,
+          "decodedImages": 72,
+          "font": "Red Rose",
+          "exitAsset": "/portfolio/memory/assets/icons/exit-code-vibes.svg"
+        },
+        {
+          "theme": "games",
+          "cardCount": 36,
+          "decodedImages": 72,
+          "font": "Orbitron",
+          "exitAsset": "/portfolio/memory/assets/icons/exit-games.svg"
+        },
+        {
+          "theme": "da-projects",
+          "cardCount": 36,
+          "decodedImages": 72,
+          "font": "Figtree",
+          "exitAsset": "/portfolio/memory/assets/icons/exit-da-projects.svg"
+        },
+        {
+          "theme": "food",
+          "cardCount": 36,
+          "decodedImages": 72,
+          "font": "Delius Unicase",
+          "exitAsset": "/portfolio/memory/assets/icons/exit-food.svg"
+        }
+      ],
+      "result": "blue",
+      "finalScore": 8,
+      "confettiLoaded": true,
+      "backToHome": true,
+      "delegatedChildClicks": true,
+      "backgroundClickIgnored": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

@@ -5,6 +5,7 @@
 - [Figma-Abgleich und Screenshots](m2-6-figma-abgleich.md)
 - [Homescreen M2.6.1](m2-6-1-home-design.md)
 - [Settings M2.6.2](m2-6-2-settings-design.md)
+- [Spielfeld M2.6.3](m2-6-3-board-design.md)
 - [Testberichte](test-reports/README.md)
 - [TypeScript leichter verstehen](learning-typescript-de.md)
 - [Karten erstellen und mischen](learning-deck-de.md)

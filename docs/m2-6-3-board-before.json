@@ -1,0 +1,2928 @@
+{
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1024,
+      "mobile": false,
+      "cases": [
+        {
+          "theme": "code-vibes",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 456,
+            "y": 184,
+            "width": 528,
+            "height": 528
+          },
+          "card": {
+            "x": 456,
+            "y": 184,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 1121.5,
+            "y": 50,
+            "width": 207,
+            "height": 62
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1440,
+          "viewport": 1440,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "code-vibes",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 320,
+            "y": 184,
+            "width": 800,
+            "height": 528
+          },
+          "card": {
+            "x": 320,
+            "y": 184,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 1121.5,
+            "y": 50,
+            "width": 207,
+            "height": 62
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1440,
+          "viewport": 1440,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "code-vibes",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 345,
+            "y": 184,
+            "width": 750,
+            "height": 750
+          },
+          "card": {
+            "x": 345,
+            "y": 184,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 1121.5,
+            "y": 50,
+            "width": 207,
+            "height": 62
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1440,
+          "viewport": 1440,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 456,
+            "y": 176,
+            "width": 528,
+            "height": 528
+          },
+          "card": {
+            "x": 456,
+            "y": 176,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 1133.5,
+            "y": 50,
+            "width": 195,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1440,
+          "viewport": 1440,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 320,
+            "y": 176,
+            "width": 800,
+            "height": 528
+          },
+          "card": {
+            "x": 320,
+            "y": 176,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 1133.5,
+            "y": 50,
+            "width": 195,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1440,
+          "viewport": 1440,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 345,
+            "y": 176,
+            "width": 750,
+            "height": 750
+          },
+          "card": {
+            "x": 345,
+            "y": 176,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "6px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 1133.5,
+            "y": 50,
+            "width": 195,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1440,
+          "viewport": 1440,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 456,
+            "y": 177,
+            "width": 528,
+            "height": 528
+          },
+          "card": {
+            "x": 456,
+            "y": 177,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 1180.453125,
+            "y": 50,
+            "width": 148.046875,
+            "height": 55
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1440,
+          "viewport": 1440,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 320,
+            "y": 177,
+            "width": 800,
+            "height": 528
+          },
+          "card": {
+            "x": 320,
+            "y": 177,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 1180.453125,
+            "y": 50,
+            "width": 148.046875,
+            "height": 55
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1440,
+          "viewport": 1440,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 345,
+            "y": 177,
+            "width": 750,
+            "height": 750
+          },
+          "card": {
+            "x": 345,
+            "y": 177,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "6px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 1180.453125,
+            "y": 50,
+            "width": 148.046875,
+            "height": 55
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1440,
+          "viewport": 1440,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 456,
+            "y": 178,
+            "width": 528,
+            "height": 528
+          },
+          "card": {
+            "x": 456,
+            "y": 178,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 1136.203125,
+            "y": 50,
+            "width": 192.296875,
+            "height": 56
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1440,
+          "viewport": 1440,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 320,
+            "y": 178,
+            "width": 800,
+            "height": 528
+          },
+          "card": {
+            "x": 320,
+            "y": 178,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 1136.203125,
+            "y": 50,
+            "width": 192.296875,
+            "height": 56
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1440,
+          "viewport": 1440,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 345,
+            "y": 178,
+            "width": 750,
+            "height": 750
+          },
+          "card": {
+            "x": 345,
+            "y": 178,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 1136.203125,
+            "y": 50,
+            "width": 192.296875,
+            "height": 56
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1440,
+          "viewport": 1440,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "mobile": false,
+      "cases": [
+        {
+          "theme": "code-vibes",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 696,
+            "y": 188,
+            "width": 528,
+            "height": 528
+          },
+          "card": {
+            "x": 696,
+            "y": 188,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 1361.5,
+            "y": 50,
+            "width": 207,
+            "height": 62
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1920,
+          "viewport": 1920,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "code-vibes",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 560,
+            "y": 188,
+            "width": 800,
+            "height": 528
+          },
+          "card": {
+            "x": 560,
+            "y": 188,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 1361.5,
+            "y": 50,
+            "width": 207,
+            "height": 62
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1920,
+          "viewport": 1920,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "code-vibes",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 585,
+            "y": 188,
+            "width": 750,
+            "height": 750
+          },
+          "card": {
+            "x": 585,
+            "y": 188,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 1361.5,
+            "y": 50,
+            "width": 207,
+            "height": 62
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1920,
+          "viewport": 1920,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 696,
+            "y": 180,
+            "width": 528,
+            "height": 528
+          },
+          "card": {
+            "x": 696,
+            "y": 180,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 1373.5,
+            "y": 50,
+            "width": 195,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1920,
+          "viewport": 1920,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 560,
+            "y": 180,
+            "width": 800,
+            "height": 528
+          },
+          "card": {
+            "x": 560,
+            "y": 180,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 1373.5,
+            "y": 50,
+            "width": 195,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1920,
+          "viewport": 1920,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 585,
+            "y": 180,
+            "width": 750,
+            "height": 750
+          },
+          "card": {
+            "x": 585,
+            "y": 180,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "6px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 1373.5,
+            "y": 50,
+            "width": 195,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1920,
+          "viewport": 1920,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 696,
+            "y": 181,
+            "width": 528,
+            "height": 528
+          },
+          "card": {
+            "x": 696,
+            "y": 181,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 1420.453125,
+            "y": 50,
+            "width": 148.046875,
+            "height": 55
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1920,
+          "viewport": 1920,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 560,
+            "y": 181,
+            "width": 800,
+            "height": 528
+          },
+          "card": {
+            "x": 560,
+            "y": 181,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 1420.453125,
+            "y": 50,
+            "width": 148.046875,
+            "height": 55
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1920,
+          "viewport": 1920,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 585,
+            "y": 181,
+            "width": 750,
+            "height": 750
+          },
+          "card": {
+            "x": 585,
+            "y": 181,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "6px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 1420.453125,
+            "y": 50,
+            "width": 148.046875,
+            "height": 55
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1920,
+          "viewport": 1920,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 696,
+            "y": 182,
+            "width": 528,
+            "height": 528
+          },
+          "card": {
+            "x": 696,
+            "y": 182,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 1376.203125,
+            "y": 50,
+            "width": 192.296875,
+            "height": 56
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1920,
+          "viewport": 1920,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 560,
+            "y": 182,
+            "width": 800,
+            "height": 528
+          },
+          "card": {
+            "x": 560,
+            "y": 182,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 1376.203125,
+            "y": 50,
+            "width": 192.296875,
+            "height": 56
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1920,
+          "viewport": 1920,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 585,
+            "y": 182,
+            "width": 750,
+            "height": 750
+          },
+          "card": {
+            "x": 585,
+            "y": 182,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 1376.203125,
+            "y": 50,
+            "width": 192.296875,
+            "height": 56
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1920,
+          "viewport": 1920,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "mobile": false,
+      "cases": [
+        {
+          "theme": "code-vibes",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 411.5,
+            "y": 178.09375,
+            "width": 528,
+            "height": 528
+          },
+          "card": {
+            "x": 411.5,
+            "y": 178.09375,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 1077,
+            "y": 47.796875,
+            "width": 207,
+            "height": 62
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1351,
+          "viewport": 1366,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "code-vibes",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 275.5,
+            "y": 178.09375,
+            "width": 800,
+            "height": 528
+          },
+          "card": {
+            "x": 275.5,
+            "y": 178.09375,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 1077,
+            "y": 47.796875,
+            "width": 207,
+            "height": 62
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1351,
+          "viewport": 1366,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "code-vibes",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 300.5,
+            "y": 178.09375,
+            "width": 750,
+            "height": 750
+          },
+          "card": {
+            "x": 300.5,
+            "y": 178.09375,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 1077,
+            "y": 47.796875,
+            "width": 207,
+            "height": 62
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1351,
+          "viewport": 1366,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 411.5,
+            "y": 170.09375,
+            "width": 528,
+            "height": 528
+          },
+          "card": {
+            "x": 411.5,
+            "y": 170.09375,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 1089,
+            "y": 47.796875,
+            "width": 195,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1351,
+          "viewport": 1366,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 275.5,
+            "y": 170.09375,
+            "width": 800,
+            "height": 528
+          },
+          "card": {
+            "x": 275.5,
+            "y": 170.09375,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 1089,
+            "y": 47.796875,
+            "width": 195,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1351,
+          "viewport": 1366,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 300.5,
+            "y": 170.09375,
+            "width": 750,
+            "height": 750
+          },
+          "card": {
+            "x": 300.5,
+            "y": 170.09375,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "6px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 1089,
+            "y": 47.796875,
+            "width": 195,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1351,
+          "viewport": 1366,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 411.5,
+            "y": 170.09375,
+            "width": 528,
+            "height": 528
+          },
+          "card": {
+            "x": 411.5,
+            "y": 170.09375,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 1141.21875,
+            "y": 47.796875,
+            "width": 142.78125,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1351,
+          "viewport": 1366,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 275.5,
+            "y": 170.09375,
+            "width": 800,
+            "height": 528
+          },
+          "card": {
+            "x": 275.5,
+            "y": 170.09375,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 1141.21875,
+            "y": 47.796875,
+            "width": 142.78125,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1351,
+          "viewport": 1366,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 300.5,
+            "y": 170.09375,
+            "width": 750,
+            "height": 750
+          },
+          "card": {
+            "x": 300.5,
+            "y": 170.09375,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "6px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 1141.21875,
+            "y": 47.796875,
+            "width": 142.78125,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1351,
+          "viewport": 1366,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 411.5,
+            "y": 170.09375,
+            "width": 528,
+            "height": 528
+          },
+          "card": {
+            "x": 411.5,
+            "y": 170.09375,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 1099.15625,
+            "y": 47.796875,
+            "width": 184.84375,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1351,
+          "viewport": 1366,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 275.5,
+            "y": 170.09375,
+            "width": 800,
+            "height": 528
+          },
+          "card": {
+            "x": 275.5,
+            "y": 170.09375,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "16px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 1099.15625,
+            "y": 47.796875,
+            "width": 184.84375,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1351,
+          "viewport": 1366,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 300.5,
+            "y": 170.09375,
+            "width": 750,
+            "height": 750
+          },
+          "card": {
+            "x": 300.5,
+            "y": 170.09375,
+            "width": 120,
+            "height": 120
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 1099.15625,
+            "y": 47.796875,
+            "width": 184.84375,
+            "height": 54
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 1351,
+          "viewport": 1366,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "mobile": true,
+      "cases": [
+        {
+          "theme": "code-vibes",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 15.59375,
+            "y": 127,
+            "width": 358.8125,
+            "height": 358.8125
+          },
+          "card": {
+            "x": 15.59375,
+            "y": 127,
+            "width": 85.203125,
+            "height": 85.203125
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 144.8125,
+            "y": 59,
+            "width": 100.359375,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 390,
+          "viewport": 390,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "code-vibes",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 15.59375,
+            "y": 127,
+            "width": 358.8125,
+            "height": 237.25
+          },
+          "card": {
+            "x": 15.59375,
+            "y": 127,
+            "width": 54.796875,
+            "height": 54.796875
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 144.8125,
+            "y": 59,
+            "width": 100.359375,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 390,
+          "viewport": 390,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "code-vibes",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 15.59375,
+            "y": 127,
+            "width": 358.8125,
+            "height": 358.8125
+          },
+          "card": {
+            "x": 15.59375,
+            "y": 127,
+            "width": 56.46875,
+            "height": 56.46875
+          },
+          "gap": "4px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 144.8125,
+            "y": 59,
+            "width": 100.359375,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 390,
+          "viewport": 390,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 15.59375,
+            "y": 127,
+            "width": 358.8125,
+            "height": 358.8125
+          },
+          "card": {
+            "x": 15.59375,
+            "y": 127,
+            "width": 85.203125,
+            "height": 85.203125
+          },
+          "gap": "6px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 260.359375,
+            "y": 59,
+            "width": 106.328125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 390,
+          "viewport": 390,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 15.59375,
+            "y": 127,
+            "width": 358.8125,
+            "height": 237.25
+          },
+          "card": {
+            "x": 15.59375,
+            "y": 127,
+            "width": 54.796875,
+            "height": 54.796875
+          },
+          "gap": "6px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 260.359375,
+            "y": 59,
+            "width": 106.328125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 390,
+          "viewport": 390,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 15.59375,
+            "y": 127,
+            "width": 358.8125,
+            "height": 358.8125
+          },
+          "card": {
+            "x": 15.59375,
+            "y": 127,
+            "width": 56.46875,
+            "height": 56.46875
+          },
+          "gap": "4px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 260.359375,
+            "y": 59,
+            "width": 106.328125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 390,
+          "viewport": 390,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 15.59375,
+            "y": 126,
+            "width": 358.8125,
+            "height": 358.8125
+          },
+          "card": {
+            "x": 15.59375,
+            "y": 126,
+            "width": 85.203125,
+            "height": 85.203125
+          },
+          "gap": "6px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 147.484375,
+            "y": 58,
+            "width": 95.03125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 390,
+          "viewport": 390,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 15.59375,
+            "y": 126,
+            "width": 358.8125,
+            "height": 237.25
+          },
+          "card": {
+            "x": 15.59375,
+            "y": 126,
+            "width": 54.796875,
+            "height": 54.796875
+          },
+          "gap": "6px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 147.484375,
+            "y": 58,
+            "width": 95.03125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 390,
+          "viewport": 390,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 15.59375,
+            "y": 126,
+            "width": 358.8125,
+            "height": 358.8125
+          },
+          "card": {
+            "x": 15.59375,
+            "y": 126,
+            "width": 56.46875,
+            "height": 56.46875
+          },
+          "gap": "4px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 147.484375,
+            "y": 58,
+            "width": 95.03125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 390,
+          "viewport": 390,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 15.59375,
+            "y": 170,
+            "width": 358.8125,
+            "height": 358.8125
+          },
+          "card": {
+            "x": 15.59375,
+            "y": 170,
+            "width": 85.203125,
+            "height": 85.203125
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 136.421875,
+            "y": 102,
+            "width": 117.15625,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 390,
+          "viewport": 390,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 15.59375,
+            "y": 170,
+            "width": 358.8125,
+            "height": 237.25
+          },
+          "card": {
+            "x": 15.59375,
+            "y": 170,
+            "width": 54.796875,
+            "height": 54.796875
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 136.421875,
+            "y": 102,
+            "width": 117.15625,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 390,
+          "viewport": 390,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 15.59375,
+            "y": 170,
+            "width": 358.8125,
+            "height": 358.8125
+          },
+          "card": {
+            "x": 15.59375,
+            "y": 170,
+            "width": 56.46875,
+            "height": 56.46875
+          },
+          "gap": "4px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 136.421875,
+            "y": 102,
+            "width": 117.15625,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 390,
+          "viewport": 390,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "mobile": true,
+      "cases": [
+        {
+          "theme": "code-vibes",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 294.40625,
+            "height": 294.4375
+          },
+          "card": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 69.09375,
+            "height": 69.09375
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 109.8125,
+            "y": 102,
+            "width": 100.359375,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 320,
+          "viewport": 320,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "code-vibes",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 294.40625,
+            "height": 194.3125
+          },
+          "card": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 44.0625,
+            "height": 44.0625
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 109.8125,
+            "y": 102,
+            "width": 100.359375,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 320,
+          "viewport": 320,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "code-vibes",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 294.40625,
+            "height": 294.40625
+          },
+          "card": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 45.734375,
+            "height": 45.734375
+          },
+          "gap": "4px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 109.8125,
+            "y": 102,
+            "width": 100.359375,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 320,
+          "viewport": 320,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 294.40625,
+            "height": 294.4375
+          },
+          "card": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 69.09375,
+            "height": 69.09375
+          },
+          "gap": "6px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 106.828125,
+            "y": 102,
+            "width": 106.328125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 320,
+          "viewport": 320,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 294.40625,
+            "height": 194.3125
+          },
+          "card": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 44.0625,
+            "height": 44.0625
+          },
+          "gap": "6px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 106.828125,
+            "y": 102,
+            "width": 106.328125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 320,
+          "viewport": 320,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 294.40625,
+            "height": 294.40625
+          },
+          "card": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 45.734375,
+            "height": 45.734375
+          },
+          "gap": "4px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 106.828125,
+            "y": 102,
+            "width": 106.328125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 320,
+          "viewport": 320,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 12.796875,
+            "y": 126,
+            "width": 294.40625,
+            "height": 294.4375
+          },
+          "card": {
+            "x": 12.796875,
+            "y": 126,
+            "width": 69.09375,
+            "height": 69.09375
+          },
+          "gap": "6px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 211.515625,
+            "y": 58,
+            "width": 95.03125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 320,
+          "viewport": 320,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 12.796875,
+            "y": 126,
+            "width": 294.40625,
+            "height": 194.3125
+          },
+          "card": {
+            "x": 12.796875,
+            "y": 126,
+            "width": 44.0625,
+            "height": 44.0625
+          },
+          "gap": "6px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 211.515625,
+            "y": 58,
+            "width": 95.03125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 320,
+          "viewport": 320,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 12.796875,
+            "y": 126,
+            "width": 294.40625,
+            "height": 294.40625
+          },
+          "card": {
+            "x": 12.796875,
+            "y": 126,
+            "width": 45.734375,
+            "height": 45.734375
+          },
+          "gap": "4px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 211.515625,
+            "y": 58,
+            "width": 95.03125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 320,
+          "viewport": 320,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 294.40625,
+            "height": 294.4375
+          },
+          "card": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 69.09375,
+            "height": 69.09375
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 101.421875,
+            "y": 102,
+            "width": 117.15625,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 320,
+          "viewport": 320,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 294.40625,
+            "height": 194.3125
+          },
+          "card": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 44.0625,
+            "height": 44.0625
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 101.421875,
+            "y": 102,
+            "width": 117.15625,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 320,
+          "viewport": 320,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 294.40625,
+            "height": 294.40625
+          },
+          "card": {
+            "x": 12.796875,
+            "y": 170,
+            "width": 45.734375,
+            "height": 45.734375
+          },
+          "gap": "4px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 101.421875,
+            "y": 102,
+            "width": 117.15625,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 320,
+          "viewport": 320,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        }
+      ]
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "mobile": true,
+      "cases": [
+        {
+          "theme": "code-vibes",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 522.5625,
+            "height": 522.5625
+          },
+          "card": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 126.140625,
+            "height": 126.140625
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 403.734375,
+            "y": 19.875,
+            "width": 100.359375,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 568,
+          "viewport": 568,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "code-vibes",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 522.5625,
+            "height": 346.375
+          },
+          "card": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 82.09375,
+            "height": 82.09375
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 403.734375,
+            "y": 19.875,
+            "width": 100.359375,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 568,
+          "viewport": 568,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "code-vibes",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 522.5625,
+            "height": 522.59375
+          },
+          "card": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 83.75,
+            "height": 83.75
+          },
+          "gap": "4px",
+          "radius": "0px",
+          "front": "rgb(232, 243, 240)",
+          "back": "linear-gradient(212.26deg, rgb(77, 213, 188) 29.42%, rgb(40, 111, 98) 123.94%)",
+          "exit": {
+            "x": 403.734375,
+            "y": 19.875,
+            "width": 100.359375,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 568,
+          "viewport": 568,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 522.5625,
+            "height": 522.5625
+          },
+          "card": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 126.140625,
+            "height": 126.140625
+          },
+          "gap": "6px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 422.78125,
+            "y": 19.875,
+            "width": 106.328125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 568,
+          "viewport": 568,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 522.5625,
+            "height": 346.375
+          },
+          "card": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 82.09375,
+            "height": 82.09375
+          },
+          "gap": "6px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 422.78125,
+            "y": 19.875,
+            "width": 106.328125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 568,
+          "viewport": 568,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "games",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 522.5625,
+            "height": 522.59375
+          },
+          "card": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 83.75,
+            "height": 83.75
+          },
+          "gap": "4px",
+          "radius": "12px",
+          "front": "rgb(246, 241, 243)",
+          "back": "linear-gradient(147.13deg, rgb(237, 27, 118) 1.28%, rgb(10, 40, 53) 142.53%)",
+          "exit": {
+            "x": 422.78125,
+            "y": 19.875,
+            "width": 106.328125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 568,
+          "viewport": 568,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 522.5625,
+            "height": 522.5625
+          },
+          "card": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 126.140625,
+            "height": 126.140625
+          },
+          "gap": "6px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 398.5625,
+            "y": 19.875,
+            "width": 95.03125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 568,
+          "viewport": 568,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 522.5625,
+            "height": 346.375
+          },
+          "card": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 82.09375,
+            "height": 82.09375
+          },
+          "gap": "6px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 398.5625,
+            "y": 19.875,
+            "width": 95.03125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 568,
+          "viewport": 568,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "da-projects",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 522.5625,
+            "height": 522.59375
+          },
+          "card": {
+            "x": 22.71875,
+            "y": 87.875,
+            "width": 83.75,
+            "height": 83.75
+          },
+          "gap": "4px",
+          "radius": "13px",
+          "front": "rgb(221, 234, 239)",
+          "back": "none",
+          "exit": {
+            "x": 398.5625,
+            "y": 19.875,
+            "width": 95.03125,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 568,
+          "viewport": 568,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "4x4",
+          "count": 16,
+          "columns": 4,
+          "board": {
+            "x": 22.71875,
+            "y": 130.875,
+            "width": 522.5625,
+            "height": 522.5625
+          },
+          "card": {
+            "x": 22.71875,
+            "y": 130.875,
+            "width": 126.140625,
+            "height": 126.140625
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 225.421875,
+            "y": 62.875,
+            "width": 117.15625,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 568,
+          "viewport": 568,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "4x6",
+          "count": 24,
+          "columns": 6,
+          "board": {
+            "x": 22.71875,
+            "y": 130.875,
+            "width": 522.5625,
+            "height": 346.375
+          },
+          "card": {
+            "x": 22.71875,
+            "y": 130.875,
+            "width": 82.09375,
+            "height": 82.09375
+          },
+          "gap": "6px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 225.421875,
+            "y": 62.875,
+            "width": 117.15625,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 568,
+          "viewport": 568,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        },
+        {
+          "theme": "food",
+          "size": "6x6",
+          "count": 36,
+          "columns": 6,
+          "board": {
+            "x": 22.71875,
+            "y": 130.875,
+            "width": 522.5625,
+            "height": 522.59375
+          },
+          "card": {
+            "x": 22.71875,
+            "y": 130.875,
+            "width": 83.75,
+            "height": 83.75
+          },
+          "gap": "4px",
+          "radius": "0px",
+          "front": "rgb(244, 236, 228)",
+          "back": "none",
+          "exit": {
+            "x": 225.421875,
+            "y": 62.875,
+            "width": 117.15625,
+            "height": 44
+          },
+          "exitIcon": "none",
+          "exitText": "Exit game",
+          "player": "Orange Player",
+          "scores": [
+            "0",
+            "0"
+          ],
+          "scrollWidth": 568,
+          "viewport": 568,
+          "transition": "0s",
+          "flipped": true,
+          "transform": "matrix3d(-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 0, 0, 0, 1)"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

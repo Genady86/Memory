@@ -3,22 +3,22 @@
 Hier stehen meine Designänderungen und Nachweise pro Entwicklungsphase. Es werden nur belegte Original-Komponenten korrigiert. Mobile Layouts sind responsive Umsetzungen, keine nachgewiesenen Original-Mobile-Frames.
 
 | Phase | Änderung | Bericht | Bilder |
-|---|---|---|---|
+|---|---|---|---|---|
 | M2.6.1 | Play-Hover: gleiche Farbe, originale Hover-Symbole, Maße | [Bericht](m2-6-1-home-design.md) | [Vorher/Nachher](m2-6-1-home-screens/) |
 | M2.6.2 | Radio, Start-Symbol, Auswahltext, vier Vorschaukarten | [Bericht](m2-6-2-settings-design.md) | [Vorher/Nachher](m2-6-2-settings-screens/) |
-| M2.6.3 | Spielfeld | Offen | – |
+| M2.6.3 | Originale Kartenformate und Exit-Symbole | [Bericht](m2-6-3-board-design.md) | [Vorher/Nachher](m2-6-3-board-screens/) |
 | M2.6.4 | Ergebnis | Offen | – |
 
 ## Desktop und Mobile
 
-| Viewport | Home M2.6.1 | Settings M2.6.2 |
-|---|---|---|
-| 1920 x 1080 | PASS | PASS |
-| 1440 x 1024 | PASS | PASS |
-| 1366 x 768 | PASS | PASS |
-| 390 x 844 | PASS | PASS |
-| 320 x 568 | PASS | PASS |
-| 568 x 320 | PASS | PASS |
+| Viewport | Home M2.6.1 | Settings M2.6.2 | Board M2.6.3 |
+|---|---|---|---|
+| 1920 x 1080 | PASS | PASS | PASS |
+| 1440 x 1024 | PASS | PASS | PASS |
+| 1366 x 768 | PASS | PASS | PASS |
+| 390 x 844 | PASS | PASS | PASS |
+| 320 x 568 | PASS | PASS | PASS |
+| 568 x 320 | PASS | PASS | PASS |
 
 PASS bezeichnet den getesteten Funktionsumfang, keine pixelgenaue Designfreigabe. Vollständige Original-Frames, einzelne Unterrichtsnachweise und physische Geräteprüfungen fehlen. Ergebnisgrafiken sind weiterhin teilweise Ersatzdarstellungen.
 

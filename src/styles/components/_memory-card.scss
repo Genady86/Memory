@@ -4,7 +4,7 @@
   position: relative;
   display: block;
   width: 100%;
-  aspect-ratio: 1;
+  aspect-ratio: var(--card-ratio, 1);
   border: 0;
   padding: 0;
   background: transparent;
@@ -58,4 +58,13 @@
 .game-screen[data-theme='code-vibes'] .memory-card.is-matched .memory-card__front {
   background: #fff;
   box-shadow: inset 0 0 0 5px #4dd5bc, 6px 6px 8px rgba(77, 213, 188, 0.3);
+}
+
+.game-screen[data-theme='games'] .memory-card.is-matched .memory-card__front {
+  box-shadow: inset 0 0 0 3px #ed1b76;
+}
+
+.game-screen[data-theme='da-projects'] .memory-card.is-matched .memory-card__front {
+  background: #f0fbff;
+  box-shadow: inset 0 0 0 2px #1e7594;
 }

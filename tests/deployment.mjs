@@ -158,13 +158,21 @@ try {
         el('start-game-button').click();
         const cards=[...document.querySelectorAll('.memory-card')];
         check(cards.length===36,'36 cards');
+        const exitBackground=getComputedStyle(el('return-settings-button'),'::before').backgroundImage;
+        const exitMatch=/^url\("(.*)"\)$/.exec(exitBackground);
+        check(exitMatch,'Exit icon missing');
+        const exitImage=new Image();
+        exitImage.src=exitMatch[1];
+        await exitImage.decode();
+        const exitAsset=new URL(exitImage.src).pathname;
+        check(exitAsset.endsWith('/assets/icons/exit-'+theme+'.svg'),'Wrong exit artwork');
         const images=cards.flatMap(c=>[...c.querySelectorAll('img')]);
         await Promise.all(images.map(i=>i.decode()));
         check(images.every(i=>i.naturalWidth>0),'Card artwork');
         await document.fonts.ready;
         const font=getComputedStyle(el('game-screen')).fontFamily.split(',')[0].replaceAll('"','').replaceAll("'",'');
         check(document.fonts.check('400 24px "'+font+'"'),'Theme font');
-        themes.push({theme,cardCount:cards.length,decodedImages:images.length,font});
+        themes.push({theme,cardCount:cards.length,decodedImages:images.length,font,exitAsset});
         el('return-settings-button').click();el('confirm-exit-button').click();
       }
       choose('theme','code-vibes');choose('board','4x4');el('start-game-button').click();
@@ -194,7 +202,7 @@ try {
   }
   assert.deepEqual(report.errors,[]);
   report.passed=true;
-  fs.writeFileSync('docs/m2-6-2-deployment-report.json',JSON.stringify(report,null,2)+'\n');
+  fs.writeFileSync('docs/m2-6-3-deployment-report.json',JSON.stringify(report,null,2)+'\n');
 } finally {
   if (socket) socket.close();
   if (browser) browser.kill();

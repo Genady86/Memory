@@ -8,6 +8,8 @@
   --card-back: linear-gradient(212.26deg, #4dd5bc 29.42%, #286f62 123.94%);
   --card-front: #e8f3f0;
   --card-radius: 0px;
+  --card-ratio: 1;
+  --exit-icon: url('/assets/icons/exit-code-vibes.svg');
   --player-blue: #2bb1ff;
   --player-orange: #f58e39;
   min-height: 100vh;
@@ -24,6 +26,8 @@
     --card-back: linear-gradient(147.13deg, #ed1b76 1.28%, #0a2835 142.53%);
     --card-front: #f6f1f3;
     --card-radius: 12px;
+    --card-ratio: 105 / 120;
+    --exit-icon: url('/assets/icons/exit-games.svg');
     font-family: 'Orbitron', sans-serif;
   }
 
@@ -35,6 +39,8 @@
     --card-back: #1e7594;
     --card-front: #ddeaef;
     --card-radius: 13px;
+    --card-ratio: 120 / 100;
+    --exit-icon: url('/assets/icons/exit-da-projects.svg');
     --player-blue: #097fc5;
     --player-orange: #ea6900;
     font-family: 'Figtree', sans-serif;
@@ -47,6 +53,7 @@
     --game-panel: #f4ece4;
     --card-back: #f3832d;
     --card-front: #f4ece4;
+    --exit-icon: url('/assets/icons/exit-food.svg');
     --player-blue: #097fc5;
     --player-orange: #ea6900;
     font-family: 'Delius Unicase', sans-serif;
@@ -83,7 +90,19 @@
   &[data-player='orange'] #current-player { color: var(--player-orange); }
 
   &__exit {
-    padding: 12px 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 12px;
+
+    &::before {
+      content: '';
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      background: var(--exit-icon) center / contain no-repeat;
+    }
     border: 1px solid var(--game-accent);
     background: var(--game-panel);
     color: var(--game-text);
@@ -114,6 +133,20 @@
   &[data-size='6x6'] { --columns: 6; --board-width: 750px; --board-gap: 6px; }
 }
 
+// Card widths come from the individual Figma card components.
+// Grid gaps remain the existing responsive implementation.
+.game-screen[data-theme='games'] .memory-board {
+  --board-width: 468px;
+  &[data-size='4x6'] { --board-width: 710px; }
+  &[data-size='6x6'] { --board-width: 660px; }
+}
+
+.game-screen[data-theme='food'] .memory-board {
+  --board-width: 536px;
+  &[data-size='4x6'] { --board-width: 812px; }
+  &[data-size='6x6'] { --board-width: 762px; }
+}
+
 @media (min-width: 1440px) {
   .game-screen__layout { width: 1217px; }
 }
@@ -141,6 +174,10 @@
   .game-screen[data-theme='code-vibes'] .game-screen__exit {
     width: 207px;
     min-height: 62px;
+    border: 2px solid #4dd5bc;
+    background: rgba(134, 233, 214, 0.14);
+    &::before { width: 30px; height: 30px; }
+    &:hover { background: rgba(134, 233, 214, 0.26); }
     font-size: 24px;
     font-weight: 700;
   }
@@ -153,10 +190,36 @@
     border: 2px solid #e71c4f;
     border-radius: 10px;
     background: rgba(237, 27, 118, 0.08);
+    &::before { width: 30px; height: 30px; }
+    &:hover { background: rgba(237, 27, 118, 0.14); }
   }
 }
 
-.game-screen[data-theme='da-projects'] .game-screen__exit { border-radius: 5px; }
+.game-screen[data-theme='da-projects'] .game-screen__exit {
+  border-radius: 10px;
+  background: #bfe5f2;
+}
+
+.game-screen[data-theme='food'] .game-screen__exit {
+  border-radius: 10px;
+  background: #fff9f2;
+}
+
+@media (min-width: 1000px) {
+  .game-screen[data-theme='da-projects'] .game-screen__exit {
+    width: 172px;
+    min-height: 54px;
+    font-size: 20px;
+    font-weight: 700;
+    &::before { width: 30px; height: 30px; }
+  }
+
+  .game-screen[data-theme='food'] .game-screen__exit {
+    width: 173px;
+    min-height: 46px;
+    font-size: 16px;
+  }
+}
 .game-screen__exit:focus-visible { outline: 3px solid var(--game-accent); outline-offset: 3px; }
 
 // Text contrast overrides retain the original card artwork and accent colors.
