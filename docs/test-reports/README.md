@@ -52,3 +52,15 @@ Verzeichnisübersicht: Die Originalberichte bleiben an ihren bisherigen Pfaden, 
 | Weitere Browserbilder | [Screenshots](../m2-7-screens/) |
 
 [Persönliche Abgabevorbereitung](../m2-7-abgabevorbereitung.md)
+
+## Tests lokal ausführen
+
+- npm test: Spielregeln und Kartendeck.
+- npm run build: TypeScript prüfen und dist erstellen.
+- npm run preview -- --host 127.0.0.1: Build im Browser prüfen.
+
+Die zusätzlichen Browser- und Audit-Skripte unter tests/ verwenden feste Ausgabepfade aus M2.7. Für neue Nachweise zuerst eine getrennte Ausgabekopie mit neuen Berichtspfaden verwenden, damit alte Berichte und Screenshots erhalten bleiben. Die vorhandenen Testskripte werden nicht zur Website ausgeliefert. Browserprüfungen benötigen Chrome, Chromium oder Edge; HTML-Validierung benötigt Java und Nu Html Checker.
+
+## M2.8 - Bereinigung
+
+[Kurzer Bericht und erneute Testnachweise](../m2-8-cleanup.md).

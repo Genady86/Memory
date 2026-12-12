@@ -7,7 +7,7 @@ const TEMPLATE: HTMLTemplateElement = requireTemplate('card-template');
 /**
  * Returns a card label without exposing covered motifs.
  *
- * @param card - Card model.
+ * @param card - Card object.
  * @returns Accessible label.
  */
 function getCardLabel(card: MemoryCard): string {
@@ -22,11 +22,11 @@ function getCardLabel(card: MemoryCard): string {
 }
 
 /**
- * Synchronizes a card button with its model and available actions.
+ * Updates the card button from its current state.
  *
  * @param button - Card element.
- * @param card - Card model.
- * @param selectable - Whether the round accepts this selection.
+ * @param card - Card object.
+ * @param selectable - Whether the card can be selected.
  */
 export function updateCard(button: HTMLButtonElement, card: MemoryCard, selectable: boolean): void {
   button.classList.toggle('is-flipped', card.isFlipped);
@@ -41,7 +41,7 @@ export function updateCard(button: HTMLButtonElement, card: MemoryCard, selectab
  * Sets the original motif and card back on the cloned template.
  *
  * @param button - Card element.
- * @param card - Card model.
+ * @param card - Card object.
  */
 function setCardImages(button: HTMLButtonElement, card: MemoryCard): void {
   const FRONT: HTMLImageElement | null = button.querySelector('.memory-card__motif');
@@ -71,9 +71,9 @@ function cloneCardButton(): HTMLButtonElement {
 }
 
 /**
- * Creates a card button from the separate HTML template.
+ * Creates a card button from the template.
  *
- * @param card - Card model.
+ * @param card - Card object.
  * @returns Interactive card element.
  */
 export function renderCard(card: MemoryCard): HTMLButtonElement {

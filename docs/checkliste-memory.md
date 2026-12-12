@@ -1,6 +1,6 @@
 # Memory – Meine Abgabecheckliste
 
-Stand: M2.7, 12.12.2026. Grundlage: [offizielle Checkliste](memory-checklist.md) (unverändert). Dies ist meine Arbeitsübersicht, keine Abnahme durch die Developer Akademie.
+Stand: M2.8. Grundlage: [offizielle Checkliste](memory-checklist.md) (unverändert). Dies ist meine Arbeitsübersicht, keine Abnahme durch die Developer Akademie.
 
 | Anforderung | Stand | Nachweis |
 |---|---|---|
@@ -30,17 +30,15 @@ Stand: M2.7, 12.12.2026. Grundlage: [offizielle Checkliste](memory-checklist.md)
 | DA Projects | 18 Projektmotive | Hellblau/Petrol |
 | Food | 18 Lebensmittelmotive | Beige/Orange |
 
-Extras: vier Themes, Vorschau, Tastaturbedienung, Reduced Motion, Exit-Dialog, Unentschieden, Konfetti und lokale Fonts. Kein Sound, Highscore oder Timer als zusätzliches Spielfeature behauptet.
+Extras: vier Themes, Vorschau, Tastaturbedienung, Reduced Motion, Exit-Dialog, Unentschieden, Konfetti und lokale Schriften.
 
 ## Vor der Abgabe noch offen
 
-- [x] M2.6.3: [Spielfeld-Komponenten abgeglichen](m2-6-3-board-design.md); vollständige Figma-Frames bleiben offen.
-- [x] M2.6.4: [Ergebnisquellen geprüft](m2-6-4-result-design.md); fehlende Original-Frames und Ersatzgrafiken offen.
-- [ ] Vollständige Figma-Frames und fehlende Unterrichtsnachweise beschaffen bzw. mit Mentor prüfen.
-- [ ] Physische Mobile-Prüfung und eigener Code-Erklärtest.
-- [x] M2.7: [abschließende technische Prüfung](m2-7-final-review.md) durchgeführt.
-- [ ] Persönliche Abgabevorbereitung: [20 Verständnisfragen](m2-7-abgabevorbereitung.md) selbst beantworten.
-- [ ] Rechte und KI-Unterstützung mit Mentor klären; separate Abgabe-/Veröffentlichungsfreigabe einholen.
-- [ ] Zielserver nach Freigabe prüfen. Kein Merge nach main und keine Veröffentlichung bisher.
+Abgeschlossen: [Spielfeld-Abgleich](m2-6-3-board-design.md), [Ergebnisquellen](m2-6-4-result-design.md), [technische Prüfung M2.7](m2-7-final-review.md).
+
+- [ ] Fehlende Figma-Frames, Ersatzgrafiken und Unterrichtsnachweise mit dem Mentor klären.
+- [ ] [20 Verständnisfragen](m2-7-abgabevorbereitung.md) selbst beantworten und den Code erklären können.
+- [ ] Physische Mobilgeräte und Screenreader prüfen.
+- [ ] Rechte und KI-Unterstützung mit dem Mentor klären, separate Abgabe-/Veröffentlichungsfreigabe einholen und danach Zielserver prüfen. Kein Merge nach main und keine Veröffentlichung bisher.
 
 [Zentraler Figma-Abgleich](m2-6-figma-abgleich.md) · [Testübersicht](test-reports/README.md) · [Historische Anforderungsmatrix M2.3](requirements.md)

@@ -42,11 +42,11 @@ export function assetUrl(path: string): string {
 }
 
 /**
- * Converts a verified motif name into its card descriptor.
+ * Creates a motif object from its name.
  *
  * @param theme - Selected theme.
  * @param name - Motif filename without extension.
- * @returns The motif descriptor.
+ * @returns The motif object.
  */
 function createMotif(theme: Theme, name: string): CardMotif {
   const EXTENSION: string = theme === 'code-vibes' ? 'svg' : 'png';
@@ -61,7 +61,7 @@ function createMotif(theme: Theme, name: string): CardMotif {
  * Returns all original motifs of the chosen theme.
  *
  * @param theme - Selected theme.
- * @returns A fresh collection of motif descriptors.
+ * @returns A new list of motifs.
  */
 export function getMotifs(theme: Theme): CardMotif[] {
   const MOTIFS: CardMotif[] = [];

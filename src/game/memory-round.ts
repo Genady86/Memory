@@ -13,7 +13,7 @@ export interface PlayerScores {
   orange: number;
 }
 
-/** Observable round state. */
+/** Current round state. */
 export interface RoundState {
   phase: RoundPhase;
   matchedPairs: number;
@@ -28,7 +28,7 @@ export const FLIP_DELAY: number = 450;
 const PAIR_SIZE: number = 2;
 const POINTS_PER_PAIR: number = 1;
 
-/** Manages card selection, matching and cancellation within one round. */
+/** Controls one memory round. */
 export class MemoryRound {
   private phase: RoundPhase = 'ready';
   private first: MemoryCard | null = null;
@@ -40,10 +40,10 @@ export class MemoryRound {
   private readonly onChange: () => void;
 
   /**
-   * Creates a round from a fresh paired deck.
+   * Starts a new round.
    *
    * @param cards - Cards belonging to this round.
-   * @param onChange - Notification after each state transition.
+   * @param onChange - Updates the view after a change.
    * @param startingPlayer - Player selected in settings.
    */
   constructor(cards: MemoryCard[], onChange: () => void, startingPlayer: PlayerColor) {
@@ -69,9 +69,9 @@ export class MemoryRound {
   }
 
   /**
-   * Determines whether a card can currently be selected.
+   * Checks if a card can be selected.
    *
-   * @param card - Candidate card.
+   * @param card - Card to check.
    * @returns Whether selection is allowed.
    */
   canSelect(card: MemoryCard): boolean {
@@ -85,8 +85,8 @@ export class MemoryRound {
   /**
    * Checks that a card belongs to this round.
    *
-   * @param card - Candidate card.
-   * @returns Whether the exact card object belongs to this deck.
+   * @param card - Card to check.
+   * @returns True if the card belongs to this round.
    */
   private hasCard(card: MemoryCard): boolean {
     for (const item of this.cards) {
@@ -118,7 +118,7 @@ export class MemoryRound {
   }
 
   /**
-   * Cancels pending work and permanently deactivates this round.
+   * Stops the round and clears its timer.
    */
   dispose(): void {
     if (this.timer !== null) {
@@ -140,7 +140,7 @@ export class MemoryRound {
   }
 
   /**
-   * Compares two selected motifs and begins evaluation.
+   * Compares the two selected cards.
    *
    * @param first - First revealed card.
    * @param second - Second revealed card.
@@ -156,7 +156,7 @@ export class MemoryRound {
   }
 
   /**
-   * Permanently marks a matching pair and waits for the reveal animation.
+   * Marks a matching pair, adds a point and waits for the flip.
    *
    * @param first - First matching card.
    * @param second - Second matching card.
@@ -171,7 +171,7 @@ export class MemoryRound {
   }
 
   /**
-   * Turns a mismatched pair face down while retaining the input lock.
+   * Covers a wrong pair and keeps the board locked.
    *
    * @param first - First mismatching card.
    * @param second - Second mismatching card.
@@ -214,7 +214,7 @@ export class MemoryRound {
   }
 
   /**
-   * Unlocks the board or completes the round when every pair is found.
+   * Ends the round if all pairs are found, otherwise unlocks the board.
    */
   private finishTurn(): void {
     const TOTAL_PAIRS: number = this.cards.length / PAIR_SIZE;

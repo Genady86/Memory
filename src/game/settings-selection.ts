@@ -3,7 +3,7 @@ import type { BoardSize, GameSettings, PlayerColor, SettingsSelection, Theme } f
 /**
  * Validates a theme value from the settings form.
  *
- * @param value - Untrusted form value.
+ * @param value - Value from the form.
  * @returns The selected theme or null.
  */
 function parseTheme(value: string | null): Theme | null {
@@ -17,7 +17,7 @@ function parseTheme(value: string | null): Theme | null {
 /**
  * Validates the selected player color.
  *
- * @param value - Untrusted form value.
+ * @param value - Value from the form.
  * @returns The player color or null.
  */
 function parsePlayer(value: string | null): PlayerColor | null {
@@ -30,7 +30,7 @@ function parsePlayer(value: string | null): PlayerColor | null {
 /**
  * Validates the selected board size.
  *
- * @param value - Untrusted form value.
+ * @param value - Value from the form.
  * @returns The board size or null.
  */
 function parseBoard(value: string | null): BoardSize | null {
@@ -56,7 +56,7 @@ function readRadio(form: HTMLFormElement, name: string): string | null {
 }
 
 /**
- * Reads and validates the three independent form choices.
+ * Reads the three settings.
  *
  * @param form - Settings form.
  * @returns Current selection, including missing values.
@@ -70,7 +70,7 @@ export function readSelection(form: HTMLFormElement): SettingsSelection {
 }
 
 /**
- * Converts a complete selection to a valid game configuration.
+ * Returns game settings when all choices are valid.
  *
  * @param selection - Current selection.
  * @returns Complete settings or null.
