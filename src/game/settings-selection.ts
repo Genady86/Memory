@@ -21,7 +21,10 @@ function parseTheme(value: string | null): Theme | null {
  * @returns The player color or null.
  */
 function parsePlayer(value: string | null): PlayerColor | null {
-  return value === 'blue' || value === 'orange' ? value : null;
+  if (value === 'blue' || value === 'orange') {
+    return value;
+  }
+  return null;
 }
 
 /**
@@ -31,7 +34,10 @@ function parsePlayer(value: string | null): PlayerColor | null {
  * @returns The board size or null.
  */
 function parseBoard(value: string | null): BoardSize | null {
-  return value === '4x4' || value === '4x6' || value === '6x6' ? value : null;
+  if (value === '4x4' || value === '4x6' || value === '6x6') {
+    return value;
+  }
+  return null;
 }
 
 /**
@@ -70,7 +76,7 @@ export function readSelection(form: HTMLFormElement): SettingsSelection {
  * @returns Complete settings or null.
  */
 export function completeSettings(selection: SettingsSelection): GameSettings | null {
-  if (!selection.theme || !selection.playerColor || !selection.boardSize) {
+  if (selection.theme === null || selection.playerColor === null || selection.boardSize === null) {
     return null;
   }
   return {

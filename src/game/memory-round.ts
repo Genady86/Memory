@@ -75,8 +75,11 @@ export class MemoryRound {
    * @returns Whether selection is allowed.
    */
   canSelect(card: MemoryCard): boolean {
-    const IS_OPEN: boolean = this.phase === 'ready' || this.phase === 'one-open';
-    return IS_OPEN && this.hasCard(card) && !card.isFlipped && !card.isMatched;
+    const CAN_PLAY: boolean = this.phase === 'ready' || this.phase === 'one-open';
+    if (!CAN_PLAY || !this.hasCard(card)) {
+      return false;
+    }
+    return !card.isFlipped && !card.isMatched;
   }
 
   /**
@@ -184,7 +187,11 @@ export class MemoryRound {
    * Changes the active player after the closing animation.
    */
   private finishMismatch(): void {
-    this.currentPlayer = this.currentPlayer === 'blue' ? 'orange' : 'blue';
+    if (this.currentPlayer === 'blue') {
+      this.currentPlayer = 'orange';
+    } else {
+      this.currentPlayer = 'blue';
+    }
     this.finishTurn();
   }
 
@@ -200,15 +207,22 @@ export class MemoryRound {
     if (this.scores.blue === this.scores.orange) {
       return 'draw';
     }
-    return this.scores.blue > this.scores.orange ? 'blue' : 'orange';
+    if (this.scores.blue > this.scores.orange) {
+      return 'blue';
+    }
+    return 'orange';
   }
 
   /**
    * Unlocks the board or completes the round when every pair is found.
    */
   private finishTurn(): void {
-    const COMPLETE: boolean = this.matchedPairs === this.cards.length / PAIR_SIZE;
-    this.setPhase(COMPLETE ? 'complete' : 'ready');
+    const TOTAL_PAIRS: number = this.cards.length / PAIR_SIZE;
+    if (this.matchedPairs === TOTAL_PAIRS) {
+      this.setPhase('complete');
+    } else {
+      this.setPhase('ready');
+    }
   }
 
   /**

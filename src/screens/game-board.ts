@@ -111,11 +111,12 @@ function selectCard(event: MouseEvent): void {
     return;
   }
   const BUTTON: HTMLButtonElement | null = TARGET.closest('.memory-card') as HTMLButtonElement | null;
-  if (BUTTON) {
-    const CARD: MemoryCard | null = findCard(BUTTON);
-    if (CARD) {
-      activeRound.select(CARD);
-    }
+  if (!BUTTON) {
+    return;
+  }
+  const CARD: MemoryCard | null = findCard(BUTTON);
+  if (CARD) {
+    activeRound.select(CARD);
   }
 }
 

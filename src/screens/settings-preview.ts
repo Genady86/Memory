@@ -48,7 +48,7 @@ export function updateSummary(selection: SettingsSelection): void {
   SUMMARY_THEME.textContent = selection.theme ? THEME_LABELS[selection.theme] : 'Theme';
   SUMMARY_PLAYER.textContent = selection.playerColor ? PLAYER_LABELS[selection.playerColor] : 'Player';
   SUMMARY_BOARD.textContent = selection.boardSize ? BOARD_LABELS[selection.boardSize] : 'Board size';
-  SUMMARY_THEME.dataset.selected = String(Boolean(selection.theme));
-  SUMMARY_PLAYER.dataset.selected = String(Boolean(selection.playerColor));
-  SUMMARY_BOARD.dataset.selected = String(Boolean(selection.boardSize));
+  SUMMARY_THEME.dataset.selected = String(selection.theme !== null);
+  SUMMARY_PLAYER.dataset.selected = String(selection.playerColor !== null);
+  SUMMARY_BOARD.dataset.selected = String(selection.boardSize !== null);
 }

@@ -51,6 +51,9 @@ npm run preview -- --host 127.0.0.1
 Browsertests benötigen Chromium, Chrome oder Edge (optional CHROME_PATH). HTML-Validierung separat mit Nu Html Checker und Java. Die Testwerkzeuge gehören nicht zur ausgelieferten Anwendung.
 
 ## Dokumentation
+- [Karten erstellen und mischen](docs/learning-deck-de.md)
+- [TypeScript leichter verstehen](docs/learning-typescript-de.md)
+- [M2.5.5 TypeScript-Tests](docs/m2-5-5-typescript.md)
 - [Offizielle Checkliste](docs/memory-checklist.md)
 - [Anforderungsmatrix](docs/requirements.md)
 - [M2.3 Unterrichtsabgleich](docs/m2-3-curriculum.md)

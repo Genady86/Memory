@@ -15,7 +15,10 @@ function getCardLabel(card: MemoryCard): string {
   if (card.isMatched) {
     return `${PREFIX}: ${card.motif.label}, matched`;
   }
-  return card.isFlipped ? `${PREFIX}: ${card.motif.label}` : `${PREFIX}, covered`;
+  if (card.isFlipped) {
+    return `${PREFIX}: ${card.motif.label}`;
+  }
+  return `${PREFIX}, covered`;
 }
 
 /**
