@@ -64,7 +64,7 @@ try {
   await call('Network.setCacheDisabled', { cacheDisabled: true });
   const stage = process.argv[2];
   assert.ok(['before', 'after'].includes(stage));
-  const folder = 'docs/m2-6-1-home-screens';
+  const folder = 'docs/m2-7-home-screens';
   fs.mkdirSync(folder, { recursive: true });
   for (const [width, height, mobile] of [[1440,1024,false],[1920,1080,false],[1366,768,false],[390,844,true],[320,568,true],[568,320,true]]) {
     await call('Emulation.setDeviceMetricsOverride', { width,height,deviceScaleFactor:1,mobile });
@@ -120,7 +120,7 @@ try {
   }
   assert.deepEqual(report.errors,[]);
   report.passed=true;
-  fs.writeFileSync('docs/m2-6-1-home-'+stage+'.json',JSON.stringify(report,null,2)+'\n');
+  fs.writeFileSync('docs/m2-7-home-'+stage+'.json',JSON.stringify(report,null,2)+'\n');
 } finally {
   if(socket) socket.close();
   if(browser) browser.kill();

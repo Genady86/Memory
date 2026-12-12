@@ -202,7 +202,7 @@ try {
   }
   assert.deepEqual(report.errors,[]);
   report.passed=true;
-  fs.writeFileSync('docs/m2-6-4-deployment-report.json',JSON.stringify(report,null,2)+'\n');
+  fs.writeFileSync('docs/m2-7-deployment-report.json',JSON.stringify(report,null,2)+'\n');
 } finally {
   if (socket) socket.close();
   if (browser) browser.kill();

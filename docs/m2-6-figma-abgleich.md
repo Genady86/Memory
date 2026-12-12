@@ -27,3 +27,9 @@ PASS bezeichnet den getesteten Funktionsumfang, keine pixelgenaue Designfreigabe
 Originalquelle prüfen, Vorher-Zustand sichern, nur nachgewiesene Abweichung ändern, Build und Tests ausführen, Nachher-Screenshots und kurzen Bericht ablegen, Commit und Push. Historische Berichte bleiben an ihren vorhandenen Pfaden. Die zentrale [Testübersicht](test-reports/README.md) verlinkt alle relevanten Dateien, ohne sie zu duplizieren.
 
 [Abgabecheckliste](checkliste-memory.md) · [Originalanforderungen](memory-checklist.md)
+
+## M2.7 Abschlussprüfung
+
+[Prüfbericht](m2-7-final-review.md) · [Original-SVG-Pfade](m2-7-figma-assets.json) · [Home](m2-7-home-after.json) · [Settings](m2-7-settings-after.json) · [Board](m2-7-board-after.json) · [Ergebnis](m2-7-result-accessibility.json)
+
+Alle vier Bereiche erneut funktional geprüft; die fehlenden vollständigen Figma-Frames und Ergebnisgrafiken bleiben offen. Historische Berichte unverändert.

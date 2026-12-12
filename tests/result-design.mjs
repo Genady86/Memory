@@ -64,7 +64,7 @@ try {
   await call('Network.setCacheDisabled', { cacheDisabled: true });
   const size=process.argv[2];
   assert.ok(['4x4','4x6','6x6'].includes(size));
-  const folder='docs/m2-6-4-result-screens';
+  const folder='docs/m2-7-result-screens';
   fs.mkdirSync(folder,{recursive:true});
   const viewports=[[1440,1024,false],[1920,1080,false],[1366,768,false],[390,844,true],[320,568,true],[568,320,true]];
   const cases=[];
@@ -161,7 +161,7 @@ try {
   assert.equal(cases.length,12);
   assert.deepEqual(report.errors,[]);
   report.cases=cases;report.size=size;report.passed=true;
-  fs.writeFileSync('docs/m2-6-4-result-'+size+'.json',JSON.stringify(report,null,2)+'\n');
+  fs.writeFileSync('docs/m2-7-result-'+size+'.json',JSON.stringify(report,null,2)+'\n');
 } finally {
   if(socket)socket.close();
   if(browser)browser.kill();

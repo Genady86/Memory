@@ -2,7 +2,7 @@
 
 Responsives Memory-Spiel für zwei Personen am selben Gerät. Ausbildungsprojekt der Developer Akademie: HTML, Vanilla TypeScript, SCSS und Vite.
 
-**M2.6.4:** Ergebnisanzeigen, Quellenprüfung und funktionale Regression. Einzelbelege für bestimmte Browser-APIs und CSS-Details bleiben offen. Repository privat; keine öffentliche Auslieferung ohne Rechtefreigabe.
+**M2.7:** Finale technische Abgabeprüfung abgeschlossen (FUNCTIONAL PASS / SUBMISSION CONDITIONAL). Keine Abgabe- oder Veröffentlichungsfreigabe. Einzelbelege für bestimmte Browser-APIs und CSS-Details bleiben offen. Repository privat; keine öffentliche Auslieferung ohne Rechtefreigabe.
 
 ## Lokal starten
 ```bash
@@ -66,16 +66,26 @@ Die fünf User Stories sind funktional umgesetzt. Die vollständige visuelle Fig
 | M2.6.4 Ergebnis | [Report](docs/m2-6-4-result-design.md) | [Screenshots](docs/m2-6-4-result-screens/) |
 
 [Zentrale Figma-Übersicht](docs/m2-6-figma-abgleich.md) · [Testberichte](docs/test-reports/README.md) · [Dokumentation](docs/README.md)
-| Prüfung (M2.6.4) | Ergebnis |
+
+| Prüfung (M2.7) | Ergebnis |
 |---|---|
-| Unit-Tests | [27/27 bestanden](docs/m2-6-4-unit-tests.txt) |
-| Browser | [72 Konfigurationen, 12 Runden, 0 Fehler](docs/m2-6-4-browser-report.json) |
-| Settings | [6 Bildschirmgrößen × 4 Themes](docs/m2-6-2-settings-after.json) |
-| Spielfeld | [72 Design- und Funktionsfälle](docs/m2-6-3-board-after.json) |
-| Ergebnis | [36 Runden, 216 Layoutprüfungen](docs/m2-6-4-result-design.md) |
-| Code-Audit | [71 Funktionen, max. 14 Zeilen](docs/m2-6-4-code-audit.json) |
-| Build und lokales Deployment | [Bestanden, zwei URL-Pfade](docs/m2-6-4-deployment-report.json) |
-| npm audit | [0 gemeldete Schwachstellen](docs/m2-6-4-npm-audit.json) |
+| Unit-Tests | [27/27 bestanden](docs/m2-7-unit-tests.txt) |
+| Browser | [72 Konfigurationen, 12 Runden, 0 Fehler](docs/m2-7-browser-report.json) |
+| Settings | [6 Bildschirmgrößen × 4 Themes](docs/m2-7-settings-after.json) |
+| Spielfeld | [72 Design- und Funktionsfälle](docs/m2-7-board-after.json) |
+| Ergebnis | [36 Runden, 216 Layoutprüfungen](docs/m2-7-final-review.md) |
+| HTML | [0 Validator-Meldungen](docs/m2-7-html-validation.json) |
+| Ergebnis-Barrierefreiheit | [152 Textkontrast-/Layoutmessungen](docs/m2-7-result-accessibility.json) |
+| Originalpfade | [11 SVG-Pfad-/Füllfarbenvergleiche](docs/m2-7-figma-assets.json) |
+| Code-Audit | [71 Funktionen, max. 14 Zeilen](docs/m2-7-code-audit.json) |
+| Build und lokales Deployment | [Bestanden, zwei URL-Pfade](docs/m2-7-deployment-report.json) |
+| npm audit | [0 gemeldete Schwachstellen](docs/m2-7-npm-audit.json) |
+
+## Abgabevorbereitung
+
+[Finaler Prüfbericht](docs/m2-7-final-review.md) · [Meine persönliche Lernunterlage mit 20 Verständnisfragen](docs/m2-7-abgabevorbereitung.md)
+
+Vor der Abgabe: fehlende Figma-Frames und Unterrichtseinzelbelege, eigenes Code-Verständnis, physische Geräte und Screenreader, Rechtefreigabe und tatsächlicher Zielserver. Keine Veröffentlichung und kein Merge ohne separate Freigabe.
 
 ## Dokumentation
 - [Karten erstellen und mischen](docs/learning-deck-de.md)

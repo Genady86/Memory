@@ -31,3 +31,24 @@ Verzeichnisübersicht: Die Originalberichte bleiben an ihren bisherigen Pfaden, 
 - [Unit-Tests](../m2-6-4-unit-tests.txt)
 - [npm audit](../m2-6-4-npm-audit.json)
 - [Ergebnis 4x4](../m2-6-4-result-4x4.json) / [4x6](../m2-6-4-result-4x6.json) / [6x6](../m2-6-4-result-6x6.json)
+
+## M2.7 - Finale Abgabeprüfung
+
+| Prüfung | Nachweis |
+|---|---|
+| Gesamtergebnis | [Finaler Bericht](../m2-7-final-review.md) |
+| Unit | [27/27](../m2-7-unit-tests.txt) |
+| Browser | [72 Konfigurationen](../m2-7-browser-report.json) |
+| Code | [Code-Audit](../m2-7-code-audit.json) |
+| HTML | [Nu Html Checker](../m2-7-html-validation.json) |
+| Home | [Test](../m2-7-home-after.json) / [Bilder](../m2-7-home-screens/) |
+| Settings | [Test](../m2-7-settings-after.json) / [Bilder](../m2-7-settings-screens/) |
+| Board | [Test](../m2-7-board-after.json) / [Bilder](../m2-7-board-screens/) |
+| Ergebnis | [4x4](../m2-7-result-4x4.json) / [4x6](../m2-7-result-4x6.json) / [6x6](../m2-7-result-6x6.json) / [Bilder](../m2-7-result-screens/) |
+| Ergebnis-A11y | [152 Messungen](../m2-7-result-accessibility.json) |
+| Figma | [11 Originalpfade](../m2-7-figma-assets.json) |
+| Deployment | [Zwei lokale Pfade](../m2-7-deployment-report.json) |
+| npm audit | [0 gemeldete Schwachstellen](../m2-7-npm-audit.json) |
+| Weitere Browserbilder | [Screenshots](../m2-7-screens/) |
+
+[Persönliche Abgabevorbereitung](../m2-7-abgabevorbereitung.md)
