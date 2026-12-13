@@ -2,6 +2,7 @@ import { BOARD_LABELS, DEFAULT_PREVIEW_THEME, PLAYER_LABELS, THEME_LABELS } from
 import { requireElement } from '../dom';
 import type { SettingsSelection, Theme } from '../types/settings';
 
+const SETTINGS_SCREEN: HTMLElement = requireElement('settings-screen');
 const PREVIEW: HTMLElement = requireElement('theme-preview');
 const PREVIEW_TITLE: HTMLElement = requireElement('preview-title');
 const PREVIEW_PLAYER: HTMLElement = requireElement('preview-player');
@@ -32,6 +33,7 @@ function showThemeArtwork(theme: Theme): void {
  */
 export function updatePreview(selection: SettingsSelection): void {
   const THEME: Theme = selection.theme === null ? DEFAULT_PREVIEW_THEME : selection.theme;
+  SETTINGS_SCREEN.dataset.theme = selection.theme === null ? '' : selection.theme;
   PREVIEW.dataset.theme = THEME;
   PREVIEW_TITLE.textContent = THEME_LABELS[THEME];
   PREVIEW_PLAYER.textContent = selection.playerColor ? PLAYER_LABELS[selection.playerColor] : 'Player';

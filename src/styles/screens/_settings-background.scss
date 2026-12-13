@@ -1,0 +1,64 @@
+// Decorative backgrounds stay behind the existing settings layout.
+.settings-screen {
+  position: relative;
+  isolation: isolate;
+}
+
+.settings-background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+
+  &__image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 450ms ease;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #fff5, #fff 11%, #fffffff0 47%, #fff8 66%, #fff1);
+    opacity: 0;
+    transition: opacity 450ms ease;
+  }
+}
+
+// The same theme value controls both the illustration and the preview.
+.settings-screen[data-theme='code-vibes'] [data-background='code-vibes'],
+.settings-screen[data-theme='games'] [data-background='games'],
+.settings-screen[data-theme='da-projects'] [data-background='da-projects'],
+.settings-screen[data-theme='food'] [data-background='food'],
+.settings-screen[data-theme]:not([data-theme='']) .settings-background::after {
+  opacity: 1;
+}
+
+@media (max-width: 700px) {
+  .settings-background__image {
+    object-position: right center;
+  }
+
+  .settings-background::after {
+    background: #ffffffd6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .settings-background__image,
+  .settings-background::after {
+    transition: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .settings-background {
+    display: none;
+  }
+}

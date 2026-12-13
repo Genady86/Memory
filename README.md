@@ -34,3 +34,7 @@ npm run dev
 ## Design
 
 Die Gestaltung orientiert sich an der Figma-Vorlage der Developer Akademie. Bei der Entwicklung wurde KI-Unterstützung eingesetzt.
+
+Extra: In den Settings wechselt der Hintergrund passend zum gewählten Theme.
+
+[Schritt-für-Schritt-Aufbau](docs/aufbauplan.md)
