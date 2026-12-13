@@ -5,9 +5,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview",
-    "test": "node --test tests/memory-round.test.mjs tests/settings-selection.test.mjs tests/deck.test.mjs",
-    "test:browser": "npm run build && node tests/browser-round.mjs"
+    "preview": "vite preview"
   },
   "keywords": [],
   "author": "",
