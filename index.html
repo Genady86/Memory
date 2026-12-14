@@ -138,11 +138,11 @@
           <p id="round-status" class="game-screen__hint" role="status" aria-live="polite" aria-atomic="true"></p>
         </div>
         <dialog id="exit-dialog" class="exit-dialog" aria-labelledby="exit-title" aria-describedby="exit-description">
-          <h2 id="exit-title">Exit game?</h2>
-          <p id="exit-description">Your current game progress will be lost.</p>
+          <h2 id="exit-title">Are you sure you want to quit the game?</h2>
+          <p id="exit-description" class="visually-hidden">Your current game progress will be lost.</p>
           <div class="exit-dialog__actions">
-            <button id="cancel-exit-button" class="exit-dialog__button" type="button">No, back to game</button>
-            <button id="confirm-exit-button" class="exit-dialog__button exit-dialog__button--confirm" type="button">Yes, quit game</button>
+            <button id="cancel-exit-button" class="exit-dialog__button" type="button"><span class="exit-dialog__short">Back to game</span><span class="exit-dialog__long">No, back to game</span></button>
+            <button id="confirm-exit-button" class="exit-dialog__button exit-dialog__button--confirm" type="button"><span class="exit-dialog__short">Exit game</span><span class="exit-dialog__long">Yes, quit game</span></button>
           </div>
         </dialog>
       </section>
@@ -156,23 +156,9 @@
             <p class="result-screen__lead">The winner is</p>
             <p class="result-screen__draw-lead">It's a</p>
             <h2 id="result-outcome" class="result-screen__outcome">Round result</h2>
-            <svg class="result-screen__symbol result-screen__pawn" viewBox="0 0 100 125" aria-hidden="true">
-              <g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="50" cy="24" r="20"/>
-                <path d="M37 45h26l8 13H29z M39 60h22c0 26 9 37 22 46v8H17v-8c13-9 22-20 22-46z M12 115h76v8H12z"/>
-              </g>
-            </svg>
-            <svg class="result-screen__symbol result-screen__trophy" viewBox="0 0 100 125" aria-hidden="true">
-              <path d="M25 14H8v14c0 20 9 31 25 32M75 14h17v14c0 20-9 31-25 32" fill="none" stroke="#e6ab17" stroke-width="6"/>
-              <path d="M23 7h54v32c0 22-12 37-27 37S23 61 23 39z" fill="#ffd447" stroke="#e6ab17" stroke-width="3"/>
-              <path d="M46 74h8v28h-8z M32 101h36l7 10H25z" fill="#e6ab17"/>
-              <rect x="22" y="111" width="56" height="10" rx="3" fill="#303131"/>
-              <path d="m50 17 4 10 11 1-8 7 2 11-9-6-9 6 2-11-8-7 11-1z" fill="#fff5c3"/>
-            </svg>
-            <svg class="result-screen__symbol result-screen__scale" viewBox="0 0 100 125" aria-hidden="true">
-              <path d="M50 12v96M12 30h76M25 30 9 68h32L25 30ZM75 30 59 68h32L75 30ZM22 114h56" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M9 68a16 16 0 0 0 32 0M59 68a16 16 0 0 0 32 0" fill="currentColor"/>
-            </svg>
+            <span class="result-screen__symbol result-screen__pawn" aria-hidden="true"></span>
+            <span class="result-screen__symbol result-screen__trophy" aria-hidden="true"></span>
+            <span class="result-screen__symbol result-screen__scale" aria-hidden="true"></span>
           </div>
           <div class="result-screen__score" role="group" aria-label="Final score">
             <p class="result-screen__score-label">Final score</p>
@@ -183,7 +169,7 @@
           </div>
           <div class="result-screen__actions">
             <button id="show-result-button" class="result-screen__button" type="button">Show result</button>
-            <button id="result-home-button" class="result-screen__button" type="button">Back to start</button>
+            <button id="result-home-button" class="result-screen__button" type="button"><span class="result-home-long">Back to start</span><span class="result-home-short">Home</span></button>
           </div>
         </div>
       </section>

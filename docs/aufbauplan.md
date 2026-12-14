@@ -240,11 +240,11 @@ Die Ergebnisansichten orientieren sich an der Figma-Gesamtübersicht. Die Farben
 | DA Projects | Petrolblau, korallfarbene Überschrift | Petrolblau | Konturfigur / Waage |
 | Food | Orange | Hellgrau | Konturfigur / Waage |
 
-Die SVG-Symbole stehen direkt in index.html. In screens/_result-screen.scss wählen CSS-Selektoren mit data-theme, data-stage und data-outcome die Farben und das richtige Symbol. Die Spielregeln und die TypeScript-Auswertung bleiben unverändert. Der Endstand bleibt auch nach der Gewinneranzeige sichtbar. Bei Unentschieden erscheint "It's a DRAW". Der breite Code-Vibes-Hintergrund nutzt die vorhandene Widescreen-Konfetti-Grafik.
+Die originalen Gewinner- und Draw-Grafiken sind aus den bereitgestellten Figma-SVG-Frames extrahiert und liegen in public/assets/results/figma/. Das HTML enthält semantische Bedienelemente und dekorative Symbol-Container. In screens/_result-screen.scss wählen CSS-Selektoren mit data-theme, data-stage und data-outcome die Farben und das richtige Symbol. Die Spielregeln und die TypeScript-Auswertung bleiben unverändert. Der Endstand erscheint wie im Figma-Game-Over-Frame. Auf der Winner- oder Draw-Ansicht bleibt er für Screenreader verfügbar. Bei Unentschieden erscheint "It's a DRAW". Der originale Konfetti-Ausschnitt bleibt zentriert und wird ab 1440 px in einer bis zu 1440 px breiten Fläche dargestellt. Der Inhalt bleibt dabei gleich breit.
 
 Die vier vollständigen Game-Over-Originalframes (1440 x 1024) legen die Hintergrund- und Überschriftenfarben sowie die Maße der Punktestandboxen fest. Code Vibes: 323 x 62 px; Games: 222 x 66 px; DA Projects und Food: 220 x 76 px. Bei Code Vibes steht Blau links, bei den anderen Themes Orange. Das kleine Spielfigur-Symbol in score-pawn.svg stammt aus dem bereitgestellten DA-Projects-Original. Die Punktestände werden weiterhin dynamisch über die vorhandenen TypeScript-Funktionen angezeigt.
 
-Die Schriftgestaltung wurde mit HTML und SCSS nachgebildet. Für die Lesbarkeit bleiben die Punktestandfarben teilweise dunkler; Food erhält einen leichten Schatten hinter der weißen Schrift. Show result bleibt als zusätzlicher Bedienbutton erhalten. Für Winner, Draw und Widescreen fehlen weiterhin die vollständigen Originalframes.
+Die Schriftgestaltung wurde mit HTML und SCSS nachgebildet. Für die Lesbarkeit bleiben die Punktestandfarben teilweise dunkler; Food erhält einen leichten Schatten hinter der weißen Schrift. Show result bleibt als zusätzlicher Bedienbutton erhalten. Die Winner- und Draw-Originalframes liegen nun für alle vier Themes vor. Die Schriftgrößen und Abstände wurden daran angepasst. Die Widescreen-Regel folgt dem gelieferten Designhinweis; ein separater vollständiger Widescreen-Frame liegt nicht vor.
 
 ## 11. SCSS-Struktur und Coding Conventions
 
@@ -305,3 +305,8 @@ Ich sollte diese Fragen anhand meines Quellcodes selbst erklären können:
 10. Welche Teile sind Figma-Vorgabe und welche meine zusätzlichen Gestaltungsideen?
 
 Die Dokumentation und die neuen Hintergrundgrafiken entstanden mit KI-Unterstützung. Die eigene Erklärung und das praktische Durchspielen bleiben Teil meiner Lernarbeit.
+
+
+### Exit-Dialog und Auswahl
+
+Die vier originalen Exit-Dialoge geben Hintergrundfarben, Maße, Beschriftungen und Button-Stile vor. Der native HTML-Dialog und seine bestehende TypeScript-Steuerung bleiben erhalten. Für bessere Lesbarkeit sind einzelne Button-Textfarben bewusst dunkler als in Figma. Die Radio-Buttons bleiben exklusiv pro Gruppe; ihre ausgewählten Labels werden über eine kurze SCSS-Animation aktualisiert. Reduced Motion deaktiviert diese Bewegung.

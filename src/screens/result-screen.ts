@@ -35,7 +35,7 @@ export function hideResult(): void {
   delete SCREEN.dataset.stage;
 }
 
-/** Reveals the winner or draw, keeping the final score visible. */
+/** Reveals the winner or draw after the final score. */
 function revealResult(): void {
   cancelTimer();
   if (SCREEN.hidden || SCREEN.dataset.stage !== 'game-over') {

@@ -196,9 +196,9 @@
     top: 0;
     left: 50%;
     width: min(100%, 990px);
-    height: 190px;
+    height: 210px;
     transform: translateX(-50%);
-    background: url('/assets/results/confetti.svg') center top / 100% auto no-repeat;
+    background: url('/assets/results/figma/confetti.svg') center top / 100% auto no-repeat;
     animation: confetti-in 900ms ease-out both;
   }
 }
@@ -211,8 +211,8 @@
 @media (min-width: 1440px) {
   .result-confetti__strip {
     width: min(100%, 1440px);
-    height: 240px;
-    background-image: url('/assets/results/confetti-wide.svg');
+    height: 300px;
+    background-image: url('/assets/results/figma/confetti.svg');
   }
 }
 
@@ -389,5 +389,207 @@
   .result-screen[data-stage='game-over'][data-theme='code-vibes'] {
     .result-screen__points { font-size: 16px; gap: 8px; }
     .result-screen__blue::before, .result-screen__orange::before { width: 16px; height: 14px; }
+  }
+}
+
+// Original winner and draw artwork from the supplied Figma frames.
+.result-screen[data-stage='outcome'] {
+  --art-width: 200px;
+  --art-ratio: 200 / 250;
+  --winner-art: url('/assets/results/figma/code-vibes-blue.svg');
+  --draw-art: url('/assets/results/figma/code-vibes-draw.svg');
+  --outcome-top: 318px;
+  --lead-size: 40px;
+  --lead-line: 48px;
+  --outcome-size: 60px;
+  --outcome-line: 72px;
+  --title-gap: 13px;
+  --art-gap: 64px;
+  --home-gap: 64px;
+  --home-width: 203px;
+  --home-height: 61px;
+  --home-font-size: 24px;
+  --home-bg: #86e9d633;
+  --home-text: #fff;
+  --home-border: #4dd5bc;
+  --home-radius: 0px;
+
+  .result-screen__content { gap: 0; width: min(100%, 990.5px); }
+  .result-screen__details { width: 100%; gap: 12px; }
+  .result-screen__lead, .result-screen__draw-lead { font-size: clamp(16px, 2.8vw, var(--lead-size)); }
+  .result-screen__outcome { font-size: clamp(28px, 5vw, var(--outcome-size)); }
+  .result-screen__symbol {
+    width: min(100%, clamp(90px, 28vw, var(--art-width)));
+    aspect-ratio: var(--art-ratio);
+    height: auto;
+    padding: 0;
+    background: var(--winner-art) center / contain no-repeat;
+  }
+  .result-screen__scale { background-image: var(--draw-art); }
+  .result-screen__score {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .result-screen__actions { width: 100%; margin-top: 24px; }
+  #result-home-button {
+    width: var(--home-width);
+    max-width: 100%;
+    min-width: 0;
+    min-height: var(--home-height);
+    padding: 6px 12px;
+    border: 1px solid var(--home-border);
+    border-radius: var(--home-radius);
+    background: var(--home-bg);
+    color: var(--home-text);
+    font-size: var(--home-font-size);
+  }
+  .result-home-short { display: none; }
+
+  &[data-outcome='orange'] { --winner-art: url('/assets/results/figma/code-vibes-orange.svg'); }
+  &[data-theme='code-vibes'][data-outcome='blue'] .result-screen__outcome { color: #2bb1ff; text-transform: uppercase; }
+  &[data-theme='code-vibes'][data-outcome='orange'] .result-screen__outcome { color: #f58e39; text-transform: uppercase; }
+
+  &[data-outcome='draw'] {
+    --art-width: 354px;
+    --art-ratio: 354 / 284;
+    --outcome-top: 225px;
+    --lead-size: 32px;
+    --lead-line: 40px;
+    --outcome-size: 128px;
+    --outcome-line: 140px;
+    --title-gap: 4px;
+    --art-gap: 12px;
+    --home-gap: 58px;
+  }
+
+  &:not([data-theme='code-vibes']) {
+    --home-font-size: 20px;
+    .result-home-long { display: none; }
+    .result-home-short { display: inline; }
+  }
+
+  &[data-theme='games'] {
+    --winner-art: url('/assets/results/figma/games-trophy.svg');
+    --draw-art: url('/assets/results/figma/games-draw.svg');
+    --art-width: 288px;
+    --art-ratio: 288 / 344;
+    --outcome-top: 190px;
+    --lead-size: 32px;
+    --lead-line: 34px;
+    --outcome-size: 70px;
+    --outcome-line: 78px;
+    --title-gap: 16px;
+    --art-gap: 56px;
+    --home-gap: 65px;
+    --home-width: 107px;
+    --home-height: 49px;
+    --home-bg: #ed1b7614;
+    --home-border: #e71c4f;
+    --home-radius: 10px;
+
+    &[data-outcome='blue'] .result-screen__outcome { color: #2298db; }
+    &[data-outcome='orange'] .result-screen__outcome { color: #ea6900; }
+    &[data-outcome='draw'] {
+      --art-width: 352px;
+      --art-ratio: 352 / 282;
+      --outcome-top: 218px;
+      --outcome-size: 128px;
+      --outcome-line: 132px;
+      --title-gap: 28px;
+      --art-gap: 6px;
+      --home-gap: 60px;
+      .result-screen__outcome { color: #ed1b76; }
+    }
+  }
+
+  &[data-theme='da-projects'] {
+    --winner-art: url('/assets/results/figma/da-projects-blue.svg');
+    --draw-art: url('/assets/results/figma/da-projects-draw.svg');
+    --art-width: 212px;
+    --art-ratio: 212 / 262;
+    --outcome-top: 190px;
+    --lead-size: 40px;
+    --lead-line: 48px;
+    --outcome-size: 80px;
+    --outcome-line: 96px;
+    --title-gap: 8px;
+    --art-gap: 49px;
+    --home-gap: 58px;
+    --home-width: 96px;
+    --home-height: 48px;
+    --home-bg: #bfe5f2;
+    --home-text: #164b60;
+    --home-border: #bfe5f2;
+    --home-radius: 10px;
+
+    &[data-outcome='orange'] { --winner-art: url('/assets/results/figma/da-projects-orange.svg'); }
+    &[data-outcome='draw'] {
+      --art-width: 363px;
+      --art-ratio: 363 / 290;
+      --outcome-size: 128px;
+      --outcome-line: 134px;
+      --title-gap: 12px;
+      --art-gap: 15px;
+      --home-gap: 54px;
+      .result-screen__outcome { color: #fd5b4f; }
+    }
+  }
+
+  &[data-theme='food'] {
+    --winner-art: url('/assets/results/figma/food-blue.svg');
+    --draw-art: url('/assets/results/figma/food-draw.svg');
+    --art-width: 260px;
+    --art-ratio: 260 / 298;
+    --outcome-top: 200px;
+    --lead-size: 40px;
+    --lead-line: 48px;
+    --outcome-size: 80px;
+    --outcome-line: 96px;
+    --title-gap: 8px;
+    --art-gap: 65px;
+    --home-gap: 64px;
+    --home-width: 97px;
+    --home-height: 45px;
+    --home-bg: #f3832d;
+    --home-text: #442005;
+    --home-border: #f3832d;
+    --home-radius: 10px;
+    .result-screen__outcome { color: #a45212; font-weight: 400; }
+
+    &[data-outcome='orange'] { --winner-art: url('/assets/results/figma/food-orange.svg'); }
+    &[data-outcome='draw'] {
+      --art-width: 311px;
+      --art-ratio: 311 / 285;
+      --outcome-top: 190px;
+      --outcome-size: 128px;
+      --outcome-line: 140px;
+      --title-gap: 42px;
+      --art-gap: 24px;
+      --home-gap: 64px;
+      .result-screen__outcome { color: #a45212; }
+    }
+  }
+}
+
+@media (min-width: 1000px) and (min-height: 850px) {
+  .result-screen[data-stage='outcome'] {
+    align-items: start;
+    padding-top: clamp(24px, calc(var(--outcome-top) - (1024px - 100vh) / 2), var(--outcome-top));
+    .result-screen__details { gap: 0; }
+    .result-screen__lead, .result-screen__draw-lead { font-size: var(--lead-size); line-height: var(--lead-line); }
+    .result-screen__outcome { margin-top: var(--title-gap); font-size: var(--outcome-size); line-height: var(--outcome-line); }
+    .result-screen__symbol { width: var(--art-width); margin-top: var(--art-gap); }
+    .result-screen__actions { margin-top: var(--home-gap); }
+  }
+}
+
+@media (max-width: 600px) {
+  .result-screen[data-stage='outcome'] {
+    .result-screen__symbol { width: min(100%, clamp(90px, 40vw, var(--art-width))); }
+    .result-screen__outcome { font-size: clamp(26px, 7vw, 40px); }
   }
 }
