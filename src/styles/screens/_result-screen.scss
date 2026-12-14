@@ -226,3 +226,168 @@
 @media (prefers-reduced-motion: reduce) {
   .result-confetti__strip { animation: none; }
 }
+
+// Game-over measurements from the supplied 1440 x 1024 Figma exports.
+.result-screen[data-stage='game-over'] {
+  --over-title-size: 190px;
+  --over-title-weight: 700;
+  --over-title-color: #4dd5bc;
+  --over-score-width: 323px;
+  --over-score-height: 62px;
+  --over-score-gap: 24px;
+  --over-label-size: 26px;
+  --over-number-size: 24px;
+  --over-top: 26vh;
+  --over-gap: 8.5vh;
+  align-items: start;
+  padding-top: clamp(24px, var(--over-top), 304px);
+
+  .result-screen__content {
+    width: min(100%, 1100px);
+    gap: 0;
+  }
+
+  .result-screen__title {
+    display: grid;
+    place-items: center;
+    min-height: clamp(90px, 20vh, 205px);
+    font-size: clamp(32px, 13.5vw, var(--over-title-size));
+    font-weight: var(--over-title-weight);
+    line-height: 1.05;
+    color: var(--over-title-color);
+    text-shadow: 2px -1px #fff;
+  }
+
+  .result-screen__score {
+    width: min(100%, var(--over-score-width));
+    gap: var(--over-score-gap);
+    margin-top: clamp(24px, var(--over-gap), 110px);
+    font-size: var(--over-label-size);
+    line-height: 1;
+  }
+
+  .result-screen__score-label { white-space: nowrap; }
+
+  .result-screen__points {
+    width: 100%;
+    min-height: var(--over-score-height);
+    padding: 8px 12px;
+    flex-wrap: nowrap;
+    gap: 16px;
+    font-size: var(--over-number-size);
+  }
+
+  .result-screen__blue, .result-screen__orange {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    &::before {
+      content: '';
+      width: 24px;
+      height: 20px;
+      flex-shrink: 0;
+      background: currentColor;
+      clip-path: polygon(0 0, 68% 0, 100% 50%, 68% 100%, 0 100%);
+      border-radius: 2px;
+    }
+  }
+
+  .result-screen__blue::before { background: #2bb1ff; }
+  .result-screen__orange::before { background: #f58e39; }
+  .result-screen__actions { margin-top: 16px; }
+}
+
+.result-screen[data-stage='game-over']:not([data-theme='code-vibes']) {
+  --over-score-width: 220px;
+  --over-score-height: 76px;
+  --over-label-size: 40px;
+  --over-number-size: 38px;
+  --result-panel: #fff;
+  --result-blue: #075b8d;
+  --result-orange: #963b00;
+
+  .result-screen__title { text-shadow: none; }
+  .result-screen__points { gap: 28px; }
+  .result-screen__orange { order: -1; }
+
+  .result-screen__score-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .result-screen__blue::before, .result-screen__orange::before {
+    width: 24px;
+    height: 30px;
+    border-radius: 0;
+    clip-path: none;
+    mask: url('/assets/results/score-pawn.svg') center / contain no-repeat;
+  }
+
+  .result-screen__blue::before { background: #097fc5; }
+  .result-screen__orange::before { background: #ea6900; }
+  .result-screen__button { color: #164b60; }
+}
+
+.result-screen[data-stage='game-over'][data-theme='code-vibes'] {
+  --result-panel: rgba(134, 233, 214, 0.2);
+}
+
+.result-screen[data-stage='game-over'][data-theme='games'] {
+  --over-title-size: 124px;
+  --over-title-weight: 800;
+  --over-gap: 8.1vh;
+  --over-title-color: #ed1b76;
+  --over-score-width: 222px;
+  --over-score-height: 66px;
+  --over-label-size: 28px;
+  --over-number-size: 40px;
+  --over-score-gap: 22px;
+
+  .result-screen__title { letter-spacing: 5px; }
+}
+
+.result-screen[data-stage='game-over'][data-theme='da-projects'] {
+  --over-title-size: 130px;
+  --over-title-color: #fd5b4f;
+  --over-gap: 8.4vh;
+  --over-score-gap: 16px;
+
+  .result-screen__title { text-shadow: 0 4px 3px #0003; }
+}
+
+.result-screen[data-stage='game-over'][data-theme='food'] {
+  --over-title-size: 127px;
+  --over-title-weight: 400;
+  --over-title-color: #fff;
+  --over-top: 29vh;
+  --over-gap: 9.6vh;
+  --over-score-gap: 16px;
+
+  // Preserve the white Figma lettering with a dark edge for legibility.
+  .result-screen__title, .result-screen__score-label {
+    color: #fff;
+    text-shadow: 0 1px 2px #442005, 0 0 2px #442005;
+  }
+}
+
+@media (max-width: 600px), (max-height: 650px) {
+  .result-screen[data-stage='game-over'] {
+    padding-top: clamp(24px, 13vh, 100px);
+
+    .result-screen__title { min-height: 80px; font-size: clamp(28px, 9.5vw, 72px); letter-spacing: 0; }
+    .result-screen__score { margin-top: 24px; gap: 12px; font-size: 20px; }
+    .result-screen__points { min-height: 48px; gap: 12px; font-size: 22px; }
+  }
+}
+
+@media (max-width: 380px) {
+  .result-screen[data-stage='game-over'][data-theme='code-vibes'] {
+    .result-screen__points { font-size: 16px; gap: 8px; }
+    .result-screen__blue::before, .result-screen__orange::before { width: 16px; height: 14px; }
+  }
+}

@@ -242,7 +242,9 @@ Die Ergebnisansichten orientieren sich an der Figma-Gesamtübersicht. Die Farben
 
 Die SVG-Symbole stehen direkt in index.html. In screens/_result-screen.scss wählen CSS-Selektoren mit data-theme, data-stage und data-outcome die Farben und das richtige Symbol. Die Spielregeln und die TypeScript-Auswertung bleiben unverändert. Der Endstand bleibt auch nach der Gewinneranzeige sichtbar. Bei Unentschieden erscheint "It's a DRAW". Der breite Code-Vibes-Hintergrund nutzt die vorhandene Widescreen-Konfetti-Grafik.
 
-Die Hintergrundfarben wurden aus der Figma-Übersicht übernommen. Einzelne Textfarben wurden für bessere Lesbarkeit angepasst; die SVG-Symbole sind eigene Nachbildungen. Die vollständigen Originalframes werden für einen pixelgenauen Abgleich weiterhin benötigt.
+Die vier vollständigen Game-Over-Originalframes (1440 x 1024) legen die Hintergrund- und Überschriftenfarben sowie die Maße der Punktestandboxen fest. Code Vibes: 323 x 62 px; Games: 222 x 66 px; DA Projects und Food: 220 x 76 px. Bei Code Vibes steht Blau links, bei den anderen Themes Orange. Das kleine Spielfigur-Symbol in score-pawn.svg stammt aus dem bereitgestellten DA-Projects-Original. Die Punktestände werden weiterhin dynamisch über die vorhandenen TypeScript-Funktionen angezeigt.
+
+Die Schriftgestaltung wurde mit HTML und SCSS nachgebildet. Für die Lesbarkeit bleiben die Punktestandfarben teilweise dunkler; Food erhält einen leichten Schatten hinter der weißen Schrift. Show result bleibt als zusätzlicher Bedienbutton erhalten. Für Winner, Draw und Widescreen fehlen weiterhin die vollständigen Originalframes.
 
 ## 11. SCSS-Struktur und Coding Conventions
 
