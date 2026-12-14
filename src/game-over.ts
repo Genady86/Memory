@@ -1,19 +1,17 @@
-import { PLAYER_LABELS } from '../config/themes';
-import { requireElement, requireButton } from '../dom';
-import type { RoundState } from '../game/memory-round';
-import type { Theme } from '../types/settings';
+import { PLAYER_LABELS } from './themes';
+import type { RoundState, Theme } from './types';
 import { closeExitDialog } from './exit-dialog';
 
-const SCREEN: HTMLElement = requireElement('result-screen');
-const GAME: HTMLElement = requireElement('game-screen');
-const TITLE: HTMLElement = requireElement('result-title');
-const OUTCOME: HTMLElement = requireElement('result-outcome');
-const BLUE: HTMLElement = requireElement('result-blue-score');
-const ORANGE: HTMLElement = requireElement('result-orange-score');
-const DETAILS: HTMLElement = requireElement('result-details');
-const CONTINUE: HTMLButtonElement = requireButton('show-result-button');
-const BACK: HTMLButtonElement = requireButton('result-home-button');
-const CONFETTI: HTMLElement = requireElement('result-confetti');
+const SCREEN: HTMLElement = document.getElementById('result-screen') as HTMLElement;
+const GAME: HTMLElement = document.getElementById('game-screen') as HTMLElement;
+const TITLE: HTMLElement = document.getElementById('result-title') as HTMLElement;
+const OUTCOME: HTMLElement = document.getElementById('result-outcome') as HTMLElement;
+const BLUE: HTMLElement = document.getElementById('result-blue-score') as HTMLElement;
+const ORANGE: HTMLElement = document.getElementById('result-orange-score') as HTMLElement;
+const DETAILS: HTMLElement = document.getElementById('result-details') as HTMLElement;
+const CONTINUE: HTMLButtonElement = document.getElementById('show-result-button') as HTMLButtonElement;
+const BACK: HTMLButtonElement = document.getElementById('result-home-button') as HTMLButtonElement;
+const CONFETTI: HTMLElement = document.getElementById('result-confetti') as HTMLElement;
 const RESULT_DELAY: number = 1600;
 
 let timer: number | null = null;

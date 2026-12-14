@@ -1,6 +1,5 @@
 import './styles/style.scss';
-import { initHomeScreen } from './screens/home-screen';
-import { initSettingsScreen } from './screens/settings-screen';
+import { initHomeScreen, initSettingsScreen } from './settings';
 
 initHomeScreen();
 initSettingsScreen();

@@ -5,6 +5,3 @@ dist/
 *.log
 .DS_Store
 Thumbs.db
-
-# Unpacked duplicate of the preserved original archive
-/docs/figma-source/export/

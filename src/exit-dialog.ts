@@ -1,9 +1,7 @@
-import { requireButton, requireDialog } from '../dom';
-
-const DIALOG: HTMLDialogElement = requireDialog('exit-dialog');
-const EXIT: HTMLButtonElement = requireButton('return-settings-button');
-const CANCEL: HTMLButtonElement = requireButton('cancel-exit-button');
-const CONFIRM: HTMLButtonElement = requireButton('confirm-exit-button');
+const DIALOG: HTMLDialogElement = document.getElementById('exit-dialog') as HTMLDialogElement;
+const EXIT: HTMLButtonElement = document.getElementById('return-settings-button') as HTMLButtonElement;
+const CANCEL: HTMLButtonElement = document.getElementById('cancel-exit-button') as HTMLButtonElement;
+const CONFIRM: HTMLButtonElement = document.getElementById('confirm-exit-button') as HTMLButtonElement;
 
 /** Opens the exit confirmation without changing the round. */
 function openExitDialog(): void {

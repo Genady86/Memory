@@ -1,4 +1,4 @@
-import type { Theme } from '../types/settings';
+import type { Theme } from './types';
 
 export const DEFAULT_PREVIEW_THEME: Theme = 'code-vibes';
 
