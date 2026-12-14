@@ -1,3 +1,4 @@
+@use '../abstracts/functions' as fct;
 @use '../abstracts/variables' as *;
 
 .game-screen {
@@ -69,17 +70,17 @@
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    gap: 12px;
+    gap: fct.px-to-rem(12);
     margin-bottom: clamp(24px, 5vw, 76px);
-    font-size: clamp(12px, 1.67vw, 24px);
+    font-size: clamp(fct.px-to-rem(12), 1.67vw, fct.px-to-rem(24));
   }
 
   &__scores, &__current {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 12px;
-    padding: 10px 16px;
+    gap: fct.px-to-rem(12);
+    padding: fct.px-to-rem(10) fct.px-to-rem(16);
     background: var(--game-panel);
   }
 
@@ -93,8 +94,8 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
-    padding: 8px 12px;
+    gap: fct.px-to-rem(8);
+    padding: fct.px-to-rem(8) fct.px-to-rem(12);
 
     &::before {
       content: '';
@@ -114,8 +115,8 @@
 
   &__hint {
     text-align: center;
-    font-size: 13px;
-    margin: 20px 0 0;
+    font-size: fct.px-to-rem(13);
+    margin: fct.px-to-rem(20) 0 0;
   }
 }
 
@@ -153,7 +154,7 @@
 
 @media (max-width: 600px) {
   .game-screen__header { justify-content: center; margin-bottom: 24px; }
-  .game-screen__scores, .game-screen__current { padding: 8px; }
+  .game-screen__scores, .game-screen__current { padding: fct.px-to-rem(8); }
   .memory-board { --board-gap: 6px; }
   .memory-board[data-size='6x6'] { --board-gap: 4px; }
 }

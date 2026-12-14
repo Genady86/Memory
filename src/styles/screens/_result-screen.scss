@@ -1,3 +1,4 @@
+@use '../abstracts/functions' as fct;
 // Result colors follow the four Figma themes.
 @use '../abstracts/mixins' as mix;
 
@@ -151,13 +152,13 @@
   &__button {
     min-height: 44px;
     min-width: min(160px, 100%);
-    padding: 10px 16px;
+    padding: fct.px-to-rem(10) fct.px-to-rem(16);
     border: 1px solid var(--result-accent);
     border-radius: var(--result-radius);
     background: var(--result-panel);
     color: var(--result-text);
     font: inherit;
-    font-size: clamp(14px, 1.4vw, 20px);
+    font-size: clamp(fct.px-to-rem(14), 1.4vw, fct.px-to-rem(20));
     font-weight: 700;
     cursor: pointer;
 
@@ -392,7 +393,7 @@
   --home-gap: 64px;
   --home-width: 203px;
   --home-height: 61px;
-  --home-font-size: 24px;
+  --home-font-size: #{fct.px-to-rem(24)};
   --home-bg: #86e9d633;
   --home-text: #fff;
   --home-border: #4dd5bc;
@@ -415,7 +416,7 @@
     max-width: 100%;
     min-width: 0;
     min-height: var(--home-height);
-    padding: 6px 12px;
+    padding: fct.px-to-rem(6) fct.px-to-rem(12);
     border: 1px solid var(--home-border);
     border-radius: var(--home-radius);
     background: var(--home-bg);
@@ -442,7 +443,7 @@
   }
 
   &:not([data-theme='code-vibes']) {
-    --home-font-size: 20px;
+    --home-font-size: #{fct.px-to-rem(20)};
     .result-home-long { display: none; }
     .result-home-short { display: inline; }
   }

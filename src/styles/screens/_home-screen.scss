@@ -1,3 +1,4 @@
+@use '../abstracts/functions' as fct;
 @use '../abstracts/mixins' as mix;
 
 @use '../abstracts/variables' as *;
@@ -26,7 +27,7 @@
       font-family: $font-settings;
       line-height: 1.125;
       text-align: left;
-      font-size: clamp(20px, 3.334vw, 48px);
+      font-size: clamp(fct.px-to-rem(20), 3.334vw, fct.px-to-rem(48));
     }
 
     h1 {
@@ -82,7 +83,7 @@
 }
 
 @media (max-width: 600px) {
-  .home-screen { padding: 16px; }
+  .home-screen { padding: fct.px-to-rem(16); }
   .home-screen__content { align-items: center; text-align: center; }
   .home-screen__content .play-button {
     min-height: 64px;
