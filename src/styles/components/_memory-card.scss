@@ -68,3 +68,25 @@
   background: #f0fbff;
   box-shadow: inset 0 0 0 2px #1e7594;
 }
+
+// Hover feedback for selectable, covered cards only.
+@media (hover: hover) and (pointer: fine) {
+  .memory-card {
+    transition: transform 180ms ease, box-shadow 180ms ease;
+
+    &[aria-disabled='false']:not(.is-flipped):not(.is-matched):hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 0 2px var(--game-accent), 0 3px 8px #0003;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .memory-card {
+    transition: none;
+
+    &[aria-disabled='false']:not(.is-flipped):not(.is-matched):hover {
+      transform: none;
+    }
+  }
+}

@@ -207,6 +207,10 @@ card-view.ts klont das HTML-Template card-template für jede Karte und trägt di
 
 Die SCSS-Datei components/_memory-card.scss dreht den inneren Kartenbereich mit rotateY(180deg). backface-visibility: hidden blendet jeweils die Rückseite der gedrehten Fläche aus. Die Transition dauert 450 Millisekunden. Das Raster und seine Abstände stehen in screens/_game-board.scss.
 
+### Hover-Effekt
+
+In components/_memory-card.scss erhält eine verdeckte, auswählbare Karte beim Überfahren mit der Maus einen farbigen Rahmen und Schatten. translateY(-2px) hebt den Kartenbutton leicht an. var(--game-accent) verwendet die vorhandene Akzentfarbe des Themes. :hover gilt nur bei Geräten mit Mauszeiger; gesperrte, aufgedeckte und gefundene Karten bleiben unverändert. Die Transition dauert 180 ms. Bei Reduced Motion entfällt die Bewegung. Die 450-ms-Drehung des inneren Kartenelements bleibt davon getrennt.
+
 ## 9. Regeln einer Spielrunde
 
 game/memory-round.ts enthält den eigentlichen Spielablauf. Die Klasse MemoryRound speichert den Zustand und teilt der Oberfläche Änderungen mit.
