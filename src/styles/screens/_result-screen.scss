@@ -1,20 +1,22 @@
+// Result colors follow the four Figma themes.
 @use '../abstracts/mixins' as mix;
 
 .result-screen {
   --result-bg: #303131;
   --result-text: #fff;
   --result-accent: #4dd5bc;
-  --result-panel: rgba(134, 233, 214, 0.2);
-  --result-blue: #2bb1ff;
-  --result-orange: #f58e39;
+  --result-panel: #36534e;
+  --result-blue: #a5e0ff;
+  --result-orange: #ffd0a5;
+  --symbol-blue: #2bb1ff;
+  --symbol-orange: #f58e39;
   --result-radius: 0px;
   position: relative;
   isolation: isolate;
-  overflow: hidden;
   min-height: 100vh;
   min-height: 100svh;
   @include mix.grid-center;
-  padding: 48px 20px;
+  padding: clamp(24px, 5vw, 64px) 20px;
   color: var(--result-text);
   background: var(--result-bg);
   font-family: 'Red Rose', sans-serif;
@@ -22,31 +24,37 @@
 
   &[data-theme='games'] {
     --result-bg: #294f60;
-    --result-accent: #ed1b76;
-    --result-panel: rgba(237, 27, 118, 0.08);
+    --result-accent: #ff79b4;
+    --result-panel: #365b6b;
     --result-radius: 10px;
     font-family: 'Orbitron', sans-serif;
   }
 
   &[data-theme='da-projects'] {
-    --result-bg: #fff;
-    --result-text: #1e7594;
-    --result-accent: #1e7594;
-    --result-panel: #bfe5f2;
-    --result-blue: #097fc5;
-    --result-orange: #ea6900;
+    --result-bg: #1e7594;
+    --result-accent: #ffc0b8;
+    --result-panel: #fff;
+    --result-blue: #075b8d;
+    --result-orange: #963b00;
     --result-radius: 13px;
     font-family: 'Figtree', sans-serif;
   }
 
   &[data-theme='food'] {
-    --result-bg: #e8e2dc;
+    --result-bg: #f6f6f6;
     --result-text: #873e10;
-    --result-accent: #f3832d;
-    --result-panel: #f4ece4;
-    --result-blue: #097fc5;
-    --result-orange: #ea6900;
-    font-family: 'Delius Unicase', sans-serif;
+    --result-accent: #a44c12;
+    --result-panel: #f7e6d5;
+    --result-blue: #075b8d;
+    --result-orange: #963b00;
+    font-family: 'Delius Unicase', cursive;
+
+    &[data-stage='game-over'] {
+      --result-bg: #f3832d;
+      --result-text: #442005;
+      --result-accent: #442005;
+      --result-panel: #fff;
+    }
   }
 
   &__content {
@@ -54,39 +62,43 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: clamp(24px, 4vw, 64px);
+    gap: clamp(16px, 3vw, 40px);
     z-index: 1;
   }
 
   &__title {
     margin: 0;
-    font-size: clamp(42px, 9.7vw, 140px);
+    font-size: clamp(36px, 9.7vw, 140px);
     line-height: 1.12;
+    color: var(--result-accent);
     overflow-wrap: anywhere;
   }
+
+  &:not([data-theme='code-vibes']) &__title { text-transform: uppercase; }
 
   &__score {
     width: min(323px, 100%);
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 12px;
-    font-size: clamp(20px, 2vw, 26px);
+    gap: 8px;
+    font-size: clamp(16px, 1.8vw, 24px);
   }
 
   &__score-label { margin: 0; }
 
   &__points {
     width: min(323px, 100%);
-    min-height: 62px;
+    min-height: 48px;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    gap: 24px;
-    padding: 12px 16px;
+    gap: 8px 24px;
+    padding: 8px 12px;
     background: var(--result-panel);
     border-radius: var(--result-radius);
-    font-size: clamp(18px, 1.8vw, 24px);
+    font-size: clamp(16px, 1.6vw, 22px);
     font-weight: 700;
   }
 
@@ -95,57 +107,81 @@
 
   &__details { display: grid; justify-items: center; gap: 12px; }
 
-  &__lead {
+  &__lead, &__draw-lead {
     margin: 0;
-    font-size: clamp(22px, 3vw, 40px);
+    font-size: clamp(16px, 2vw, 28px);
     font-weight: 400;
   }
 
+  &__draw-lead { display: none; }
+  &[data-outcome='draw'] &__lead { display: none; }
+  &[data-outcome='draw'] &__draw-lead { display: block; }
+
   &__outcome {
     margin: 0;
-    font-size: clamp(34px, 4.2vw, 60px);
+    font-size: clamp(30px, 4.2vw, 60px);
     line-height: 1.25;
     color: var(--result-accent);
   }
 
   &[data-outcome='blue'] &__outcome { color: var(--result-blue); }
   &[data-outcome='orange'] &__outcome { color: var(--result-orange); }
-  &[data-outcome='draw'] &__lead { display: none; }
+  &[data-theme='da-projects']:not([data-outcome='draw']) &__outcome { color: #fff; }
 
   &__symbol {
-    width: clamp(90px, 15vw, 200px);
+    width: clamp(82px, 15vw, 200px);
     height: auto;
     aspect-ratio: 4 / 5;
     color: var(--result-accent);
   }
 
-  &[data-outcome='blue'] &__symbol { color: var(--result-blue); }
-  &[data-outcome='orange'] &__symbol { color: var(--result-orange); }
-  &[data-outcome='draw'] &__pawn { display: none; }
+  &[data-outcome='blue'] &__symbol { color: var(--symbol-blue); }
+  &[data-outcome='orange'] &__symbol { color: var(--symbol-orange); }
+  &[data-theme='da-projects'][data-outcome='draw'] &__symbol { color: #fd5b4f; }
+  &[data-theme='games'][data-outcome='draw'] &__symbol { color: #ed1b76; }
+  &[data-theme='food'][data-outcome='draw'] &__symbol { color: #f3832d; }
+  &[data-theme='food'] &__symbol { background: #f7e6d5; padding: 10px; }
+  &__trophy, &[data-outcome='draw'] &__pawn { display: none; }
   &:not([data-outcome='draw']) &__scale { display: none; }
+  &[data-theme='games']:not([data-outcome='draw']) &__pawn { display: none; }
+  &[data-theme='games']:not([data-outcome='draw']) &__trophy { display: block; }
 
+  // Keep the heading for assistive technology on the winner and draw screens.
   &[data-stage='outcome'] &__title {
-    font-size: clamp(24px, 3vw, 40px);
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
+
+  &[data-stage='outcome'] &__score { font-size: 16px; }
+  &[data-stage='outcome'] &__points { min-height: 36px; font-size: 16px; }
+  &[data-stage='game-over'] #result-home-button { display: none; }
 
   &__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
 
   &__button {
-    min-height: 62px;
-    min-width: min(204px, 100%);
-    padding: 12px 20px;
+    min-height: 44px;
+    min-width: min(160px, 100%);
+    padding: 10px 16px;
     border: 1px solid var(--result-accent);
     border-radius: var(--result-radius);
     background: var(--result-panel);
     color: var(--result-text);
     font: inherit;
-    font-size: clamp(16px, 1.8vw, 24px);
+    font-size: clamp(14px, 1.4vw, 20px);
     font-weight: 700;
     cursor: pointer;
 
     &:hover { box-shadow: inset 0 0 0 1px var(--result-accent); }
     &:focus-visible { outline: 3px solid var(--result-accent); outline-offset: 4px; }
   }
+
+  &[data-theme='da-projects'] &__button { color: #164b60; }
+  &[data-theme='food'] &__button { color: #873e10; }
+  &:not([data-theme='code-vibes']) .result-confetti { display: none; }
 }
 
 .result-confetti {
@@ -173,27 +209,20 @@
 }
 
 @media (min-width: 1440px) {
-  .result-confetti__strip { width: min(100%, 1440px); height: 240px; background-image: url('/assets/results/confetti-wide.svg'); }
+  .result-confetti__strip {
+    width: min(100%, 1440px);
+    height: 240px;
+    background-image: url('/assets/results/confetti-wide.svg');
+  }
 }
 
 @media (max-width: 600px) {
-  .result-screen { padding: 32px 16px; }
-  .result-screen__content { gap: 24px; }
+  .result-screen { padding: 24px 16px; }
+  .result-screen__content { gap: 16px; }
   .result-screen__points { gap: 14px; }
+  .result-confetti__strip { height: 96px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .result-confetti__strip { animation: none; }
 }
-
-// Accessible foreground colors; decorative symbols retain their theme accent.
-.result-screen[data-theme="games"] { --result-blue: #a5e0ff; --result-orange: #ffc18a; }
-.result-screen[data-theme="games"][data-outcome="draw"] .result-screen__outcome { color: #ff9cc5; }
-.result-screen[data-theme="da-projects"], .result-screen[data-theme="food"] {
-  --result-blue: #075b8d;
-  --result-orange: #963b00;
-}
-.result-screen[data-theme="da-projects"] { --result-text: #164b60; }
-.result-screen[data-theme="food"][data-outcome="draw"] .result-screen__outcome { color: #873e10; }
-
-.result-screen[data-theme="code-vibes"] { --result-blue: #a5e0ff; --result-orange: #ffd0a5; }

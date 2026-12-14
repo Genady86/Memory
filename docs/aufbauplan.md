@@ -231,7 +231,18 @@ score-view.ts zeigt die Punktestände und den aktuellen Spieler. clearBoard() en
 
 result-screen.ts zeigt bei einer abgeschlossenen Runde den Endstand und danach den Gewinner oder DRAW. Die Ergebnisanzeige verwendet weiterhin das ausgewählte Kartentheme. Bei einem Sieg erscheint Konfetti. Back to start führt über returnToHome() zurück zum Homescreen, setzt die Auswahl zurück und ermöglicht eine neue Runde.
 
-Die Ergebnisgrafiken sind Ersatzdarstellungen, solange die vollständigen Originalframes nicht vorliegen.
+Die Ergebnisansichten orientieren sich an der Figma-Gesamtübersicht. Die Farben unterscheiden sich nach Theme und nach Anzeigephase (data-stage).
+
+| Theme | Game over | Winner und Draw | Symbol |
+|---|---|---|---|
+| Code Vibes | Anthrazit, türkisfarbene Überschrift | Anthrazit, Konfetti beim Sieg | Konturfigur / Waage |
+| Games | Dunkelblau, pinkfarbene Überschrift | Dunkelblau | Goldener Pokal / Waage |
+| DA Projects | Petrolblau, korallfarbene Überschrift | Petrolblau | Konturfigur / Waage |
+| Food | Orange | Hellgrau | Konturfigur / Waage |
+
+Die SVG-Symbole stehen direkt in index.html. In screens/_result-screen.scss wählen CSS-Selektoren mit data-theme, data-stage und data-outcome die Farben und das richtige Symbol. Die Spielregeln und die TypeScript-Auswertung bleiben unverändert. Der Endstand bleibt auch nach der Gewinneranzeige sichtbar. Bei Unentschieden erscheint "It's a DRAW". Der breite Code-Vibes-Hintergrund nutzt die vorhandene Widescreen-Konfetti-Grafik.
+
+Die Hintergrundfarben wurden aus der Figma-Übersicht übernommen. Einzelne Textfarben wurden für bessere Lesbarkeit angepasst; die SVG-Symbole sind eigene Nachbildungen. Die vollständigen Originalframes werden für einen pixelgenauen Abgleich weiterhin benötigt.
 
 ## 11. SCSS-Struktur und Coding Conventions
 
