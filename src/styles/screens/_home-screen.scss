@@ -79,7 +79,30 @@
   font-size: 40px;
   line-height: 50px;
 
-  img { width: 44px; height: 32px; flex-shrink: 0; }
+  .play-icon {
+    position: relative;
+    display: block;
+    width: 44px;
+    height: 32px;
+    flex-shrink: 0;
+    transition: width 250ms ease-in-out, height 250ms ease-in-out,
+                flex-basis 250ms ease-in-out;
+
+    img, &::after {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: opacity 250ms ease-in-out;
+    }
+
+    &::after {
+      content: '';
+      background: center / contain no-repeat;
+      opacity: 0;
+    }
+  }
 }
 
 @media (max-width: 600px) {
@@ -106,6 +129,17 @@
   flex: 0 0 33px;
 }
 
+// Keep both Figma icon states and fade between them on hover.
+.home-screen__content .play-button .play-icon--controller::after { background-image: url('/assets/icons/controller-hover.svg'); }
+.home-screen__content .play-button .play-arrow::after { background-image: url('/assets/icons/play-arrow-hover.svg'); }
+
+@media (prefers-reduced-motion: reduce) {
+  .home-screen__content .play-button .play-icon {
+    transition: none;
+    img, &::after { transition: none; }
+  }
+}
+
 // The Figma Play hover keeps the yellow and changes the icon artwork.
 .home-screen__content .play-button:hover {
   background: $play-yellow;
@@ -117,17 +151,18 @@
     width: min(269.229px, 100%);
     min-height: 101.942px;
 
-    img {
-      content: url('/assets/icons/controller-hover.svg');
+    .play-icon--controller {
       width: 50.6px;
       height: 46.6px;
     }
 
     .play-arrow {
-      content: url('/assets/icons/play-arrow-hover.svg');
       width: 40.6px;
       height: 30px;
       flex: 0 0 40.6px;
     }
+
+    .play-icon img { opacity: 0; }
+    .play-icon::after { opacity: 1; }
   }
 }

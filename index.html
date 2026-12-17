@@ -15,9 +15,13 @@
           <p>It&rsquo;s play time.</p>
           <h1 id="home-title">Ready to play?</h1>
           <button id="start-button" class="play-button" type="button">
-            <img src="/assets/icons/controller.svg" alt="">
+            <span class="play-icon play-icon--controller" aria-hidden="true">
+              <img src="/assets/icons/controller.svg" alt="">
+            </span>
             <span>Play</span>
-            <img class="play-arrow" src="/assets/icons/play-arrow.svg" alt="">
+            <span class="play-icon play-arrow" aria-hidden="true">
+              <img src="/assets/icons/play-arrow.svg" alt="">
+            </span>
           </button>
         </header>
       </section>
@@ -112,7 +116,7 @@
                 <span id="summary-theme" class="settings-summary__item" data-selected="false">Theme</span>
                 <span id="summary-player" class="settings-summary__item" data-selected="false">Player</span>
                 <span id="summary-board" class="settings-summary__item" data-selected="false">Board size</span>
-                <button id="start-game-button" class="play-button settings-summary__start" type="submit" disabled>Start <span aria-hidden="true">&rarr;</span></button>
+                <button id="start-game-button" class="play-button settings-summary__start" type="submit" disabled><span class="settings-summary__icon" aria-hidden="true"></span>Start</button>
               </div>
             </div>
           </form>
